@@ -1,0 +1,61 @@
+name,lon,lat,period,region,score,percentile
+Tenochtitlan,-99.133,19.433,pre-Columbian,Mesoamerica,0.764,94.9
+Teotihuacan,-98.844,19.692,pre-Columbian,Mesoamerica,0.75,94.1
+Cholula,-98.302,19.058,pre-Columbian,Mesoamerica,0.636,81.8
+Tula,-99.34,20.064,pre-Columbian,Mesoamerica,0.677,86.0
+Monte Alban,-96.767,17.044,pre-Columbian,Mesoamerica,0.622,80.3
+Tzintzuntzan,-101.58,19.627,pre-Columbian,Mesoamerica,0.477,52.7
+El Tajin,-97.378,20.448,pre-Columbian,Mesoamerica,0.524,58.4
+Tikal,-89.623,17.222,pre-Columbian,Mesoamerica,0.449,46.9
+Calakmul,-89.811,18.105,pre-Columbian,Mesoamerica,0.54,61.4
+Copan,-89.141,14.84,pre-Columbian,Mesoamerica,0.469,50.9
+Palenque,-92.046,17.484,pre-Columbian,Mesoamerica,0.292,31.4
+Chichen Itza,-88.569,20.684,pre-Columbian,Mesoamerica,0.534,60.1
+Mayapan,-89.46,20.63,pre-Columbian,Mesoamerica,0.536,60.5
+Kaminaljuyu,-90.548,14.627,pre-Columbian,Mesoamerica,0.443,46.2
+Q'umarkaj (Utatlan),-91.168,15.023,pre-Columbian,Mesoamerica,0.729,92.2
+Paquime,-107.948,30.367,pre-Columbian,North America,0.334,35.6
+Chaco Canyon,-107.956,36.06,pre-Columbian,North America,0.264,27.0
+Cahokia,-90.062,38.655,pre-Columbian,North America,0.944,99.9
+Moundville,-87.63,33.005,pre-Columbian,North America,0.564,71.8
+Etowah,-84.808,34.125,pre-Columbian,North America,0.702,88.8
+Spiro,-94.57,35.312,pre-Columbian,North America,0.834,98.8
+Hochelaga,-73.575,45.505,pre-Columbian,North America,0.811,97.5
+Cusco,-71.968,-13.532,pre-Columbian,Andes,0.523,58.2
+Chan Chan,-79.074,-8.106,pre-Columbian,Andes,0.621,80.2
+Tiwanaku,-68.673,-16.555,pre-Columbian,Andes,0.712,90.0
+Cajamarca,-78.513,-7.164,pre-Columbian,Andes,0.362,38.0
+Huanuco Pampa,-76.822,-9.873,pre-Columbian,Andes,0.421,44.0
+Quito,-78.512,-0.22,pre-Columbian,Andes,0.412,43.2
+Tomebamba (Cuenca),-79.005,-2.897,pre-Columbian,Andes,0.413,43.3
+Bacata (Bogota),-74.072,4.598,pre-Columbian,Andes,0.672,85.5
+Hunza (Tunja),-73.362,5.535,pre-Columbian,Andes,0.445,46.4
+Puebla,-98.198,19.041,colonial,Mesoamerica,0.672,85.6
+Veracruz,-96.134,19.173,colonial,Mesoamerica,0.773,95.5
+Guadalajara,-103.349,20.677,colonial,Mesoamerica,0.78,95.9
+Zacatecas,-102.583,22.77,colonial,Mesoamerica,0.515,57.2
+Merida,-89.621,20.967,colonial,Mesoamerica,0.556,67.3
+Antigua Guatemala,-90.734,14.557,colonial,Mesoamerica,0.427,44.6
+Havana,-82.383,23.133,colonial,Caribbean,0.662,84.6
+Santo Domingo,-69.89,18.473,colonial,Caribbean,0.631,81.2
+Cartagena,-75.514,10.391,colonial,South America,0.759,94.7
+Caracas,-66.903,10.481,colonial,South America,0.538,60.9
+Lima,-77.03,-12.046,colonial,South America,0.49,54.4
+Potosi,-65.753,-19.589,colonial,South America,0.483,53.5
+La Paz,-68.15,-16.495,colonial,South America,0.336,35.8
+Arequipa,-71.537,-16.399,colonial,South America,0.0,0.0
+Santiago,-70.65,-33.438,colonial,South America,0.426,44.5
+Asuncion,-57.635,-25.282,colonial,South America,0.97,100.0
+Buenos Aires,-58.373,-34.608,colonial,South America,0.805,97.3
+Cordoba,-64.183,-31.417,colonial,South America,0.552,65.7
+Salvador,-38.512,-12.971,colonial,South America,0.646,83.0
+Olinda,-34.855,-8.01,colonial,South America,0.703,88.9
+Rio de Janeiro,-43.176,-22.903,colonial,South America,0.74,93.4
+Sao Paulo,-46.634,-23.548,colonial,South America,0.69,87.4
+Quebec,-71.208,46.814,colonial,North America,0.766,95.0
+Boston,-71.058,42.36,colonial,North America,0.784,96.1
+New Amsterdam (New York),-74.011,40.705,colonial,North America,0.793,96.6
+Philadelphia,-75.145,39.95,colonial,North America,0.8,97.0
+Charleston,-79.931,32.777,colonial,North America,0.789,96.4
+Jamestown,-76.78,37.21,colonial,North America,0.805,97.3
+Santa Fe,-105.938,35.687,colonial,North America,0.711,90.0

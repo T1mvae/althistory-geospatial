@@ -1,0 +1,358 @@
+{
+  "scenario": "Slovene Tsardom (Словенское царство), 1470",
+  "canon_agreement_a_priori": {
+    "accuracy": 0.64,
+    "kappa": 0.603,
+    "per_culture": {
+      "Slovene Tsardom": {
+        "iou": 0.63,
+        "canon_cells": 8334,
+        "model_cells": 9303
+      },
+      "Mogilyane (Cahokia, vassal)": {
+        "iou": 0.27,
+        "canon_cells": 537,
+        "model_cells": 230
+      },
+      "Angel Mounds (vassal)": {
+        "iou": 0.0,
+        "canon_cells": 229,
+        "model_cells": 0
+      },
+      "Tsenacommacah (vassal)": {
+        "iou": 0.0,
+        "canon_cells": 533,
+        "model_cells": 0
+      },
+      "Caddo Principality": {
+        "iou": 0.63,
+        "canon_cells": 2348,
+        "model_cells": 2238
+      },
+      "Natchez": {
+        "iou": 0.54,
+        "canon_cells": 2279,
+        "model_cells": 1537
+      },
+      "Moundville (Tuskaloosa)": {
+        "iou": 0.03,
+        "canon_cells": 499,
+        "model_cells": 16
+      },
+      "Etowah (Coosa)": {
+        "iou": 0.32,
+        "canon_cells": 671,
+        "model_cells": 432
+      },
+      "Apalachee": {
+        "iou": 0.36,
+        "canon_cells": 370,
+        "model_cells": 190
+      },
+      "Calusa": {
+        "iou": 0.66,
+        "canon_cells": 292,
+        "model_cells": 216
+      },
+      "Aztec Empire (Mexica)": {
+        "iou": 0.52,
+        "canon_cells": 2011,
+        "model_cells": 1950
+      },
+      "Mayapan (Maya)": {
+        "iou": 0.71,
+        "canon_cells": 1352,
+        "model_cells": 1622
+      },
+      "Taino": {
+        "iou": 0.43,
+        "canon_cells": 267,
+        "model_cells": 228
+      },
+      "Inca Empire": {
+        "iou": 0.38,
+        "canon_cells": 4006,
+        "model_cells": 3161
+      },
+      "Muisca": {
+        "iou": 0.1,
+        "canon_cells": 945,
+        "model_cells": 280
+      },
+      "Tairona": {
+        "iou": 0.01,
+        "canon_cells": 587,
+        "model_cells": 8
+      },
+      "Zenu": {
+        "iou": 0.14,
+        "canon_cells": 471,
+        "model_cells": 164
+      },
+      "Caquetio": {
+        "iou": 0.1,
+        "canon_cells": 469,
+        "model_cells": 58
+      },
+      "Timoto-Cuica": {
+        "iou": 0.01,
+        "canon_cells": 1082,
+        "model_cells": 14
+      },
+      "Orinoco union": {
+        "iou": 0.19,
+        "canon_cells": 1397,
+        "model_cells": 2189
+      },
+      "Guiana coastal unions": {
+        "iou": 0.05,
+        "canon_cells": 1033,
+        "model_cells": 78
+      },
+      "Omagua": {
+        "iou": 0.32,
+        "canon_cells": 1757,
+        "model_cells": 2119
+      },
+      "Tapajos": {
+        "iou": 0.2,
+        "canon_cells": 1254,
+        "model_cells": 1894
+      },
+      "Marajoara": {
+        "iou": 0.22,
+        "canon_cells": 801,
+        "model_cells": 387
+      },
+      "Tupinamba alliances": {
+        "iou": 0.27,
+        "canon_cells": 2292,
+        "model_cells": 2030
+      }
+    }
+  },
+  "reach_calibration": {
+    "Slovene Tsardom": 0.89,
+    "Mogilyane (Cahokia, vassal)": 1.23,
+    "Angel Mounds (vassal)": 5.0,
+    "Tsenacommacah (vassal)": 5.0,
+    "Caddo Principality": 1.13,
+    "Natchez": 1.37,
+    "Moundville (Tuskaloosa)": 5.0,
+    "Etowah (Coosa)": 1.65,
+    "Apalachee": 5.0,
+    "Calusa": 3.02,
+    "Aztec Empire (Mexica)": 0.66,
+    "Mayapan (Maya)": 0.52,
+    "Taino": 1.27,
+    "Inca Empire": 0.98,
+    "Muisca": 2.21,
+    "Tairona": 5.0,
+    "Zenu": 2.93,
+    "Caquetio": 4.67,
+    "Timoto-Cuica": 5.0,
+    "Orinoco union": 1.01,
+    "Guiana coastal unions": 2.6,
+    "Omagua": 0.74,
+    "Tapajos": 0.57,
+    "Marajoara": 1.1,
+    "Tupinamba alliances": 0.69
+  },
+  "canon_agreement_calibrated": {
+    "accuracy": 0.642,
+    "kappa": 0.609,
+    "per_culture": {
+      "Slovene Tsardom": {
+        "iou": 0.65,
+        "canon_cells": 8334,
+        "model_cells": 8130
+      },
+      "Mogilyane (Cahokia, vassal)": {
+        "iou": 0.44,
+        "canon_cells": 537,
+        "model_cells": 536
+      },
+      "Angel Mounds (vassal)": {
+        "iou": 0.0,
+        "canon_cells": 229,
+        "model_cells": 3
+      },
+      "Tsenacommacah (vassal)": {
+        "iou": 0.0,
+        "canon_cells": 533,
+        "model_cells": 301
+      },
+      "Caddo Principality": {
+        "iou": 0.66,
+        "canon_cells": 2348,
+        "model_cells": 2292
+      },
+      "Natchez": {
+        "iou": 0.55,
+        "canon_cells": 2279,
+        "model_cells": 2014
+      },
+      "Moundville (Tuskaloosa)": {
+        "iou": 0.0,
+        "canon_cells": 499,
+        "model_cells": 0
+      },
+      "Etowah (Coosa)": {
+        "iou": 0.3,
+        "canon_cells": 671,
+        "model_cells": 669
+      },
+      "Apalachee": {
+        "iou": 0.1,
+        "canon_cells": 370,
+        "model_cells": 101
+      },
+      "Calusa": {
+        "iou": 0.33,
+        "canon_cells": 292,
+        "model_cells": 264
+      },
+      "Aztec Empire (Mexica)": {
+        "iou": 0.71,
+        "canon_cells": 2011,
+        "model_cells": 1822
+      },
+      "Mayapan (Maya)": {
+        "iou": 0.76,
+        "canon_cells": 1352,
+        "model_cells": 1327
+      },
+      "Taino": {
+        "iou": 0.38,
+        "canon_cells": 267,
+        "model_cells": 189
+      },
+      "Inca Empire": {
+        "iou": 0.43,
+        "canon_cells": 4006,
+        "model_cells": 3111
+      },
+      "Muisca": {
+        "iou": 0.22,
+        "canon_cells": 945,
+        "model_cells": 985
+      },
+      "Tairona": {
+        "iou": 0.15,
+        "canon_cells": 587,
+        "model_cells": 631
+      },
+      "Zenu": {
+        "iou": 0.27,
+        "canon_cells": 471,
+        "model_cells": 167
+      },
+      "Caquetio": {
+        "iou": 0.39,
+        "canon_cells": 469,
+        "model_cells": 401
+      },
+      "Timoto-Cuica": {
+        "iou": 0.11,
+        "canon_cells": 1082,
+        "model_cells": 251
+      },
+      "Orinoco union": {
+        "iou": 0.21,
+        "canon_cells": 1397,
+        "model_cells": 1382
+      },
+      "Guiana coastal unions": {
+        "iou": 0.39,
+        "canon_cells": 1033,
+        "model_cells": 981
+      },
+      "Omagua": {
+        "iou": 0.32,
+        "canon_cells": 1757,
+        "model_cells": 1480
+      },
+      "Tapajos": {
+        "iou": 0.39,
+        "canon_cells": 1254,
+        "model_cells": 1046
+      },
+      "Marajoara": {
+        "iou": 0.36,
+        "canon_cells": 801,
+        "model_cells": 652
+      },
+      "Tupinamba alliances": {
+        "iou": 0.19,
+        "canon_cells": 2292,
+        "model_cells": 1088
+      }
+    }
+  },
+  "weights": {
+    "water": 0.274,
+    "nodality": 0.154,
+    "agro": 0.274,
+    "hinterland": 0.154,
+    "market": 0.089,
+    "terrain": 0.056
+  },
+  "CR": 0.0067,
+  "weights_terrestrial": {
+    "water": 0.148,
+    "nodality": 0.082,
+    "agro": 0.27,
+    "hinterland": 0.27,
+    "market": 0.148,
+    "terrain": 0.082
+  },
+  "CR_terrestrial": 0.003,
+  "n_tier1": 30,
+  "n_tier2": 170,
+  "sites_by_culture": {
+    "Slovene Tsardom": 58,
+    "Inca Empire": 34,
+    "Aztec Empire (Mexica)": 28,
+    "Natchez": 14,
+    "Mayapan (Maya)": 12,
+    "Etowah (Coosa)": 10,
+    "unclaimed": 10,
+    "Omagua": 9,
+    "Mogilyane (Cahokia, vassal)": 5,
+    "Caddo Principality": 5,
+    "Tapajos": 5,
+    "Marajoara": 3,
+    "Tsenacommacah (vassal)": 2,
+    "Orinoco union": 1,
+    "Zenu": 1,
+    "Pueblo-Hohokam": 1,
+    "Muisca": 1,
+    "Tairona": 1
+  },
+  "tier1_by_culture": {
+    "Slovene Tsardom": 9,
+    "Inca Empire": 7,
+    "Aztec Empire (Mexica)": 5,
+    "Mayapan (Maya)": 2,
+    "Etowah (Coosa)": 2,
+    "Natchez": 1,
+    "Omagua": 1,
+    "unclaimed": 1,
+    "Orinoco union": 1,
+    "Tapajos": 1
+  },
+  "mixed_share_land": 0.138,
+  "unclaimed_share_land": 0.433,
+  "canon_capitals": {
+    "n": 19,
+    "culture_match": 0.84,
+    "median_km_to_site": 80.0,
+    "median_null_km": 122.5,
+    "within_150km": 0.74,
+    "urban_n": 16,
+    "urban_median_km_to_site": 85.5,
+    "urban_median_null_km": 109.0,
+    "median_km_to_model_capital": 439.0
+  },
+  "robust_sites_ge_0_8": 155
+}

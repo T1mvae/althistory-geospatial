@@ -1,0 +1,71 @@
+name,lon,lat,period,region
+Tenochtitlan,-99.133,19.433,pre-Columbian,Mesoamerica
+Teotihuacan,-98.844,19.692,pre-Columbian,Mesoamerica
+Cholula,-98.302,19.058,pre-Columbian,Mesoamerica
+Tula,-99.340,20.064,pre-Columbian,Mesoamerica
+Monte Alban,-96.767,17.044,pre-Columbian,Mesoamerica
+Tzintzuntzan,-101.580,19.627,pre-Columbian,Mesoamerica
+El Tajin,-97.378,20.448,pre-Columbian,Mesoamerica
+Tikal,-89.623,17.222,pre-Columbian,Mesoamerica
+Calakmul,-89.811,18.105,pre-Columbian,Mesoamerica
+Copan,-89.141,14.840,pre-Columbian,Mesoamerica
+Palenque,-92.046,17.484,pre-Columbian,Mesoamerica
+Chichen Itza,-88.569,20.684,pre-Columbian,Mesoamerica
+Mayapan,-89.460,20.630,pre-Columbian,Mesoamerica
+Kaminaljuyu,-90.548,14.627,pre-Columbian,Mesoamerica
+Q'umarkaj (Utatlan),-91.168,15.023,pre-Columbian,Mesoamerica
+Paquime,-107.948,30.367,pre-Columbian,North America
+Chaco Canyon,-107.956,36.060,pre-Columbian,North America
+Cahokia,-90.062,38.655,pre-Columbian,North America
+Moundville,-87.630,33.005,pre-Columbian,North America
+Etowah,-84.808,34.125,pre-Columbian,North America
+Spiro,-94.570,35.312,pre-Columbian,North America
+Hochelaga,-73.575,45.505,pre-Columbian,North America
+Cusco,-71.968,-13.532,pre-Columbian,Andes
+Chan Chan,-79.074,-8.106,pre-Columbian,Andes
+Tiwanaku,-68.673,-16.555,pre-Columbian,Andes
+Pachacamac,-76.900,-12.256,pre-Columbian,Andes
+Cajamarca,-78.513,-7.164,pre-Columbian,Andes
+Huanuco Pampa,-76.822,-9.873,pre-Columbian,Andes
+Quito,-78.512,-0.220,pre-Columbian,Andes
+Tomebamba (Cuenca),-79.005,-2.897,pre-Columbian,Andes
+Bacata (Bogota),-74.072,4.598,pre-Columbian,Andes
+Hunza (Tunja),-73.362,5.535,pre-Columbian,Andes
+Mexico City,-99.133,19.433,colonial,Mesoamerica
+Puebla,-98.198,19.041,colonial,Mesoamerica
+Veracruz,-96.134,19.173,colonial,Mesoamerica
+Oaxaca,-96.725,17.061,colonial,Mesoamerica
+Guadalajara,-103.349,20.677,colonial,Mesoamerica
+Zacatecas,-102.583,22.770,colonial,Mesoamerica
+Merida,-89.621,20.967,colonial,Mesoamerica
+Antigua Guatemala,-90.734,14.557,colonial,Mesoamerica
+Panama Viejo,-79.485,9.006,colonial,Mesoamerica
+Havana,-82.383,23.133,colonial,Caribbean
+Santo Domingo,-69.890,18.473,colonial,Caribbean
+San Juan,-66.116,18.466,colonial,Caribbean
+Cartagena,-75.514,10.391,colonial,South America
+Caracas,-66.903,10.481,colonial,South America
+Lima,-77.030,-12.046,colonial,South America
+Potosi,-65.753,-19.589,colonial,South America
+La Paz,-68.150,-16.495,colonial,South America
+Arequipa,-71.537,-16.399,colonial,South America
+Trujillo (Peru),-79.030,-8.112,colonial,South America
+Santiago,-70.650,-33.438,colonial,South America
+Asuncion,-57.635,-25.282,colonial,South America
+Buenos Aires,-58.373,-34.608,colonial,South America
+Cordoba,-64.183,-31.417,colonial,South America
+Salvador,-38.512,-12.971,colonial,South America
+Olinda,-34.855,-8.010,colonial,South America
+Rio de Janeiro,-43.176,-22.903,colonial,South America
+Sao Paulo,-46.634,-23.548,colonial,South America
+Sao Luis,-44.302,-2.530,colonial,South America
+Belem,-48.504,-1.456,colonial,South America
+Quebec,-71.208,46.814,colonial,North America
+Montreal,-73.554,45.509,colonial,North America
+Boston,-71.058,42.360,colonial,North America
+New Amsterdam (New York),-74.011,40.705,colonial,North America
+Philadelphia,-75.145,39.950,colonial,North America
+Charleston,-79.931,32.777,colonial,North America
+Jamestown,-76.780,37.210,colonial,North America
+St. Augustine,-81.313,29.894,colonial,North America
+Santa Fe,-105.938,35.687,colonial,North America

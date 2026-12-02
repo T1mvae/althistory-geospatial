@@ -1,0 +1,69 @@
+{
+  "scenario": "Zamorie (Заморье), c. 1600",
+  "weights": {
+    "water": 0.274,
+    "nodality": 0.154,
+    "agro": 0.274,
+    "hinterland": 0.154,
+    "market": 0.089,
+    "terrain": 0.056
+  },
+  "CR": 0.0067,
+  "weights_terrestrial": {
+    "water": 0.148,
+    "nodality": 0.082,
+    "agro": 0.27,
+    "hinterland": 0.27,
+    "market": 0.148,
+    "terrain": 0.082
+  },
+  "CR_terrestrial": 0.003,
+  "n_tier1": 30,
+  "n_tier2": 170,
+  "sites_by_culture": {
+    "Zamorian (Rus')": 55,
+    "Aztlan (Excan Tlahtoloyan)": 38,
+    "Inca (Tawantinsuyu)": 23,
+    "Hellen (Greek)": 20,
+    "Maya (Mutul)": 19,
+    "Caddoan Plains (Pawnee, Wichita, Caddo)": 8,
+    "Muskogean (Creek, Choctaw)": 6,
+    "unclaimed": 6,
+    "French (Louisiana)": 5,
+    "Tupi (Amazonia, Atlantic Brazil)": 4,
+    "Spanish (C. America)": 3,
+    "Lenca-Nicarao": 3,
+    "English (Louisiana)": 2,
+    "Shawnee / Miami-Illinois": 2,
+    "Pagonian (Baltic)": 2,
+    "Japanese (Kagai no Tochi)": 2,
+    "Northern Mexico (Opata, Yaqui, Tohono, Coahuiltecan)": 1,
+    "Muisca and northern Andes": 1
+  },
+  "tier1_by_culture": {
+    "Zamorian (Rus')": 8,
+    "Aztlan (Excan Tlahtoloyan)": 5,
+    "Maya (Mutul)": 4,
+    "Hellen (Greek)": 4,
+    "Inca (Tawantinsuyu)": 4,
+    "Muskogean (Creek, Choctaw)": 1,
+    "English (Louisiana)": 1,
+    "French (Louisiana)": 1,
+    "Spanish (C. America)": 1,
+    "Japanese (Kagai no Tochi)": 1
+  },
+  "mixed_share_land": 0.2,
+  "unclaimed_share_land": 0.141,
+  "canon_capitals": {
+    "n": 24,
+    "culture_match": 0.79,
+    "median_km_to_site": 320.5,
+    "median_null_km": 282.5,
+    "within_150km": 0.38,
+    "urban_n": 12,
+    "urban_median_km_to_site": 74.0,
+    "urban_median_null_km": 84.5,
+    "median_km_to_model_capital": 561.5
+  },
+  "robust_sites_ge_0_8": 153
+}

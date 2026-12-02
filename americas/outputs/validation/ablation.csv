@@ -1,0 +1,8 @@
+variant,"historical (all, pre-1700)",pre-Columbian,colonial (1500-1700),modern >= 100k
+v2 full,0.716,0.66,0.776,0.746
+no humid-tropics soil limit,0.677,0.618,0.74,0.709
+no irrigation,0.708,0.65,0.769,0.729
+neither (v1-like agro),0.671,0.609,0.736,0.692
+v2.0 a-priori AHP (agro < water),0.704,0.644,0.768,0.738
+terrestrial weight set,0.676,0.629,0.727,0.714
+equal weights,0.661,0.607,0.719,0.704

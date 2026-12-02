@@ -373,7 +373,7 @@ def fig_validation():
 def fig_legacy_artifacts():
     """Re-uses the three error images from the 2025 report and labels them."""
     import matplotlib.image as mpimg
-    L = ROOT / "legacy"
+    L = ROOT.parent / "legacy"
     imgs = [mpimg.imread(L / "pdf_img_p7_0.png"), mpimg.imread(L / "pdf_img_p7_1.png"), mpimg.imread(L / "pdf_img_p7_2.png")]
     fig, axs = plt.subplots(1, 3, figsize=(11, 4), gridspec_kw=dict(width_ratios=[1.4, 1, 1.4]))
     titles = ["a) Slope from the 3″ DEM in image space\n(no georeference, ocean = 0 → steep coast)",

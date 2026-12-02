@@ -6,7 +6,7 @@ centres) lives here so that the report can cite one place for it.
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "data"
+DATA = ROOT.parent / "data"
 OUT = ROOT / "outputs"
 FIG = OUT / "figures"
 CACHE = OUT / "cache"

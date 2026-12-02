@@ -1,0 +1,20 @@
+capital,canon_culture,urban,model_culture,culture_match,km_to_nearest_site,km_to_model_capital,null_median_km
+Velegrad (Mackinac),Slovene Tsardom,True,Slovene Tsardom,True,230,709.0,108.0
+Quebec,Slovene Tsardom,True,Slovene Tsardom,True,91,1013.0,121.0
+Tadoussac,Slovene Tsardom,True,Slovene Tsardom,True,197,1195.0,124.0
+Boston area (Algon),Slovene Tsardom,True,Slovene Tsardom,True,7,787.0,109.0
+Cahokia,"Mogilyane (Cahokia, vassal)",True,"Mogilyane (Cahokia, vassal)",True,28,263.0,83.0
+Angel Mounds,Angel Mounds (vassal),True,Slovene Tsardom,False,49,780.0,194.0
+Spiro,Caddo Principality,False,Caddo Principality,True,40,267.0,198.0
+Natchez (Emerald Mound),Natchez,True,Natchez,True,72,72.0,148.0
+Moundville,Moundville (Tuskaloosa),True,Etowah (Coosa),False,100,,
+Etowah,Etowah (Coosa),True,Etowah (Coosa),True,33,85.0,81.0
+Lake Jackson (Apalachee),Apalachee,True,Etowah (Coosa),False,103,81.0,222.0
+Mound Key (Calusa),Calusa,False,Calusa,True,484,107.0,565.0
+Tenochtitlan,Aztec Empire (Mexica),True,Aztec Empire (Mexica),True,51,391.0,84.0
+Tula (Slovene factory),Aztec Empire (Mexica),True,Aztec Empire (Mexica),True,39,356.0,83.0
+Mayapan,Mayapan (Maya),True,Mayapan (Maya),True,136,487.0,108.0
+Chichen Itza (Slovene factory),Mayapan (Maya),True,Mayapan (Maya),True,216,521.0,101.0
+Cusco,Inca Empire,True,Inca Empire,True,206,802.0,141.0
+Chan Chan,Inca Empire,True,Inca Empire,True,80,1784.0,137.0
+Santarem (Tapajos),Tapajos,False,Tapajos,True,5,5.0,152.0

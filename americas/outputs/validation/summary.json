@@ -1,0 +1,201 @@
+{
+  "n": {
+    "historical (all, pre-1700)": 60,
+    "pre-Columbian": 31,
+    "colonial (1500-1700)": 29,
+    "modern >= 100k": 880
+  },
+  "auc": {
+    "historical (all, pre-1700)": 0.716,
+    "pre-Columbian": 0.66,
+    "colonial (1500-1700)": 0.776,
+    "modern >= 100k": 0.746
+  },
+  "auc_historical_by_region": {
+    "Andes": {
+      "n": 9,
+      "auc": 0.588
+    },
+    "Mesoamerica": {
+      "n": 21,
+      "auc": 0.688
+    },
+    "North America": {
+      "n": 14,
+      "auc": 0.848
+    },
+    "South America": {
+      "n": 14,
+      "auc": 0.692
+    }
+  },
+  "ablation": {
+    "v2 full": {
+      "historical (all, pre-1700)": 0.716,
+      "pre-Columbian": 0.66,
+      "colonial (1500-1700)": 0.776,
+      "modern >= 100k": 0.746
+    },
+    "no humid-tropics soil limit": {
+      "historical (all, pre-1700)": 0.677,
+      "pre-Columbian": 0.618,
+      "colonial (1500-1700)": 0.74,
+      "modern >= 100k": 0.709
+    },
+    "no irrigation": {
+      "historical (all, pre-1700)": 0.708,
+      "pre-Columbian": 0.65,
+      "colonial (1500-1700)": 0.769,
+      "modern >= 100k": 0.729
+    },
+    "neither (v1-like agro)": {
+      "historical (all, pre-1700)": 0.671,
+      "pre-Columbian": 0.609,
+      "colonial (1500-1700)": 0.736,
+      "modern >= 100k": 0.692
+    },
+    "v2.0 a-priori AHP (agro < water)": {
+      "historical (all, pre-1700)": 0.704,
+      "pre-Columbian": 0.644,
+      "colonial (1500-1700)": 0.768,
+      "modern >= 100k": 0.738
+    },
+    "terrestrial weight set": {
+      "historical (all, pre-1700)": 0.676,
+      "pre-Columbian": 0.629,
+      "colonial (1500-1700)": 0.727,
+      "modern >= 100k": 0.714
+    },
+    "equal weights": {
+      "historical (all, pre-1700)": 0.661,
+      "pre-Columbian": 0.607,
+      "colonial (1500-1700)": 0.719,
+      "modern >= 100k": 0.704
+    }
+  },
+  "empirical_weights": {
+    "coef_raw": {
+      "water": 0.785,
+      "nodality": 1.651,
+      "agro": 4.024,
+      "hinterland": 0.719,
+      "market": -3.859,
+      "terrain": -0.889
+    },
+    "weights_nonneg_normalised": {
+      "water": 0.109,
+      "nodality": 0.23,
+      "agro": 0.561,
+      "hinterland": 0.1,
+      "market": 0.0,
+      "terrain": 0.0
+    },
+    "ahp": {
+      "water": 0.274,
+      "nodality": 0.154,
+      "agro": 0.274,
+      "hinterland": 0.154,
+      "market": 0.089,
+      "terrain": 0.056
+    },
+    "spatial_cv_auc_logit": 0.775,
+    "spatial_cv_auc_ahp": 0.633,
+    "folds": [
+      {
+        "logit": 0.739,
+        "ahp": 0.683,
+        "n_pos": 6
+      },
+      {
+        "logit": 0.728,
+        "ahp": 0.652,
+        "n_pos": 14
+      },
+      {
+        "logit": 0.764,
+        "ahp": 0.617,
+        "n_pos": 15
+      },
+      {
+        "logit": 0.914,
+        "ahp": 0.566,
+        "n_pos": 7
+      },
+      {
+        "logit": 0.728,
+        "ahp": 0.646,
+        "n_pos": 18
+      }
+    ]
+  },
+  "auc_weight_uncertainty": {
+    "historical": {
+      "p5": 0.692,
+      "median": 0.716,
+      "p95": 0.734
+    },
+    "modern": {
+      "p5": 0.723,
+      "median": 0.743,
+      "p95": 0.755
+    }
+  },
+  "historical_below_median": [
+    {
+      "name": "Tikal",
+      "percentile": 46.9
+    },
+    {
+      "name": "Palenque",
+      "percentile": 31.4
+    },
+    {
+      "name": "Kaminaljuyu",
+      "percentile": 46.2
+    },
+    {
+      "name": "Paquime",
+      "percentile": 35.6
+    },
+    {
+      "name": "Chaco Canyon",
+      "percentile": 27.0
+    },
+    {
+      "name": "Cajamarca",
+      "percentile": 38.0
+    },
+    {
+      "name": "Huanuco Pampa",
+      "percentile": 44.0
+    },
+    {
+      "name": "Quito",
+      "percentile": 43.2
+    },
+    {
+      "name": "Tomebamba (Cuenca)",
+      "percentile": 43.3
+    },
+    {
+      "name": "Hunza (Tunja)",
+      "percentile": 46.4
+    },
+    {
+      "name": "Antigua Guatemala",
+      "percentile": 44.6
+    },
+    {
+      "name": "La Paz",
+      "percentile": 35.8
+    },
+    {
+      "name": "Arequipa",
+      "percentile": 0.0
+    },
+    {
+      "name": "Santiago",
+      "percentile": 44.5
+    }
+  ]
+}

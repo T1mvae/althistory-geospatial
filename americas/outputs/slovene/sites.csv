@@ -1,0 +1,201 @@
+rank,tier,lon,lat,score,water,nodality,agro,hinterland,market,terrain,culture,share,second,second_share,mixed,nearest_modern,modern_km,row,col,robustness
+1,1,-105.407,21.636,0.84,1.0,0.93,1.0,0.93,0.43,0.99,Aztec Empire (Mexica),0.79,Apalachee,0.08,False,Tepic,55,316,327,1.0
+2,1,-95.703,18.755,0.734,0.91,0.91,0.95,0.94,0.44,0.98,Aztec Empire (Mexica),0.51,Apalachee,0.12,False,Veracruz,66,335,376,1.0
+3,1,-97.863,22.279,0.722,1.0,0.93,0.95,0.88,0.44,0.98,Aztec Empire (Mexica),0.45,Apalachee,0.12,False,Tampico,1,315,366,0.95
+4,1,-69.953,-15.557,0.704,0.95,0.0,1.0,0.92,0.32,0.93,Inca Empire,1.0,Tupinamba alliances,0.0,False,Juliaca,20,524,515,1.0
+5,1,-77.059,38.973,0.7,1.0,1.0,0.95,0.92,0.82,0.92,Slovene Tsardom,0.36,Tsenacommacah (vassal),0.18,False,Washington,8,225,468,1.0
+6,1,-87.976,37.79,0.692,1.0,1.0,0.94,0.93,1.0,0.99,Slovene Tsardom,0.2,"Mogilyane (Cahokia, vassal)",0.13,False,Evansville,42,232,419,1.0
+7,1,-99.747,16.774,0.676,0.85,0.0,1.0,0.83,0.34,0.9,Aztec Empire (Mexica),0.77,Apalachee,0.1,False,Acapulco de Juárez,19,345,354,0.95
+8,1,-90.516,16.37,0.663,1.0,0.87,0.74,0.67,0.61,0.96,Mayapan (Maya),0.53,Apalachee,0.11,False,Cobán,101,349,403,1.0
+9,1,-91.701,31.074,0.656,1.0,1.0,0.94,0.93,0.9,0.99,Natchez,0.16,Caddo Principality,0.13,True,Baton Rouge,85,268,400,1.0
+10,1,-81.155,-4.795,0.651,0.84,0.76,0.87,0.73,0.19,0.92,Inca Empire,0.96,Tairona,0.04,False,Sullana,53,466,454,1.0
+11,1,-67.196,-18.724,0.642,0.52,0.0,0.96,0.86,0.46,1.0,Inca Empire,1.0,Tupinamba alliances,0.0,False,Oruro,84,541,529,0.3
+12,1,-66.283,45.269,0.638,1.0,1.0,0.7,0.66,0.47,0.92,Slovene Tsardom,0.68,Inini (Cree),0.12,False,Moncton,147,188,509,1.0
+13,1,-91.231,42.951,0.638,1.0,1.0,0.83,0.78,0.86,0.93,Slovene Tsardom,0.24,"Mogilyane (Cahokia, vassal)",0.16,False,Cedar Rapids,110,204,406,1.0
+14,1,-72.418,41.375,0.636,0.95,0.93,0.86,0.81,0.46,0.89,Slovene Tsardom,0.45,Tsenacommacah (vassal),0.2,False,New Haven,43,211,487,0.98
+15,1,-83.402,34.657,0.631,1.0,1.0,0.92,0.83,0.92,0.81,Etowah (Coosa),0.15,Tsenacommacah (vassal),0.14,True,Athens,77,249,440,1.0
+16,1,-85.827,12.078,0.63,1.0,0.0,0.98,0.87,0.52,0.99,Mayapan (Maya),0.55,Tairona,0.12,False,Masaya,31,373,428,1.0
+17,1,-63.052,-16.783,0.625,1.0,0.0,1.0,0.93,0.82,0.99,Inca Empire,1.0,Tupinamba alliances,0.0,False,Santa Cruz de la Sierra,112,530,552,1.0
+18,1,-73.282,46.125,0.619,1.0,1.0,0.67,0.64,0.66,0.94,Slovene Tsardom,0.56,Inini (Cree),0.12,False,Terrebonne,55,186,480,1.0
+19,1,-109.233,25.809,0.612,0.95,0.0,0.88,0.86,0.35,1.0,Aztec Empire (Mexica),0.78,Apalachee,0.14,False,Los Mochis,23,291,311,1.0
+20,1,-77.888,34.187,0.607,0.95,0.91,0.9,0.89,0.5,0.98,Slovene Tsardom,0.19,Tsenacommacah (vassal),0.18,True,Wilmington,7,251,466,0.87
+21,1,-75.601,-5.048,0.607,1.0,1.0,0.8,0.69,0.58,0.99,Omagua,0.7,Inca Empire,0.3,False,Iquitos,297,467,485,1.0
+22,1,-71.726,-11.68,0.605,1.0,0.0,0.8,0.71,0.61,0.92,Inca Empire,1.0,Tupinamba alliances,0.0,False,Cusco,207,503,506,1.0
+23,1,-82.884,38.729,0.591,1.0,0.0,0.95,0.9,0.96,0.89,Slovene Tsardom,0.26,Tsenacommacah (vassal),0.13,False,Meads,38,227,442,0.88
+24,1,-66.112,-10.898,0.59,1.0,1.0,0.82,0.8,0.87,0.98,unclaimed,1.0,Tupinamba alliances,0.0,False,Rio Branco,212,498,537,1.0
+25,1,-76.215,-13.632,0.588,0.86,0.0,0.88,0.71,0.15,0.88,Inca Empire,1.0,Tupinamba alliances,0.0,False,Chincha Alta,26,514,481,0.97
+26,1,-67.497,6.234,0.581,1.0,1.0,1.0,0.97,0.91,0.98,Orinoco union,0.26,Timoto-Cuica,0.17,False,Puerto Ayacucho,64,403,529,1.0
+27,1,-85.102,29.699,0.576,1.0,0.85,0.9,0.89,0.41,0.99,Etowah (Coosa),0.13,Apalachee,0.13,True,Tallahassee,114,276,432,1.0
+28,1,-52.658,-3.832,0.575,1.0,1.0,1.0,0.91,0.92,0.92,Tapajos,0.65,Marajoara,0.26,False,Altamira,86,455,611,1.0
+29,1,-61.704,50.172,0.572,0.91,1.0,0.64,0.57,0.2,0.96,Slovene Tsardom,0.72,Inini (Cree),0.19,False,Sydney,462,160,520,1.0
+30,1,-79.896,0.283,0.569,0.95,0.0,1.0,0.9,0.38,0.82,Inca Empire,0.51,Tairona,0.21,False,Esmeraldas,79,438,461,1.0
+31,2,-102.733,20.383,0.753,1.0,0.0,1.0,0.89,0.73,0.83,Aztec Empire (Mexica),0.76,Apalachee,0.08,False,Tonalá,58,324,340,1.0
+32,2,-98.207,16.307,0.71,0.9,0.0,1.0,0.91,0.38,0.88,Aztec Empire (Mexica),0.8,Apalachee,0.08,False,Oaxaca,178,348,362,0.95
+33,2,-99.025,19.874,0.697,0.95,0.0,0.98,0.8,0.65,0.89,Aztec Empire (Mexica),0.7,Apalachee,0.09,False,Ojo de Agua,21,328,359,1.0
+34,2,-92.655,18.492,0.693,1.0,1.0,0.91,0.73,0.39,1.0,Aztec Empire (Mexica),0.3,Mayapan (Maya),0.22,True,Villahermosa,63,337,392,1.0
+35,2,-68.981,-16.674,0.683,0.95,0.0,1.0,0.76,0.41,0.98,Inca Empire,1.0,Tupinamba alliances,0.0,False,La Paz,90,530,520,1.0
+36,2,-90.246,38.865,0.677,1.0,1.0,0.93,0.91,1.0,0.94,Slovene Tsardom,0.17,"Mogilyane (Cahokia, vassal)",0.17,True,St. Louis,26,226,409,1.0
+37,2,-79.886,40.358,0.676,1.0,1.0,0.94,0.87,0.81,0.89,Slovene Tsardom,0.29,Tsenacommacah (vassal),0.16,False,Pittsburgh,13,218,455,1.0
+38,2,-104.751,19.349,0.67,0.93,0.0,1.0,0.8,0.34,0.57,Aztec Empire (Mexica),0.8,Apalachee,0.08,False,Manzanillo,50,329,329,1.0
+39,2,-84.028,35.954,0.665,1.0,1.0,0.94,0.88,0.93,0.93,Slovene Tsardom,0.18,Tsenacommacah (vassal),0.13,True,Knoxville,9,242,437,1.0
+40,2,-102.32,18.071,0.661,0.85,0.53,0.9,0.7,0.36,0.78,Aztec Empire (Mexica),0.72,Apalachee,0.11,False,Uruapan,151,337,341,1.0
+41,2,-80.338,36.28,0.655,1.0,1.0,0.92,0.88,0.92,0.91,Slovene Tsardom,0.19,Tsenacommacah (vassal),0.16,True,Winston-Salem,21,240,454,1.0
+42,2,-101.195,20.477,0.653,0.6,0.0,1.0,0.91,0.74,0.94,Aztec Empire (Mexica),0.64,Apalachee,0.11,False,Salamanca,10,324,348,1.0
+43,2,-76.67,35.993,0.652,0.95,0.93,0.92,0.91,0.63,0.99,Slovene Tsardom,0.31,Tsenacommacah (vassal),0.2,False,Chesapeake,98,241,471,1.0
+44,2,-89.254,36.843,0.645,0.93,0.7,0.94,0.93,1.0,1.0,Slovene Tsardom,0.18,"Mogilyane (Cahokia, vassal)",0.14,True,Clarksville,172,237,413,1.0
+45,2,-97.368,20.855,0.637,0.83,0.0,0.97,0.91,0.46,0.96,Aztec Empire (Mexica),0.55,Apalachee,0.11,False,Poza Rica de Hidalgo,37,323,368,1.0
+46,2,-65.954,-17.824,0.636,1.0,0.0,1.0,0.61,0.53,0.51,Inca Empire,1.0,Tupinamba alliances,0.0,False,Sacaba,48,536,536,1.0
+47,2,-79.724,-2.079,0.632,0.95,0.0,1.0,0.98,0.51,1.0,Inca Empire,0.68,Tairona,0.18,False,Milagro,15,451,462,1.0
+48,2,-103.313,22.145,0.629,0.6,0.0,1.0,0.79,0.67,0.61,Aztec Empire (Mexica),0.73,Apalachee,0.09,False,Zacatecas,102,314,338,1.0
+49,2,-65.29,-19.303,0.627,1.0,0.0,1.0,0.64,0.52,0.31,Inca Empire,1.0,Tupinamba alliances,0.0,False,Sucre,30,544,539,1.0
+50,2,-95.438,28.931,0.626,1.0,1.0,0.95,0.95,0.52,0.99,Natchez,0.22,Apalachee,0.13,False,Pearland,71,279,381,0.93
+51,2,-94.065,16.102,0.623,0.88,0.0,0.97,0.77,0.39,0.98,Aztec Empire (Mexica),0.54,Apalachee,0.11,False,Tuxtla,124,350,384,1.0
+52,2,-91.142,18.528,0.62,0.93,0.0,0.91,0.9,0.58,0.99,Mayapan (Maya),0.37,Aztec Empire (Mexica),0.18,False,Ciudad del Carmen,73,337,400,1.0
+53,2,-83.628,10.811,0.62,1.0,0.81,0.78,0.76,0.31,0.99,Mayapan (Maya),0.49,Tairona,0.13,False,San José,109,380,440,1.0
+54,2,-74.689,45.06,0.62,1.0,1.0,0.7,0.67,0.66,0.98,Slovene Tsardom,0.49,Tsenacommacah (vassal),0.14,False,Nepean,86,192,475,1.0
+55,2,-87.98,30.78,0.617,1.0,0.93,0.93,0.91,0.69,0.98,Natchez,0.14,Etowah (Coosa),0.12,True,Mobile,11,270,418,1.0
+56,2,-107.826,24.677,0.615,0.89,0.0,0.87,0.63,0.32,0.99,Aztec Empire (Mexica),0.78,Apalachee,0.1,False,Culiacán,45,298,317,1.0
+57,2,-96.676,15.831,0.614,0.86,0.0,1.0,0.61,0.31,0.64,Aztec Empire (Mexica),0.79,Apalachee,0.07,False,Oaxaca,136,351,370,0.58
+58,2,-91.201,14.007,0.613,0.84,0.0,0.96,0.93,0.35,0.98,Mayapan (Maya),0.5,Aztec Empire (Mexica),0.12,False,Santa Lucía Cotzumalguapa,41,362,399,0.97
+59,2,-95.917,41.088,0.61,1.0,1.0,0.87,0.84,0.91,0.94,"Mogilyane (Cahokia, vassal)",0.15,Caddo Principality,0.14,True,Omaha,18,213,385,1.0
+60,2,-88.783,13.322,0.608,0.79,0.91,0.96,0.85,0.39,0.99,Mayapan (Maya),0.36,Tairona,0.15,False,Soyapango,57,366,412,1.0
+61,2,-93.109,44.962,0.607,1.0,1.0,0.81,0.74,0.73,0.94,Slovene Tsardom,0.25,Angel Mounds (vassal),0.12,False,Saint Paul,2,193,399,1.0
+62,2,-67.647,-17.43,0.606,0.44,0.0,1.0,0.75,0.49,0.86,Inca Empire,1.0,Tupinamba alliances,0.0,False,Oruro,84,534,527,1.0
+63,2,-89.161,29.298,0.605,1.0,1.0,0.93,0.93,0.33,1.0,Natchez,0.16,Apalachee,0.11,True,New Orleans,114,278,412,0.9
+64,2,-90.423,19.811,0.605,0.92,0.0,0.91,0.86,0.53,0.96,Mayapan (Maya),0.45,Apalachee,0.13,False,Campeche,10,330,404,1.0
+65,2,-87.304,12.975,0.605,0.95,0.0,0.96,0.9,0.5,1.0,Mayapan (Maya),0.49,Tairona,0.12,False,Chinandega,42,368,420,0.68
+66,2,-80.946,32.05,0.6,1.0,1.0,0.88,0.88,0.58,0.99,Etowah (Coosa),0.17,Tsenacommacah (vassal),0.16,True,Savannah,14,263,452,1.0
+67,2,-84.659,40.415,0.599,1.0,0.0,0.94,0.94,0.96,0.97,Slovene Tsardom,0.28,Angel Mounds (vassal),0.13,False,Dayton,83,218,434,1.0
+68,2,-85.557,38.738,0.599,1.0,0.0,0.95,0.92,1.0,0.96,Slovene Tsardom,0.24,"Mogilyane (Cahokia, vassal)",0.11,False,Louisville,56,227,430,1.0
+69,2,-97.993,18.841,0.597,0.6,0.0,0.98,0.73,0.63,0.7,Aztec Empire (Mexica),0.67,Apalachee,0.1,False,Puebla,32,334,364,1.0
+70,2,-85.64,10.632,0.596,0.93,0.0,0.98,0.87,0.35,0.86,Mayapan (Maya),0.55,Tairona,0.13,False,Masaya,157,381,429,1.0
+71,2,-80.794,-6.257,0.594,0.85,0.0,0.88,0.73,0.17,0.99,Inca Empire,0.97,Tairona,0.03,False,Chiclayo,118,474,456,0.97
+72,2,-87.155,40.219,0.591,1.0,0.0,0.94,0.93,0.97,0.97,Slovene Tsardom,0.22,"Mogilyane (Cahokia, vassal)",0.12,False,Indianapolis,98,219,423,0.27
+73,2,-99.173,21.672,0.59,1.0,0.0,0.98,0.73,0.61,0.42,Aztec Empire (Mexica),0.43,Apalachee,0.14,False,Ciudad Valles,39,318,359,0.95
+74,2,-96.944,17.262,0.59,0.6,0.0,0.98,0.63,0.54,0.58,Aztec Empire (Mexica),0.79,Apalachee,0.07,False,Oaxaca,32,343,369,0.63
+75,2,-92.91,15.232,0.589,0.88,0.0,0.96,0.78,0.36,0.99,Aztec Empire (Mexica),0.38,Mayapan (Maya),0.2,False,Tapachula,78,355,390,1.0
+76,2,-90.056,35.532,0.588,1.0,0.0,0.95,0.94,1.0,1.0,Slovene Tsardom,0.16,"Mogilyane (Cahokia, vassal)",0.13,True,Memphis,42,244,409,1.0
+77,2,-73.449,-4.365,0.587,1.0,1.0,0.8,0.71,0.59,0.97,Omagua,0.78,Inca Empire,0.17,False,Iquitos,71,463,497,1.0
+78,2,-81.292,39.453,0.583,1.0,0.0,0.94,0.9,0.9,0.89,Slovene Tsardom,0.27,Tsenacommacah (vassal),0.14,False,Pittsburgh,155,223,449,0.87
+79,2,-83.271,41.531,0.582,0.95,0.0,0.94,0.94,0.81,0.99,Slovene Tsardom,0.33,Tsenacommacah (vassal),0.15,False,Toledo,27,212,440,0.98
+80,2,-90.839,34.222,0.58,1.0,0.0,0.94,0.94,1.0,0.99,Slovene Tsardom,0.15,Caddo Principality,0.14,True,New South Memphis,119,251,405,1.0
+81,2,-68.428,-12.477,0.579,1.0,0.0,0.82,0.81,0.73,0.98,Inca Empire,1.0,Tupinamba alliances,0.0,False,Rio Branco,286,507,524,0.97
+82,2,-90.837,40.901,0.579,1.0,0.0,0.92,0.91,0.97,0.97,Slovene Tsardom,0.19,"Mogilyane (Cahokia, vassal)",0.17,True,Davenport,72,215,407,1.0
+83,2,-104.14,20.829,0.578,0.46,0.0,1.0,0.66,0.6,0.53,Aztec Empire (Mexica),0.79,Apalachee,0.08,False,Zapopan,79,321,333,1.0
+84,2,-88.126,35.75,0.577,1.0,0.0,0.94,0.91,1.0,0.96,Slovene Tsardom,0.15,"Mogilyane (Cahokia, vassal)",0.12,True,Clarksville,110,243,418,1.0
+85,2,-91.175,32.74,0.576,1.0,0.0,0.94,0.94,1.0,0.99,Natchez,0.15,Caddo Principality,0.14,True,Jackson,104,259,403,1.0
+86,2,-77.21,37.307,0.576,0.95,0.0,0.94,0.92,0.8,0.96,Slovene Tsardom,0.34,Tsenacommacah (vassal),0.19,False,Richmond,35,234,468,1.0
+87,2,-79.214,33.302,0.575,0.95,0.72,0.89,0.89,0.5,0.98,Tsenacommacah (vassal),0.18,Etowah (Coosa),0.16,True,North Charleston,86,256,460,1.0
+88,2,-80.261,-3.346,0.574,0.84,0.0,0.88,0.62,0.33,0.99,Inca Empire,0.9,Tairona,0.07,False,Machala,34,458,459,0.98
+89,2,-64.981,-11.834,0.573,1.0,1.0,0.82,0.81,0.88,0.98,unclaimed,1.0,Tupinamba alliances,0.0,False,Ji Paraná,346,503,543,1.0
+90,2,-75.41,39.655,0.573,0.95,0.0,0.93,0.91,0.69,0.98,Slovene Tsardom,0.38,Tsenacommacah (vassal),0.2,False,Philadelphia,39,221,475,1.0
+91,2,-87.658,41.709,0.572,0.95,0.0,0.93,0.92,0.81,0.99,Slovene Tsardom,0.28,Angel Mounds (vassal),0.13,False,Chicago,15,211,421,1.0
+92,2,-63.255,45.372,0.572,0.95,0.0,0.82,0.76,0.4,0.86,Slovene Tsardom,0.8,Tsenacommacah (vassal),0.09,False,Dartmouth,81,186,521,0.85
+93,2,-64.597,-15.84,0.571,1.0,1.0,0.8,0.71,0.73,0.99,Inca Empire,1.0,Tupinamba alliances,0.0,False,Sacaba,231,525,544,0.78
+94,2,-70.433,-12.435,0.57,1.0,0.0,0.8,0.68,0.57,0.94,Inca Empire,1.0,Tupinamba alliances,0.0,False,Cusco,206,507,513,0.95
+95,2,-106.18,23.015,0.57,0.86,0.0,0.66,0.68,0.35,0.98,Aztec Empire (Mexica),0.79,Apalachee,0.08,False,Mazatlán,33,308,324,1.0
+96,2,-61.045,45.901,0.569,0.95,0.0,0.84,0.77,0.26,0.88,Slovene Tsardom,0.83,Inini (Cree),0.09,False,Sydney,71,182,529,0.9
+97,2,-86.016,13.525,0.569,1.0,0.0,0.95,0.67,0.61,0.45,Mayapan (Maya),0.53,Tairona,0.09,False,Matagalpa,67,365,427,1.0
+98,2,-92.016,38.632,0.568,1.0,0.0,0.92,0.89,0.98,0.92,"Mogilyane (Cahokia, vassal)",0.16,Slovene Tsardom,0.16,True,St. Louis,157,227,401,0.48
+99,2,-92.365,34.732,0.567,1.0,0.0,0.94,0.92,1.0,0.92,Caddo Principality,0.16,Natchez,0.14,True,Little Rock,7,248,398,1.0
+100,2,-54.698,-2.477,0.566,1.0,1.0,0.82,0.81,0.78,0.9,Tapajos,0.78,Omagua,0.08,False,Santarém,3,448,600,0.93
+101,2,-78.627,-9.018,0.566,0.86,0.0,0.88,0.62,0.17,0.84,Inca Empire,1.0,Tupinamba alliances,0.0,False,Chimbote,7,489,468,0.93
+102,2,-86.812,34.655,0.565,1.0,0.0,0.94,0.9,0.98,0.98,Etowah (Coosa),0.12,Slovene Tsardom,0.12,True,Huntsville,22,249,424,0.87
+103,2,-56.307,47.806,0.563,0.95,0.0,0.81,0.76,0.38,0.88,Slovene Tsardom,0.8,Tsenacommacah (vassal),0.11,False,St. John's,270,169,544,0.73
+104,2,-71.217,-10.23,0.561,1.0,0.0,0.82,0.8,0.77,0.95,Inca Empire,0.8,Omagua,0.2,False,Rio Branco,374,495,509,0.98
+105,2,-93.649,39.32,0.561,1.0,0.0,0.91,0.89,0.97,0.98,"Mogilyane (Cahokia, vassal)",0.17,Slovene Tsardom,0.14,True,East Independence,65,223,394,0.48
+106,2,-57.759,-25.264,0.561,1.0,1.0,1.0,0.99,0.67,0.99,unclaimed,1.0,Tupinamba alliances,0.0,False,Asunción,11,576,575,1.0
+107,2,-75.597,37.989,0.56,0.95,0.0,0.93,0.92,0.54,0.99,Slovene Tsardom,0.37,Tsenacommacah (vassal),0.19,False,East Hampton,124,230,475,0.9
+108,2,-67.553,-11.405,0.56,1.0,0.0,0.82,0.8,0.84,0.96,Inca Empire,1.0,Tupinamba alliances,0.0,False,Rio Branco,161,501,529,0.78
+109,2,-59.422,-24.517,0.56,1.0,0.0,1.0,0.99,0.86,1.0,unclaimed,1.0,Tupinamba alliances,0.0,False,Asunción,198,572,567,0.97
+110,2,-79.535,-7.546,0.56,0.84,0.0,0.88,0.59,0.18,0.92,Inca Empire,0.98,Tairona,0.02,False,Trujillo,84,481,463,0.88
+111,2,-86.575,33.182,0.559,1.0,0.0,0.93,0.9,0.98,0.96,Etowah (Coosa),0.13,Tsenacommacah (vassal),0.12,True,Birmingham,43,257,425,0.92
+112,2,-71.064,42.419,0.559,0.95,0.0,0.9,0.83,0.44,0.95,Slovene Tsardom,0.51,Tsenacommacah (vassal),0.21,False,Boston,6,205,492,0.98
+113,2,-85.106,34.293,0.557,1.0,0.0,0.93,0.89,0.95,0.92,Etowah (Coosa),0.14,Tsenacommacah (vassal),0.12,True,Sandy Springs,78,251,432,0.87
+114,2,-101.466,29.698,0.557,1.0,1.0,0.85,0.71,0.44,0.91,Natchez,0.37,Apalachee,0.15,False,Ciudad Acuña,64,273,352,1.0
+115,2,-52.274,-1.761,0.556,1.0,1.0,0.8,0.75,0.76,0.99,Tapajos,0.71,Marajoara,0.21,False,Altamira,160,443,613,0.98
+116,2,-64.728,46.268,0.555,0.95,0.0,0.77,0.75,0.48,0.93,Slovene Tsardom,0.75,Tsenacommacah (vassal),0.1,False,Moncton,20,182,514,0.92
+117,2,-65.251,-14.005,0.555,1.0,0.0,0.82,0.81,0.84,0.99,Inca Empire,1.0,Tupinamba alliances,0.0,False,Sacaba,386,515,541,0.85
+118,2,-82.496,36.683,0.555,1.0,0.0,0.93,0.84,0.9,0.78,Slovene Tsardom,0.21,Tsenacommacah (vassal),0.14,True,Knoxville,150,238,444,1.0
+119,2,-109.658,23.613,0.554,0.93,0.0,0.88,0.54,0.14,0.77,Aztec Empire (Mexica),0.76,Apalachee,0.11,False,Los Mochis,251,303,307,0.68
+120,2,-74.135,40.717,0.554,0.95,0.0,0.92,0.88,0.6,0.95,Slovene Tsardom,0.38,Tsenacommacah (vassal),0.22,False,Newark,3,215,480,0.95
+121,2,-64.783,-3.198,0.553,1.0,1.0,0.8,0.71,0.59,0.97,Omagua,0.73,Tairona,0.11,False,Manacapuru,462,455,545,0.87
+122,2,-64.434,-20.602,0.551,0.9,0.0,1.0,0.51,0.52,0.0,Inca Empire,1.0,Tupinamba alliances,0.0,False,Tarija,108,551,543,0.87
+123,2,-67.863,-3.081,0.551,1.0,1.0,0.8,0.69,0.59,0.98,Omagua,0.85,Tairona,0.1,False,Iquitos,602,455,528,0.97
+124,2,-94.141,35.408,0.55,1.0,0.0,0.93,0.88,0.97,0.95,Caddo Principality,0.18,Natchez,0.13,True,Broken Arrow,165,244,390,1.0
+125,2,-78.834,39.214,0.549,1.0,0.0,0.92,0.75,0.85,0.61,Slovene Tsardom,0.32,Tsenacommacah (vassal),0.17,False,Washington,159,224,460,1.0
+126,2,-63.129,-18.24,0.549,0.71,0.0,0.9,0.77,0.62,0.92,Inca Empire,1.0,Tupinamba alliances,0.0,False,Santa Cruz de la Sierra,50,538,551,0.85
+127,2,-79.759,34.973,0.548,1.0,0.0,0.91,0.88,0.87,0.94,Tsenacommacah (vassal),0.17,Slovene Tsardom,0.17,True,Fayetteville,80,247,457,0.75
+128,2,-104.418,23.149,0.547,0.6,0.0,1.0,0.63,0.55,0.33,Aztec Empire (Mexica),0.65,Apalachee,0.13,False,Victoria de Durango,99,308,333,0.98
+129,2,-53.645,47.25,0.547,0.95,0.0,0.79,0.74,0.26,0.92,Slovene Tsardom,0.78,Tsenacommacah (vassal),0.14,False,St. John's,78,170,555,0.88
+130,2,-82.609,32.072,0.546,0.6,1.0,0.89,0.87,0.86,0.96,Etowah (Coosa),0.16,Tsenacommacah (vassal),0.16,True,Savannah,142,263,444,0.9
+131,2,-85.104,32.636,0.546,1.0,0.0,0.91,0.89,0.96,0.93,Etowah (Coosa),0.15,Tsenacommacah (vassal),0.13,True,South Fulton,113,260,432,0.92
+132,2,-73.93,-10.179,0.546,1.0,0.0,0.82,0.78,0.62,0.96,Inca Empire,0.56,Omagua,0.44,True,Pucallpa,211,495,494,0.98
+133,2,-104.33,29.49,0.544,1.0,0.91,0.86,0.74,0.37,0.9,Natchez,0.37,Apalachee,0.16,False,Ciudad Delicias,182,273,338,1.0
+134,2,-58.487,47.699,0.544,0.95,0.0,0.82,0.68,0.27,0.76,Slovene Tsardom,0.81,Inini (Cree),0.1,False,Sydney,216,171,536,0.97
+135,2,-63.597,-23.377,0.544,0.6,0.0,1.0,0.99,0.7,0.99,unclaimed,1.0,Tupinamba alliances,0.0,False,San Salvador de Jujuy,194,566,546,0.88
+136,2,-81.418,41.696,0.543,0.95,0.0,0.89,0.8,0.67,0.91,Slovene Tsardom,0.34,Tsenacommacah (vassal),0.15,False,Cleveland,31,211,448,1.0
+137,2,-96.424,30.715,0.543,1.0,0.0,0.94,0.93,0.95,0.97,Natchez,0.25,Caddo Principality,0.15,False,College Station,12,269,377,0.87
+138,2,-70.373,-18.312,0.542,0.9,0.0,0.88,0.48,0.18,0.89,Inca Empire,1.0,Tupinamba alliances,0.0,False,Arica,19,539,512,0.8
+139,2,-83.619,12.8,0.542,0.95,0.52,0.77,0.72,0.35,0.98,Mayapan (Maya),0.34,Tairona,0.15,False,Matagalpa,249,369,440,1.0
+140,2,-90.616,30.001,0.542,1.0,0.0,0.94,0.93,0.66,0.99,Natchez,0.17,Caddo Principality,0.11,True,Metairie Terrace,43,274,405,0.9
+141,2,-95.289,39.811,0.541,1.0,0.0,0.89,0.86,0.94,0.94,"Mogilyane (Cahokia, vassal)",0.16,Caddo Principality,0.14,True,Topeka,91,220,387,0.48
+142,2,-95.708,35.896,0.54,1.0,0.0,0.92,0.9,0.97,0.94,Caddo Principality,0.2,Natchez,0.13,False,Broken Arrow,18,241,383,0.98
+143,2,-61.651,-15.543,0.54,0.6,0.0,1.0,0.96,0.99,0.89,unclaimed,1.0,Tupinamba alliances,0.0,False,Santa Cruz de la Sierra,297,523,560,0.9
+144,2,-80.796,-1.159,0.537,0.81,0.0,0.88,0.6,0.3,0.82,Inca Empire,0.83,Tairona,0.09,False,Manta,24,446,456,0.88
+145,2,-97.788,23.732,0.537,0.95,0.0,0.84,0.74,0.35,0.96,Aztec Empire (Mexica),0.35,Natchez,0.14,False,Ciudad Victoria,137,307,367,1.0
+146,2,-97.006,28.313,0.537,0.95,0.0,0.95,0.95,0.57,0.99,Natchez,0.23,Apalachee,0.15,False,Corpus Christi,68,282,373,1.0
+147,2,-70.335,-9.157,0.536,1.0,0.0,0.82,0.8,0.74,0.96,Inca Empire,0.82,Omagua,0.18,False,Rio Branco,291,489,514,0.68
+148,2,-88.31,18.756,0.536,0.95,0.0,0.87,0.77,0.56,0.98,Mayapan (Maya),0.32,Apalachee,0.17,False,Chetumal,26,336,415,1.0
+149,2,-82.537,42.836,0.535,1.0,0.0,0.79,0.77,0.64,0.98,Slovene Tsardom,0.38,Tsenacommacah (vassal),0.14,False,Sterling Heights,49,205,443,0.98
+150,2,-82.149,33.723,0.534,1.0,0.0,0.9,0.87,0.91,0.95,Etowah (Coosa),0.17,Tsenacommacah (vassal),0.15,True,Columbia,107,254,446,0.98
+151,2,-63.345,-15.14,0.533,0.52,0.0,1.0,0.94,0.93,0.97,unclaimed,1.0,Tupinamba alliances,0.0,False,Santa Cruz de la Sierra,294,521,551,0.77
+152,2,-93.679,29.912,0.532,0.95,0.0,0.95,0.94,0.65,1.0,Natchez,0.21,Angel Mounds (vassal),0.13,False,Beaumont,45,274,390,0.98
+153,2,-97.388,31.95,0.532,1.0,0.0,0.94,0.91,0.98,0.94,Natchez,0.24,Caddo Principality,0.19,True,Waco,50,262,373,0.87
+154,2,-97.124,36.751,0.532,1.0,0.0,0.9,0.88,0.96,0.97,Caddo Principality,0.21,Natchez,0.12,False,Wichita,106,236,377,0.95
+155,2,-74.692,9.571,0.532,1.0,0.0,0.99,0.96,0.63,0.96,Zenu,0.23,Tairona,0.23,True,Magangué,37,386,489,1.0
+156,2,-114.616,32.63,0.531,1.0,0.91,0.88,0.84,0.42,0.97,Pueblo-Hohokam,0.53,Angel Mounds (vassal),0.11,False,San Luis Río Colorado,24,250,293,0.88
+157,2,-64.623,44.18,0.53,0.95,0.0,0.75,0.73,0.31,0.94,Slovene Tsardom,0.71,Tsenacommacah (vassal),0.11,False,Halifax,97,193,517,0.83
+158,2,-58.759,-3.303,0.53,1.0,1.0,0.8,0.76,0.58,0.98,Tapajos,0.61,Omagua,0.27,False,Itacoatiara,39,454,578,0.82
+159,2,-85.103,31.166,0.53,1.0,0.0,0.9,0.89,0.81,0.97,Etowah (Coosa),0.14,Tsenacommacah (vassal),0.13,True,Tallahassee,112,268,432,0.9
+160,2,-77.523,-11.229,0.53,0.9,0.0,0.88,0.5,0.13,0.73,Inca Empire,1.0,Tupinamba alliances,0.0,False,Callao,100,501,474,0.72
+161,2,-69.879,5.981,0.528,1.0,0.0,1.0,0.98,0.92,0.98,Muisca,0.22,Orinoco union,0.21,True,Puerto Ayacucho,256,405,516,0.82
+162,2,-100.042,18.199,0.526,0.37,0.0,1.0,0.62,0.56,0.29,Aztec Empire (Mexica),0.76,Apalachee,0.09,False,Iguala de la Independencia,55,337,353,0.85
+163,2,-79.992,9.33,0.525,1.0,1.0,0.82,0.76,0.23,0.86,Tairona,0.23,Zenu,0.22,True,Panamá,63,388,460,0.72
+164,2,-61.531,-17.179,0.525,0.6,0.0,0.88,0.86,0.84,0.92,Inca Empire,1.0,Tupinamba alliances,0.0,False,Santa Cruz de la Sierra,187,532,560,0.77
+165,2,-55.409,49.028,0.524,0.95,0.0,0.75,0.71,0.41,0.9,Slovene Tsardom,0.74,Tsenacommacah (vassal),0.15,False,St. John's,257,162,545,0.88
+166,2,-70.251,46.324,0.524,1.0,0.0,0.68,0.64,0.64,0.94,Slovene Tsardom,0.67,Inini (Cree),0.14,False,Lévis,88,184,492,0.83
+167,2,-78.988,43.145,0.524,1.0,0.0,0.77,0.75,0.56,0.96,Slovene Tsardom,0.41,Tsenacommacah (vassal),0.15,False,St. Catharines,20,203,458,0.9
+168,2,-98.591,33.169,0.522,1.0,0.0,0.93,0.91,0.91,0.95,Natchez,0.22,Caddo Principality,0.22,True,Wichita Falls,83,255,368,0.85
+169,2,-84.229,37.808,0.522,0.6,0.0,0.95,0.92,0.97,0.95,Slovene Tsardom,0.25,Tsenacommacah (vassal),0.12,False,Lexington,29,232,436,0.75
+170,2,-69.822,43.841,0.521,0.95,0.0,0.73,0.71,0.43,0.96,Slovene Tsardom,0.61,Tsenacommacah (vassal),0.16,False,Manchester,161,197,496,0.85
+171,2,-64.993,47.813,0.521,0.9,0.0,0.75,0.72,0.37,0.97,Slovene Tsardom,0.73,Inini (Cree),0.14,False,Moncton,191,174,511,0.75
+172,2,-73.839,42.761,0.52,1.0,0.0,0.8,0.67,0.66,0.94,Slovene Tsardom,0.42,Tsenacommacah (vassal),0.2,False,Albany,13,204,480,0.87
+173,2,-63.058,-13.697,0.52,0.6,0.0,1.0,0.97,0.94,0.99,unclaimed,1.0,Tupinamba alliances,0.0,False,Ji Paraná,334,513,553,0.68
+174,2,-97.744,38.015,0.52,1.0,0.0,0.88,0.87,0.93,0.98,Caddo Principality,0.22,Natchez,0.11,False,Wichita,50,229,375,0.9
+175,2,-76.848,43.266,0.517,0.95,0.0,0.76,0.74,0.62,0.95,Slovene Tsardom,0.44,Tsenacommacah (vassal),0.15,False,Syracuse,61,202,467,0.8
+176,2,-74.496,-8.527,0.517,1.0,0.0,0.8,0.77,0.59,0.99,Omagua,0.55,Inca Empire,0.45,True,Pucallpa,17,486,491,0.9
+177,2,-95.06,17.334,0.516,0.6,0.0,0.77,0.73,0.5,0.89,Aztec Empire (Mexica),0.57,Apalachee,0.12,False,Minatitlán,91,343,379,0.47
+178,2,-88.455,43.951,0.516,0.95,0.0,0.77,0.74,0.65,0.95,Slovene Tsardom,0.36,Angel Mounds (vassal),0.11,False,Green Bay,72,199,418,0.78
+179,2,-74.895,-15.489,0.515,0.84,0.0,0.88,0.48,0.13,0.72,Inca Empire,1.0,Tupinamba alliances,0.0,False,Ica,181,524,488,0.55
+180,2,-69.481,-1.224,0.515,1.0,1.0,0.8,0.68,0.57,0.97,Omagua,0.53,Tairona,0.22,False,Iquitos,504,445,519,0.5
+181,2,-49.664,-2.64,0.514,1.0,1.0,0.8,0.7,0.79,0.97,Marajoara,0.71,Guiana coastal unions,0.17,False,Cametá,47,447,627,0.48
+182,2,-46.054,-1.194,0.513,0.95,1.0,1.0,0.97,0.46,0.98,Marajoara,0.68,Guiana coastal unions,0.32,False,Bragança,80,437,646,0.58
+183,2,-58.158,-7.414,0.512,1.0,1.0,0.82,0.79,0.79,0.93,Tapajos,1.0,Tupinamba alliances,0.0,False,Itaituba,423,477,581,0.43
+184,2,-49.947,1.194,0.511,0.93,0.8,1.0,0.89,0.37,0.99,Marajoara,0.62,Guiana coastal unions,0.34,False,Macapá,178,425,625,0.5
+185,2,-86.409,36.322,0.511,0.6,0.0,0.94,0.91,0.98,0.96,Slovene Tsardom,0.19,Angel Mounds (vassal),0.12,False,Nashville,37,240,426,0.62
+186,2,-60.679,-25.247,0.511,0.6,0.0,1.0,0.98,0.82,0.99,unclaimed,1.0,Tupinamba alliances,0.0,False,Formosa,271,576,560,0.48
+187,2,-67.835,46.91,0.511,1.0,0.0,0.67,0.63,0.6,0.93,Slovene Tsardom,0.65,Inini (Cree),0.17,False,Moncton,249,180,501,0.72
+188,2,-76.915,40.459,0.51,0.6,0.0,0.95,0.87,0.81,0.84,Slovene Tsardom,0.39,Tsenacommacah (vassal),0.19,False,Allentown,121,217,468,0.63
+189,2,-100.459,32.872,0.509,1.0,1.0,0.66,0.63,0.69,0.95,Natchez,0.24,Caddo Principality,0.22,True,Abilene,82,256,359,0.4
+190,2,-70.45,-23.138,0.509,0.93,0.0,0.88,0.45,0.07,0.84,Inca Empire,1.0,Tupinamba alliances,0.0,False,Antofagasta,57,565,510,0.5
+191,2,-76.641,-9.773,0.509,1.0,0.0,0.97,0.39,0.28,0.0,Inca Empire,0.97,Omagua,0.03,False,Huánuco,47,493,479,0.48
+192,2,-75.049,-7.241,0.509,1.0,0.0,0.8,0.72,0.55,0.95,Omagua,0.65,Inca Empire,0.35,False,Pucallpa,137,479,488,0.55
+193,2,-74.342,-5.617,0.508,1.0,0.0,0.8,0.74,0.59,0.99,Omagua,0.76,Inca Empire,0.24,False,Iquitos,240,470,492,0.52
+194,2,-60.456,-13.949,0.507,0.6,1.0,1.0,0.92,0.74,0.94,unclaimed,1.0,Tupinamba alliances,0.0,False,Tangará da Serra,328,514,567,0.37
+195,2,-83.93,43.787,0.507,0.95,0.0,0.74,0.72,0.56,0.98,Slovene Tsardom,0.43,Tsenacommacah (vassal),0.13,False,Lansing,127,200,437,0.62
+196,2,-77.216,-4.657,0.507,1.0,0.0,0.8,0.71,0.52,0.99,Omagua,0.59,Inca Empire,0.41,True,Loja,232,465,476,0.58
+197,2,-86.053,42.659,0.507,0.85,0.0,0.8,0.79,0.68,0.97,Slovene Tsardom,0.33,Angel Mounds (vassal),0.12,False,Grand Rapids,46,206,428,0.52
+198,2,-70.891,-27.267,0.506,0.87,0.0,0.88,0.88,0.13,1.0,Inca Empire,1.0,Tupinamba alliances,0.0,False,Copiapó,56,587,506,0.38
+199,2,-90.816,37.365,0.506,0.6,0.0,0.94,0.89,0.99,0.9,"Mogilyane (Cahokia, vassal)",0.16,Slovene Tsardom,0.15,True,St. Louis,150,234,406,0.6
+200,2,-88.503,34.267,0.505,0.6,0.0,0.95,0.93,1.0,0.96,Slovene Tsardom,0.12,Natchez,0.11,True,New South Memphis,168,251,416,0.62

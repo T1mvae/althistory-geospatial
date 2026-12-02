@@ -1,7 +1,7 @@
 # raw data (3+ GB) - fetched by scripts/get_data.sh
 data/
-# derived caches
-outputs/cache/
+# derived caches (rebuilt by preprocess.py / model.py)
+**/outputs/cache/
 # private: lecturer feedback with grade
 legacy/Tymofii_Kuzmenko_feedback.pdf
 .DS_Store

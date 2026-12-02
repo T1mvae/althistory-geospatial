@@ -1,0 +1,29 @@
+culture,lon,lat,score,centrality,zone_cells
+Zamorian (Rus'),-80.555,36.284,0.725,0.99,4946
+Vinlandic (Norse),-55.714,47.919,0.356,0.99,758
+Pagonian (Baltic),-85.572,40.975,0.507,0.91,1376
+Hellen (Greek),-77.221,21.386,0.759,0.96,556
+Japanese (Kagai no Tochi),-121.263,37.707,0.602,0.99,885
+English (Louisiana),-96.113,29.632,0.611,1.0,138
+French (Louisiana),-90.251,35.158,0.542,1.0,321
+Spanish (C. America),-79.633,8.963,0.606,0.93,216
+Portuguese (Columbia),-71.016,9.799,0.503,0.99,154
+"Iroquoian (Haudenosaunee, Huron, Erie)",-81.887,41.516,0.515,1.0,3
+Shawnee / Miami-Illinois,-87.976,37.79,0.629,0.96,272
+"Muskogean (Creek, Choctaw)",-87.594,31.886,0.61,0.94,396
+Cree-Ojibwe,-78.712,51.113,0.357,1.0,8218
+"Siouan Plains (Lakota, Dakota, Nakota)",-93.109,44.962,0.398,0.89,2983
+"Caddoan Plains (Pawnee, Wichita, Caddo)",-95.236,35.548,0.497,1.0,3015
+"Southwest (Hopi, Navajo, Apache, Tanoan)",-100.669,32.859,0.475,0.93,1690
+"Great Basin (Ute, Shoshone, Paiute)",-109.745,38.146,0.252,0.96,2933
+"Pacific Northwest (Salish, Penutian, Haida, Tlingit)",-122.699,45.672,0.388,1.0,2394
+Athabaskan Subarctic,-121.317,61.782,0.205,0.97,11377
+Aleut-Eyak,-156.862,57.927,0.137,0.99,216
+"Northern Mexico (Opata, Yaqui, Tohono, Coahuiltecan)",-107.043,27.271,0.481,0.99,1330
+Aztlan (Excan Tlahtoloyan),-101.003,20.488,0.759,1.0,2750
+Maya (Mutul),-90.516,16.37,0.789,0.98,1156
+Lenca-Nicarao,-86.011,12.259,0.615,0.97,366
+Muisca and northern Andes,-74.692,9.571,0.511,0.99,872
+Arawak (Orinoco),-67.497,6.234,0.502,1.0,2676
+"Tupi (Amazonia, Atlantic Brazil)",-66.112,-10.898,0.519,0.97,23748
+Inca (Tawantinsuyu),-64.716,-25.411,0.56,0.95,4780

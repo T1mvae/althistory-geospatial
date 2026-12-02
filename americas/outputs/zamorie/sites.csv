@@ -1,0 +1,201 @@
+rank,tier,lon,lat,score,water,nodality,agro,hinterland,market,terrain,culture,share,second,second_share,mixed,nearest_modern,modern_km,row,col,robustness
+1,1,-105.407,21.636,0.879,1.0,0.93,1.0,0.93,0.41,0.99,Aztlan (Excan Tlahtoloyan),0.95,"Northern Mexico (Opata, Yaqui, Tohono, Coahuiltecan)",0.05,False,Tepic,55,316,327,1.0
+2,1,-95.703,18.755,0.871,0.91,0.91,1.0,1.0,0.45,0.98,Aztlan (Excan Tlahtoloyan),0.71,Maya (Mutul),0.25,False,Veracruz,66,335,376,1.0
+3,1,-98.608,21.881,0.823,1.0,0.85,0.93,0.89,0.58,0.97,Aztlan (Excan Tlahtoloyan),0.79,"Northern Mexico (Opata, Yaqui, Tohono, Coahuiltecan)",0.11,False,Ciudad Valles,43,317,362,0.88
+4,1,-81.593,31.325,0.794,0.95,1.0,0.97,0.97,0.68,0.99,Zamorian (Rus'),0.67,"Muskogean (Creek, Choctaw)",0.14,False,Savannah,96,267,449,1.0
+5,1,-91.148,18.709,0.793,0.95,0.0,1.0,0.99,0.59,1.0,Maya (Mutul),0.56,Aztlan (Excan Tlahtoloyan),0.41,True,Ciudad del Carmen,72,336,400,1.0
+6,1,-88.783,13.322,0.767,0.79,0.91,1.0,0.89,0.41,0.99,Maya (Mutul),0.62,Aztlan (Excan Tlahtoloyan),0.22,False,Soyapango,57,366,412,1.0
+7,1,-77.888,34.187,0.763,0.95,0.91,0.94,0.94,0.5,0.98,Zamorian (Rus'),0.75,Powhatan / Catawba,0.12,False,Wilmington,7,251,466,1.0
+8,1,-77.221,21.386,0.759,0.95,0.0,1.0,0.99,0.39,0.98,Hellen (Greek),0.68,Zamorian (Rus'),0.3,False,Las Tunas,54,321,473,0.77
+9,1,-81.617,22.565,0.752,0.95,0.0,1.0,0.99,0.33,0.99,Hellen (Greek),0.54,Zamorian (Rus'),0.33,False,Matanzas,53,315,450,1.0
+10,1,-81.11,27.109,0.74,0.95,0.0,1.0,1.0,0.51,1.0,Zamorian (Rus'),0.67,Hellen (Greek),0.25,False,Port Saint Lucie,77,290,452,1.0
+11,1,-99.559,16.784,0.738,0.84,0.0,1.0,0.86,0.36,0.9,Aztlan (Excan Tlahtoloyan),0.93,Maya (Mutul),0.07,False,Acapulco de Juárez,37,345,355,0.98
+12,1,-71.753,19.731,0.735,0.95,0.0,1.0,0.83,0.27,0.99,Hellen (Greek),0.88,Zamorian (Rus'),0.12,False,Cap-Haïtien,46,329,502,1.0
+13,1,-87.208,21.487,0.729,0.95,0.0,1.0,0.91,0.29,0.99,Maya (Mutul),0.47,Hellen (Greek),0.22,False,Cancún,51,321,421,1.0
+14,1,-76.107,39.497,0.726,0.95,1.0,0.9,0.87,0.71,0.93,Zamorian (Rus'),0.59,Cree-Ojibwe,0.12,False,Baltimore,49,222,472,0.8
+15,1,-66.283,45.269,0.707,1.0,1.0,0.81,0.79,0.53,0.92,Zamorian (Rus'),0.63,Vinlandic (Norse),0.3,False,Moncton,147,188,509,0.93
+16,1,-84.028,35.954,0.703,1.0,1.0,0.94,0.89,0.9,0.93,Zamorian (Rus'),0.32,Cherokee,0.23,True,Knoxville,9,242,437,1.0
+17,1,-87.98,30.78,0.702,1.0,0.93,0.96,0.95,0.69,0.98,"Muskogean (Creek, Choctaw)",0.27,Zamorian (Rus'),0.26,True,Mobile,11,270,418,1.0
+18,1,-95.438,28.931,0.692,1.0,1.0,0.98,0.97,0.52,0.99,English (Louisiana),0.26,Aztlan (Excan Tlahtoloyan),0.21,True,Pearland,71,279,381,1.0
+19,1,-83.235,14.968,0.679,1.0,0.93,0.8,0.8,0.22,0.99,Maya (Mutul),0.55,Spanish (C. America),0.3,False,Matagalpa,367,357,442,1.0
+20,1,-73.282,46.125,0.676,1.0,1.0,0.8,0.74,0.64,0.94,Zamorian (Rus'),0.49,Cree-Ojibwe,0.15,False,Terrebonne,55,186,480,1.0
+21,1,-69.953,-15.557,0.665,0.95,0.0,0.95,0.88,0.29,0.93,Inca (Tawantinsuyu),0.95,"Tupi (Amazonia, Atlantic Brazil)",0.05,False,Juliaca,20,524,515,1.0
+22,1,-67.11,18.036,0.664,0.88,0.0,0.98,0.73,0.09,0.87,Hellen (Greek),0.96,Arawak (Orinoco),0.04,False,Ponce,51,337,527,1.0
+23,1,-62.24,-29.338,0.644,1.0,0.0,1.0,0.99,0.91,1.0,Inca (Tawantinsuyu),1.0,Powhatan / Catawba,0.0,False,Santiago del Estero,261,598,549,1.0
+24,1,-109.201,25.632,0.64,0.92,0.0,0.88,0.86,0.31,0.99,Aztlan (Excan Tlahtoloyan),0.74,"Northern Mexico (Opata, Yaqui, Tohono, Coahuiltecan)",0.26,False,Los Mochis,26,292,311,1.0
+25,1,-81.155,-4.795,0.639,0.84,0.76,0.86,0.71,0.18,0.92,Inca (Tawantinsuyu),0.97,"Tupi (Amazonia, Atlantic Brazil)",0.03,False,Sullana,53,466,454,1.0
+26,1,-79.896,0.283,0.627,0.95,0.0,1.0,0.9,0.37,0.82,Inca (Tawantinsuyu),0.85,"Tupi (Amazonia, Atlantic Brazil)",0.15,False,Esmeraldas,79,438,461,1.0
+27,1,-71.167,41.863,0.623,0.95,0.0,0.91,0.89,0.43,0.97,Zamorian (Rus'),0.73,Vinlandic (Norse),0.11,False,Providence,20,208,492,0.9
+28,1,-89.044,37.032,0.615,1.0,1.0,0.85,0.84,0.88,0.97,French (Louisiana),0.17,Shawnee / Miami-Illinois,0.16,True,Clarksville,160,236,414,0.98
+29,1,-79.633,8.963,0.606,1.0,1.0,0.82,0.74,0.24,0.85,Spanish (C. America),0.76,Inca (Tawantinsuyu),0.14,False,Panamá,12,390,462,1.0
+30,1,-121.263,37.707,0.602,1.0,1.0,0.7,0.61,0.43,0.99,Japanese (Kagai no Tochi),0.66,"Pacific Northwest (Salish, Penutian, Haida, Tlingit)",0.22,False,Modesto,24,217,272,1.0
+31,2,-92.655,18.492,0.857,1.0,1.0,1.0,0.81,0.42,1.0,Aztlan (Excan Tlahtoloyan),0.51,Maya (Mutul),0.47,True,Villahermosa,63,337,392,1.0
+32,2,-102.733,20.383,0.821,1.0,0.0,1.0,0.89,0.7,0.83,Aztlan (Excan Tlahtoloyan),1.0,Inca (Tawantinsuyu),0.0,False,Tonalá,58,324,340,1.0
+33,2,-90.516,16.37,0.789,1.0,0.87,0.8,0.73,0.65,0.96,Maya (Mutul),0.68,Aztlan (Excan Tlahtoloyan),0.32,False,Cobán,101,349,403,1.0
+34,2,-99.025,19.874,0.778,0.95,0.0,0.98,0.8,0.64,0.89,Aztlan (Excan Tlahtoloyan),1.0,Inca (Tawantinsuyu),0.0,False,Ojo de Agua,21,328,359,1.0
+35,2,-101.003,20.488,0.759,0.6,0.0,1.0,0.9,0.71,0.98,Aztlan (Excan Tlahtoloyan),1.0,Inca (Tawantinsuyu),0.0,False,Celaya,19,324,349,1.0
+36,2,-98.207,16.307,0.759,0.9,0.0,1.0,0.91,0.37,0.88,Aztlan (Excan Tlahtoloyan),0.89,Maya (Mutul),0.11,False,Oaxaca,178,348,362,0.98
+37,2,-78.751,21.606,0.757,0.94,0.0,1.0,0.99,0.38,0.99,Hellen (Greek),0.69,Zamorian (Rus'),0.25,False,Ciego de Ávila,26,320,465,0.9
+38,2,-97.381,21.036,0.749,0.84,0.0,1.0,0.97,0.45,0.97,Aztlan (Excan Tlahtoloyan),0.8,Maya (Mutul),0.12,False,Poza Rica de Hidalgo,56,322,368,1.0
+39,2,-88.31,18.756,0.744,0.95,0.0,1.0,0.89,0.62,0.98,Maya (Mutul),0.63,Aztlan (Excan Tlahtoloyan),0.15,False,Chetumal,26,336,415,0.98
+40,2,-92.718,15.056,0.735,0.93,0.0,1.0,0.85,0.36,0.99,Maya (Mutul),0.52,Aztlan (Excan Tlahtoloyan),0.48,True,Tapachula,52,356,391,0.58
+41,2,-80.338,36.28,0.734,1.0,1.0,0.94,0.89,0.91,0.91,Zamorian (Rus'),0.47,Powhatan / Catawba,0.14,False,Winston-Salem,21,240,454,1.0
+42,2,-80.965,25.284,0.734,0.95,0.0,1.0,1.0,0.29,1.0,Zamorian (Rus'),0.49,Hellen (Greek),0.4,True,Hialeah,93,300,453,0.98
+43,2,-76.67,35.993,0.733,0.95,0.93,0.92,0.92,0.61,0.99,Zamorian (Rus'),0.66,Powhatan / Catawba,0.25,False,Chesapeake,98,241,471,1.0
+44,2,-84.326,22.04,0.733,0.95,0.0,1.0,0.98,0.16,0.99,Hellen (Greek),0.43,Zamorian (Rus'),0.26,False,Pinar del Río,77,318,436,0.57
+45,2,-77.681,23.939,0.732,0.95,0.0,1.0,1.0,0.12,1.0,Hellen (Greek),0.55,Zamorian (Rus'),0.43,True,Nassau,129,307,470,0.92
+46,2,-82.984,21.489,0.731,0.95,0.0,1.0,0.95,0.17,0.99,Hellen (Greek),0.5,Zamorian (Rus'),0.25,False,Pinar del Río,126,321,443,0.57
+47,2,-91.577,14.179,0.73,0.82,0.0,1.0,0.97,0.36,0.97,Maya (Mutul),0.66,Aztlan (Excan Tlahtoloyan),0.34,False,Santa Lucía Cotzumalguapa,62,361,397,0.58
+48,2,-80.059,22.904,0.73,0.89,0.0,1.0,0.98,0.32,0.99,Hellen (Greek),0.54,Zamorian (Rus'),0.4,True,Santa Clara,56,313,458,0.98
+49,2,-85.102,29.699,0.73,1.0,0.85,0.97,0.97,0.43,0.99,Zamorian (Rus'),0.41,"Muskogean (Creek, Choctaw)",0.26,False,Tallahassee,114,276,432,1.0
+50,2,-94.065,16.102,0.728,0.88,0.0,1.0,0.8,0.4,0.98,Aztlan (Excan Tlahtoloyan),0.62,Maya (Mutul),0.38,False,Tuxtla,124,350,384,1.0
+51,2,-90.428,19.992,0.726,0.9,0.0,0.9,0.9,0.53,0.99,Maya (Mutul),0.6,Aztlan (Excan Tlahtoloyan),0.33,False,Campeche,19,329,404,1.0
+52,2,-102.32,18.071,0.726,0.85,0.53,0.9,0.7,0.35,0.78,Aztlan (Excan Tlahtoloyan),1.0,Inca (Tawantinsuyu),0.0,False,Uruapan,151,337,341,0.98
+53,2,-104.751,19.349,0.717,0.93,0.0,1.0,0.8,0.33,0.57,Aztlan (Excan Tlahtoloyan),1.0,Inca (Tawantinsuyu),0.0,False,Manzanillo,50,329,329,1.0
+54,2,-75.178,20.053,0.717,0.95,0.0,1.0,0.76,0.25,0.96,Hellen (Greek),0.8,Zamorian (Rus'),0.2,False,Guantánamo,10,328,484,0.57
+55,2,-69.36,18.527,0.715,0.89,0.0,1.0,0.81,0.21,0.96,Hellen (Greek),1.0,Inca (Tawantinsuyu),0.0,False,San Pedro de Macorís,9,335,515,1.0
+56,2,-74.057,41.273,0.712,1.0,1.0,0.87,0.82,0.65,0.76,Zamorian (Rus'),0.56,"Iroquoian (Haudenosaunee, Huron, Erie)",0.15,False,Yonkers,40,212,480,0.67
+57,2,-79.214,33.302,0.71,0.95,0.72,0.94,0.94,0.52,0.98,Zamorian (Rus'),0.62,Powhatan / Catawba,0.16,False,North Charleston,86,256,460,1.0
+58,2,-83.402,34.657,0.709,1.0,1.0,0.96,0.87,0.93,0.81,Zamorian (Rus'),0.34,"Muskogean (Creek, Choctaw)",0.21,False,Athens,77,249,440,1.0
+59,2,-80.864,28.567,0.707,0.95,0.0,0.98,0.97,0.5,0.99,Zamorian (Rus'),0.77,Hellen (Greek),0.12,False,Orlando,50,282,453,1.0
+60,2,-77.285,19.938,0.703,0.9,0.0,1.0,0.84,0.29,0.7,Hellen (Greek),0.78,Zamorian (Rus'),0.19,False,Bayamo,82,329,473,0.77
+61,2,-103.313,22.145,0.699,0.6,0.0,1.0,0.79,0.65,0.61,Aztlan (Excan Tlahtoloyan),1.0,Inca (Tawantinsuyu),0.0,False,Zacatecas,102,314,338,1.0
+62,2,-71.096,18.257,0.699,0.95,0.0,1.0,0.66,0.27,0.71,Hellen (Greek),1.0,Inca (Tawantinsuyu),0.0,False,Santo Domingo Oeste,118,337,506,0.93
+63,2,-78.357,39.573,0.693,1.0,1.0,0.89,0.8,0.81,0.68,Zamorian (Rus'),0.45,"Iroquoian (Haudenosaunee, Huron, Erie)",0.15,False,Washington,136,222,462,0.98
+64,2,-77.177,17.945,0.69,0.95,0.0,1.0,0.66,0.13,0.82,Hellen (Greek),0.93,Zamorian (Rus'),0.07,False,Spanish Town,23,340,474,1.0
+65,2,-97.993,18.841,0.689,0.6,0.0,1.0,0.75,0.62,0.7,Aztlan (Excan Tlahtoloyan),0.95,Maya (Mutul),0.05,False,Puebla,32,334,364,1.0
+66,2,-82.489,28.04,0.688,0.93,0.0,0.99,0.98,0.5,0.99,Zamorian (Rus'),0.59,Hellen (Greek),0.17,False,Tampa,10,285,445,0.98
+67,2,-89.161,29.298,0.684,1.0,1.0,0.96,0.96,0.33,1.0,Zamorian (Rus'),0.24,French (Louisiana),0.23,True,New Orleans,114,278,412,0.98
+68,2,-91.701,31.074,0.684,1.0,1.0,0.94,0.93,0.87,0.99,French (Louisiana),0.2,"Muskogean (Creek, Choctaw)",0.19,True,Baton Rouge,85,268,400,1.0
+69,2,-73.195,21.061,0.68,0.9,0.0,0.9,0.87,0.11,1.0,Hellen (Greek),0.75,Zamorian (Rus'),0.25,False,Port-de-Paix,130,322,494,1.0
+70,2,-97.758,23.371,0.676,0.85,0.0,1.0,0.91,0.37,0.91,Aztlan (Excan Tlahtoloyan),0.7,"Northern Mexico (Opata, Yaqui, Tohono, Coahuiltecan)",0.16,False,Tampico,121,309,367,1.0
+71,2,-87.571,20.033,0.674,0.9,0.0,0.82,0.88,0.47,0.99,Maya (Mutul),0.53,Hellen (Greek),0.16,False,Playa del Carmen,83,329,419,0.95
+72,2,-87.304,12.975,0.673,0.95,0.0,1.0,0.94,0.51,1.0,Maya (Mutul),0.48,Lenca-Nicarao,0.33,True,Chinandega,42,368,420,1.0
+73,2,-79.886,40.358,0.669,1.0,1.0,0.88,0.82,0.77,0.89,Zamorian (Rus'),0.31,"Iroquoian (Haudenosaunee, Huron, Erie)",0.21,True,Pittsburgh,13,218,455,1.0
+74,2,-73.292,19.619,0.661,0.9,0.0,1.0,0.7,0.19,0.37,Hellen (Greek),0.88,Zamorian (Rus'),0.12,False,Port-de-Paix,60,330,494,0.98
+75,2,-90.087,13.846,0.661,0.84,0.0,1.0,0.74,0.39,0.74,Maya (Mutul),0.69,Aztlan (Excan Tlahtoloyan),0.26,False,Jutiapa,53,363,405,0.57
+76,2,-96.725,16.73,0.659,0.6,0.0,1.0,0.66,0.48,0.81,Aztlan (Excan Tlahtoloyan),0.95,Maya (Mutul),0.05,False,Oaxaca,36,346,370,0.55
+77,2,-94.152,18.086,0.658,0.86,0.0,0.8,0.72,0.42,0.96,Aztlan (Excan Tlahtoloyan),0.68,Maya (Mutul),0.32,False,Coatzacoalcos,31,339,384,0.97
+78,2,-74.689,45.06,0.656,1.0,1.0,0.76,0.74,0.68,0.98,Zamorian (Rus'),0.39,Pagonian (Baltic),0.19,False,Nepean,86,192,475,1.0
+79,2,-83.27,29.693,0.656,0.9,0.0,0.98,0.97,0.63,0.99,Zamorian (Rus'),0.53,"Muskogean (Creek, Choctaw)",0.22,False,Gainesville,91,276,441,0.95
+80,2,-68.981,-16.674,0.649,0.95,0.0,0.96,0.73,0.38,0.98,Inca (Tawantinsuyu),0.96,"Tupi (Amazonia, Atlantic Brazil)",0.04,False,La Paz,90,530,520,1.0
+81,2,-87.704,15.866,0.649,0.82,0.79,0.8,0.64,0.42,0.99,Maya (Mutul),0.57,Spanish (C. America),0.24,False,Choloma,38,352,418,0.98
+82,2,-81.337,32.792,0.649,1.0,0.0,0.97,0.96,0.81,0.98,Zamorian (Rus'),0.52,"Muskogean (Creek, Choctaw)",0.16,False,Savannah,81,259,450,0.92
+83,2,-88.745,21.471,0.646,0.87,0.0,0.74,0.85,0.38,0.99,Maya (Mutul),0.53,Aztlan (Excan Tlahtoloyan),0.18,False,Mérida,106,321,413,0.9
+84,2,-83.159,22.943,0.645,0.95,0.0,0.8,0.75,0.21,0.94,Hellen (Greek),0.5,Zamorian (Rus'),0.33,False,Balcón de la Lisa,73,313,442,0.57
+85,2,-78.869,35.506,0.642,0.6,0.57,0.94,0.92,0.86,0.94,Zamorian (Rus'),0.64,Powhatan / Catawba,0.14,False,Cary,32,244,461,0.48
+86,2,-79.724,-2.079,0.638,0.95,0.0,0.96,0.94,0.48,1.0,Inca (Tawantinsuyu),0.85,"Tupi (Amazonia, Atlantic Brazil)",0.15,False,Milagro,15,451,462,1.0
+87,2,-69.543,44.01,0.637,0.95,0.0,0.93,0.9,0.51,0.95,Zamorian (Rus'),0.75,Vinlandic (Norse),0.17,False,Manchester,191,196,497,0.98
+88,2,-67.44,-17.801,0.637,0.6,0.0,0.94,0.9,0.47,0.98,Inca (Tawantinsuyu),0.94,"Tupi (Amazonia, Atlantic Brazil)",0.06,False,Oruro,41,536,528,1.0
+89,2,-85.103,31.166,0.636,1.0,0.0,0.97,0.95,0.84,0.97,Zamorian (Rus'),0.37,"Muskogean (Creek, Choctaw)",0.29,True,Tallahassee,112,268,432,0.97
+90,2,-104.14,20.829,0.627,0.46,0.0,1.0,0.66,0.59,0.53,Aztlan (Excan Tlahtoloyan),1.0,Inca (Tawantinsuyu),0.0,False,Zapopan,79,321,333,1.0
+91,2,-73.759,18.193,0.626,0.93,0.0,0.8,0.6,0.14,0.9,Hellen (Greek),0.93,Zamorian (Rus'),0.07,False,Les Cayes,1,338,492,0.98
+92,2,-85.105,32.819,0.624,1.0,0.0,0.96,0.93,0.98,0.95,Zamorian (Rus'),0.33,"Muskogean (Creek, Choctaw)",0.27,True,South Fulton,94,259,432,0.97
+93,2,-60.79,-31.963,0.62,1.0,1.0,1.0,0.99,0.93,0.99,unclaimed,1.0,Powhatan / Catawba,0.0,False,Paraná,35,612,554,1.0
+94,2,-91.673,17.431,0.619,0.8,0.0,0.8,0.6,0.61,0.82,Maya (Mutul),0.6,Aztlan (Excan Tlahtoloyan),0.4,False,San Cristóbal de las Casas,128,343,397,0.82
+95,2,-97.006,28.313,0.617,0.95,0.0,0.98,0.98,0.6,0.99,Aztlan (Excan Tlahtoloyan),0.3,English (Louisiana),0.24,True,Corpus Christi,68,282,373,1.0
+96,2,-77.21,37.307,0.615,0.95,0.0,0.92,0.9,0.77,0.96,Zamorian (Rus'),0.58,Powhatan / Catawba,0.25,False,Richmond,35,234,468,1.0
+97,2,-86.011,12.259,0.615,1.0,0.0,1.0,0.89,0.55,0.95,Lenca-Nicarao,0.56,Maya (Mutul),0.31,False,Managua,29,372,427,1.0
+98,2,-87.187,32.258,0.613,1.0,0.0,0.95,0.93,0.92,0.97,"Muskogean (Creek, Choctaw)",0.28,Zamorian (Rus'),0.27,True,Montgomery,84,262,422,1.0
+99,2,-96.165,30.178,0.608,1.0,0.0,0.98,0.96,0.88,0.95,English (Louisiana),0.28,"Caddoan Plains (Pawnee, Wichita, Caddo)",0.26,True,College Station,52,272,378,0.92
+100,2,-88.286,17.308,0.608,0.85,0.0,0.8,0.74,0.46,0.99,Maya (Mutul),0.62,Spanish (C. America),0.19,False,Chetumal,134,344,415,0.98
+101,2,-64.623,44.18,0.608,0.95,0.0,0.95,0.91,0.34,0.94,Zamorian (Rus'),0.63,Vinlandic (Norse),0.32,False,Halifax,97,193,517,0.93
+102,2,-104.731,24.027,0.606,0.6,0.0,1.0,0.71,0.49,0.73,Aztlan (Excan Tlahtoloyan),0.8,"Northern Mexico (Opata, Yaqui, Tohono, Coahuiltecan)",0.2,False,Victoria de Durango,7,303,332,0.63
+103,2,-74.259,39.79,0.606,0.92,0.0,0.91,0.9,0.47,0.97,Zamorian (Rus'),0.66,Cree-Ojibwe,0.1,False,Philadelphia,79,220,480,0.75
+104,2,-70.225,19.655,0.606,0.87,0.0,0.8,0.61,0.23,0.76,Hellen (Greek),0.87,Zamorian (Rus'),0.13,False,San Francisco de Macorís,40,329,510,1.0
+105,2,-110.572,24.243,0.605,0.88,0.0,0.88,0.8,0.18,0.79,Aztlan (Excan Tlahtoloyan),0.79,"Northern Mexico (Opata, Yaqui, Tohono, Coahuiltecan)",0.21,False,Los Mochis,233,299,303,1.0
+106,2,-81.636,29.859,0.603,0.6,0.0,0.98,0.97,0.61,0.98,Zamorian (Rus'),0.71,"Muskogean (Creek, Choctaw)",0.12,False,Jacksonville,52,275,449,0.9
+107,2,-75.113,38.34,0.602,0.95,0.0,0.91,0.9,0.43,0.99,Zamorian (Rus'),0.63,Powhatan / Catawba,0.15,False,Baltimore,167,228,477,1.0
+108,2,-107.826,24.677,0.599,0.89,0.0,0.88,0.63,0.31,0.99,Aztlan (Excan Tlahtoloyan),0.78,"Northern Mexico (Opata, Yaqui, Tohono, Coahuiltecan)",0.22,False,Culiacán,45,298,317,1.0
+109,2,-89.81,18.192,0.599,0.0,0.0,1.0,0.96,0.74,0.93,Maya (Mutul),0.68,Aztlan (Excan Tlahtoloyan),0.27,False,Chetumal,163,339,407,0.98
+110,2,-85.106,34.293,0.598,1.0,0.0,0.94,0.9,0.94,0.92,Zamorian (Rus'),0.29,"Muskogean (Creek, Choctaw)",0.22,True,Sandy Springs,78,251,432,0.97
+111,2,-96.912,31.424,0.598,1.0,0.0,0.98,0.96,1.0,0.96,"Caddoan Plains (Pawnee, Wichita, Caddo)",0.3,English (Louisiana),0.28,True,Waco,26,265,375,0.78
+112,2,-65.054,-27.464,0.595,0.6,0.0,1.0,0.97,0.54,0.98,Inca (Tawantinsuyu),1.0,Powhatan / Catawba,0.0,False,San Miguel de Tucumán,73,588,536,0.98
+113,2,-95.437,17.32,0.594,0.0,0.0,1.0,0.86,0.53,0.88,Aztlan (Excan Tlahtoloyan),0.83,Maya (Mutul),0.17,False,Tuxtepec,112,343,377,0.95
+114,2,-97.189,25.938,0.593,1.0,0.93,0.67,0.65,0.27,1.0,Aztlan (Excan Tlahtoloyan),0.43,English (Louisiana),0.21,False,Brownsville,31,295,371,1.0
+115,2,-60.659,-30.458,0.59,1.0,0.0,1.0,0.96,0.9,0.98,unclaimed,1.0,Powhatan / Catawba,0.0,False,Santa Fe,132,604,556,1.0
+116,2,-90.616,30.001,0.589,1.0,0.0,0.95,0.95,0.65,0.99,French (Louisiana),0.22,Zamorian (Rus'),0.19,True,Metairie Terrace,43,274,405,0.98
+117,2,-100.218,18.01,0.589,0.6,0.0,1.0,0.56,0.5,0.13,Aztlan (Excan Tlahtoloyan),1.0,Inca (Tawantinsuyu),0.0,False,Iguala de la Independencia,80,338,352,0.77
+118,2,-86.812,34.655,0.589,1.0,0.0,0.93,0.89,0.94,0.98,Zamorian (Rus'),0.27,"Muskogean (Creek, Choctaw)",0.18,True,Huntsville,22,249,424,0.87
+119,2,-106.18,23.015,0.589,0.86,0.0,0.66,0.68,0.34,0.98,Aztlan (Excan Tlahtoloyan),0.91,"Northern Mexico (Opata, Yaqui, Tohono, Coahuiltecan)",0.09,False,Mazatlán,33,308,324,1.0
+120,2,-78.534,26.692,0.588,0.76,0.0,0.8,0.8,0.12,0.99,Zamorian (Rus'),0.72,Hellen (Greek),0.28,False,West Palm Beach,150,292,465,0.98
+121,2,-93.884,29.905,0.588,0.95,0.0,0.97,0.96,0.66,0.99,"Caddoan Plains (Pawnee, Wichita, Caddo)",0.24,English (Louisiana),0.22,True,Beaumont,29,274,389,1.0
+122,2,-85.64,10.632,0.586,0.93,0.0,1.0,0.89,0.35,0.86,Lenca-Nicarao,0.56,Maya (Mutul),0.33,False,Masaya,157,381,429,1.0
+123,2,-82.813,32.258,0.586,0.6,0.0,0.97,0.96,0.93,0.97,Zamorian (Rus'),0.55,"Muskogean (Creek, Choctaw)",0.25,False,Savannah,162,262,443,0.5
+124,2,-82.496,36.683,0.584,1.0,0.0,0.93,0.83,0.87,0.78,Zamorian (Rus'),0.35,Cherokee,0.2,False,Knoxville,150,238,444,1.0
+125,2,-64.728,46.268,0.581,0.95,0.0,0.87,0.83,0.5,0.93,Zamorian (Rus'),0.59,Vinlandic (Norse),0.36,False,Moncton,20,182,514,0.95
+126,2,-73.839,42.761,0.58,1.0,0.0,0.84,0.75,0.71,0.94,Zamorian (Rus'),0.51,"Iroquoian (Haudenosaunee, Huron, Erie)",0.17,False,Albany,13,204,480,0.97
+127,2,-112.129,24.982,0.58,0.93,0.0,0.88,0.72,0.15,0.99,Aztlan (Excan Tlahtoloyan),0.74,"Northern Mexico (Opata, Yaqui, Tohono, Coahuiltecan)",0.26,False,Los Mochis,327,294,296,1.0
+128,2,-80.794,-6.257,0.58,0.85,0.0,0.85,0.71,0.16,0.99,Inca (Tawantinsuyu),0.97,"Tupi (Amazonia, Atlantic Brazil)",0.03,False,Chiclayo,118,474,456,0.97
+129,2,-67.739,46.333,0.579,1.0,0.0,0.83,0.73,0.63,0.95,Zamorian (Rus'),0.59,Vinlandic (Norse),0.31,False,Moncton,227,183,502,0.93
+130,2,-92.239,29.776,0.578,0.95,0.0,0.96,0.95,0.6,1.0,French (Louisiana),0.2,"Caddoan Plains (Pawnee, Wichita, Caddo)",0.18,True,Lafayette,54,275,397,0.98
+131,2,-83.628,10.811,0.577,1.0,0.81,0.8,0.78,0.31,0.99,Lenca-Nicarao,0.54,Spanish (C. America),0.2,False,San José,109,380,440,1.0
+132,2,-90.246,38.865,0.573,1.0,1.0,0.8,0.79,0.83,0.94,"Caddoan Plains (Pawnee, Wichita, Caddo)",0.21,French (Louisiana),0.17,True,St. Louis,26,226,409,1.0
+133,2,-65.954,-17.824,0.572,1.0,0.0,0.91,0.56,0.47,0.51,Inca (Tawantinsuyu),0.91,"Tupi (Amazonia, Atlantic Brazil)",0.09,False,Sacaba,48,536,536,0.98
+134,2,-91.153,32.373,0.57,1.0,0.0,0.92,0.91,0.96,1.0,"Muskogean (Creek, Choctaw)",0.22,"Caddoan Plains (Pawnee, Wichita, Caddo)",0.18,True,Jackson,91,261,403,1.0
+135,2,-81.979,39.091,0.568,1.0,0.0,0.89,0.86,0.86,0.96,Zamorian (Rus'),0.27,"Iroquoian (Haudenosaunee, Huron, Erie)",0.17,False,Meads,98,225,446,0.95
+136,2,-97.892,32.657,0.568,1.0,0.0,0.98,0.94,0.96,0.93,"Caddoan Plains (Pawnee, Wichita, Caddo)",0.33,English (Louisiana),0.25,True,Fort Worth,53,258,371,0.93
+137,2,-80.261,-3.346,0.567,0.84,0.0,0.85,0.6,0.31,0.99,Inca (Tawantinsuyu),0.96,"Tupi (Amazonia, Atlantic Brazil)",0.04,False,Machala,34,458,459,0.97
+138,2,-71.157,46.762,0.567,0.95,0.0,0.88,0.68,0.59,0.94,Zamorian (Rus'),0.58,Vinlandic (Norse),0.23,False,Lévis,4,182,488,1.0
+139,2,-84.534,15.697,0.566,0.93,0.0,0.8,0.64,0.3,0.99,Maya (Mutul),0.59,Spanish (C. America),0.37,False,La Ceiba,240,353,435,1.0
+140,2,-64.908,-25.41,0.565,1.0,0.0,0.89,0.65,0.47,0.82,Inca (Tawantinsuyu),0.89,"Tupi (Amazonia, Atlantic Brazil)",0.11,False,Salta,84,577,538,0.98
+141,2,-76.211,-13.816,0.565,0.92,0.0,0.85,0.65,0.14,0.89,Inca (Tawantinsuyu),0.96,"Tupi (Amazonia, Atlantic Brazil)",0.04,False,Chincha Alta,45,515,481,0.92
+142,2,-87.761,37.979,0.564,1.0,0.31,0.86,0.85,0.88,0.97,Shawnee / Miami-Illinois,0.17,French (Louisiana),0.15,True,Evansville,17,231,420,1.0
+143,2,-88.322,35.193,0.564,1.0,0.0,0.9,0.87,0.92,0.95,Zamorian (Rus'),0.21,French (Louisiana),0.15,True,Memphis,157,246,417,0.87
+144,2,-83.777,38.549,0.562,1.0,0.0,0.89,0.86,0.89,0.95,Zamorian (Rus'),0.24,Shawnee / Miami-Illinois,0.17,True,Lexington-Fayette,81,228,438,0.95
+145,2,-110.579,27.479,0.561,0.86,0.0,0.88,0.87,0.29,1.0,Aztlan (Excan Tlahtoloyan),0.53,"Northern Mexico (Opata, Yaqui, Tohono, Coahuiltecan)",0.47,True,Heroica Guaymas,58,281,306,0.98
+146,2,-80.616,-0.98,0.561,0.9,0.0,0.88,0.51,0.31,0.8,Inca (Tawantinsuyu),1.0,Powhatan / Catawba,0.0,False,Manta,13,445,457,0.92
+147,2,-62.644,45.689,0.56,0.95,0.0,0.92,0.8,0.35,0.92,Zamorian (Rus'),0.49,Vinlandic (Norse),0.47,True,Dartmouth,134,184,523,0.9
+148,2,-65.29,-19.303,0.558,1.0,0.0,0.91,0.58,0.44,0.31,Inca (Tawantinsuyu),0.91,"Tupi (Amazonia, Atlantic Brazil)",0.09,False,Sucre,30,544,539,0.95
+149,2,-62.197,-30.841,0.556,0.52,0.0,1.0,1.0,0.96,0.99,unclaimed,1.0,Powhatan / Catawba,0.0,False,Santa Fe,167,606,548,0.95
+150,2,-81.277,34.449,0.554,0.6,0.0,0.96,0.93,0.92,0.95,Zamorian (Rus'),0.48,Powhatan / Catawba,0.21,False,Columbia,54,250,450,0.98
+151,2,-89.183,15.125,0.554,0.6,0.0,1.0,0.57,0.53,0.36,Maya (Mutul),0.77,Aztlan (Excan Tlahtoloyan),0.12,False,Chiquimula,53,356,410,0.83
+152,2,-91.24,33.843,0.553,1.0,0.0,0.9,0.89,0.93,0.99,"Muskogean (Creek, Choctaw)",0.18,French (Louisiana),0.17,True,Little Rock,139,253,403,1.0
+153,2,-85.555,38.366,0.551,1.0,0.0,0.88,0.86,0.89,0.94,Zamorian (Rus'),0.2,Shawnee / Miami-Illinois,0.19,True,Louisville,21,229,430,1.0
+154,2,-100.383,22.148,0.551,1.0,0.0,0.69,0.4,0.54,0.44,Aztlan (Excan Tlahtoloyan),0.92,"Northern Mexico (Opata, Yaqui, Tohono, Coahuiltecan)",0.08,False,Soledad de Graciano Sánchez,57,315,353,0.92
+155,2,-78.627,-9.018,0.55,0.86,0.0,0.86,0.61,0.16,0.84,Inca (Tawantinsuyu),0.97,"Tupi (Amazonia, Atlantic Brazil)",0.03,False,Chimbote,7,489,468,0.83
+156,2,-99.507,27.089,0.549,1.0,0.0,0.88,0.75,0.41,0.96,Aztlan (Excan Tlahtoloyan),0.42,"Northern Mexico (Opata, Yaqui, Tohono, Coahuiltecan)",0.4,True,Nuevo Laredo,43,288,360,1.0
+157,2,-101.466,29.698,0.549,1.0,1.0,0.88,0.73,0.45,0.91,"Northern Mexico (Opata, Yaqui, Tohono, Coahuiltecan)",0.41,"Southwest (Hopi, Navajo, Apache, Tanoan)",0.23,False,Ciudad Acuña,64,273,352,1.0
+158,2,-101.897,21.697,0.548,0.0,0.0,0.87,0.72,0.65,0.79,Aztlan (Excan Tlahtoloyan),1.0,Inca (Tawantinsuyu),0.0,False,Aguascalientes,45,317,345,0.7
+159,2,-67.378,-32.387,0.546,1.0,1.0,0.88,0.8,0.31,0.99,unclaimed,1.0,Powhatan / Catawba,0.0,False,San Luis,140,614,521,0.9
+160,2,-79.535,-7.546,0.545,0.84,0.0,0.85,0.58,0.17,0.92,Inca (Tawantinsuyu),0.97,"Tupi (Amazonia, Atlantic Brazil)",0.03,False,Trujillo,84,481,463,0.82
+161,2,-90.241,34.973,0.543,1.0,0.0,0.88,0.87,0.91,0.99,French (Louisiana),0.18,Shawnee / Miami-Illinois,0.15,True,New South Memphis,20,247,408,1.0
+162,2,-79.554,38.488,0.538,1.0,0.0,0.75,0.63,0.82,0.59,Zamorian (Rus'),0.52,Cree-Ojibwe,0.13,False,Roanoke,139,228,457,0.53
+163,2,-80.197,7.526,0.537,0.91,0.0,1.0,0.83,0.22,0.76,Spanish (C. America),0.75,Inca (Tawantinsuyu),0.18,False,Panamá,179,398,459,0.95
+164,2,-92.379,34.916,0.529,1.0,0.0,0.88,0.85,0.89,0.94,"Caddoan Plains (Pawnee, Wichita, Caddo)",0.21,French (Louisiana),0.17,True,Little Rock,20,247,398,0.98
+165,2,-74.863,9.937,0.529,1.0,0.0,0.89,0.84,0.53,0.9,Muisca and northern Andes,0.51,Portuguese (Columbia),0.18,False,Sabanalarga,77,384,488,1.0
+166,2,-109.767,23.065,0.528,0.87,0.0,0.87,0.47,0.1,0.55,Aztlan (Excan Tlahtoloyan),0.86,"Northern Mexico (Opata, Yaqui, Tohono, Coahuiltecan)",0.14,False,Culiacán,308,306,306,0.58
+167,2,-74.242,22.734,0.528,0.56,0.0,0.82,0.81,0.03,0.99,Hellen (Greek),0.52,Zamorian (Rus'),0.48,True,Holguín,292,313,488,0.77
+168,2,-99.404,24.192,0.528,0.6,0.0,0.89,0.57,0.44,0.92,Aztlan (Excan Tlahtoloyan),0.68,"Northern Mexico (Opata, Yaqui, Tohono, Coahuiltecan)",0.26,False,Ciudad Victoria,56,304,359,0.62
+169,2,-101.464,19.201,0.526,0.0,0.0,1.0,0.67,0.6,0.26,Aztlan (Excan Tlahtoloyan),1.0,Inca (Tawantinsuyu),0.0,False,Morelia,62,331,346,0.47
+170,2,-84.659,40.415,0.524,1.0,0.0,0.83,0.82,0.82,0.97,Pagonian (Baltic),0.19,Shawnee / Miami-Illinois,0.17,True,Dayton,83,218,434,0.92
+171,2,-61.846,-28.028,0.523,0.0,0.0,1.0,0.96,0.82,0.99,Inca (Tawantinsuyu),1.0,Powhatan / Catawba,0.0,False,Santiago del Estero,238,591,552,0.52
+172,2,-70.373,-18.312,0.523,0.9,0.0,0.85,0.47,0.16,0.89,Inca (Tawantinsuyu),0.96,"Tupi (Amazonia, Atlantic Brazil)",0.04,False,Arica,19,539,512,0.75
+173,2,-71.629,43.204,0.522,0.6,0.0,0.87,0.79,0.62,0.88,Zamorian (Rus'),0.68,Cree-Ojibwe,0.11,False,Manchester,27,201,489,0.7
+174,2,-60.33,-33.281,0.522,1.0,0.0,1.0,0.99,0.75,0.98,unclaimed,1.0,Powhatan / Catawba,0.0,False,San Nicolás de los Arroyos,12,619,555,0.77
+175,2,-73.125,44.229,0.521,0.85,0.0,0.8,0.67,0.7,0.8,Zamorian (Rus'),0.51,Cree-Ojibwe,0.15,False,Longueuil,145,196,482,0.83
+176,2,-78.977,37.175,0.521,0.52,0.0,0.91,0.88,0.89,0.93,Zamorian (Rus'),0.52,Powhatan / Catawba,0.17,False,Roanoke,86,235,460,0.9
+177,2,-76.14,43.239,0.52,0.95,0.0,0.76,0.72,0.67,0.98,Zamorian (Rus'),0.34,"Iroquoian (Haudenosaunee, Huron, Erie)",0.22,False,Syracuse,21,202,470,0.87
+178,2,-83.045,41.342,0.52,0.95,0.0,0.83,0.82,0.72,0.98,Pagonian (Baltic),0.23,"Iroquoian (Haudenosaunee, Huron, Erie)",0.22,True,Toledo,55,213,441,0.85
+179,2,-76.579,45.517,0.52,1.0,0.0,0.74,0.7,0.61,0.9,Zamorian (Rus'),0.37,Pagonian (Baltic),0.23,False,Gatineau,68,190,467,0.85
+180,2,-99.274,33.497,0.519,1.0,0.0,0.9,0.87,0.86,0.95,"Caddoan Plains (Pawnee, Wichita, Caddo)",0.36,"Southwest (Hopi, Navajo, Apache, Tanoan)",0.27,True,Wichita Falls,85,253,365,0.58
+181,2,-66.112,-10.898,0.519,1.0,1.0,0.82,0.8,0.83,0.98,"Tupi (Amazonia, Atlantic Brazil)",0.83,Inca (Tawantinsuyu),0.17,False,Rio Branco,212,498,537,0.72
+182,2,-77.523,-11.229,0.517,0.9,0.0,0.86,0.49,0.13,0.73,Inca (Tawantinsuyu),0.98,"Tupi (Amazonia, Atlantic Brazil)",0.02,False,Callao,100,501,474,0.57
+183,2,-96.72,19.799,0.517,0.33,0.0,1.0,0.63,0.44,0.0,Aztlan (Excan Tlahtoloyan),0.79,Maya (Mutul),0.16,False,Xalapa de Enríquez,36,329,371,0.63
+184,2,-87.36,39.471,0.516,1.0,0.0,0.83,0.82,0.85,0.98,Shawnee / Miami-Illinois,0.18,Pagonian (Baltic),0.17,True,Indianapolis,108,223,422,0.8
+185,2,-90.06,31.297,0.515,0.6,0.0,0.95,0.93,0.87,0.97,"Muskogean (Creek, Choctaw)",0.29,French (Louisiana),0.22,True,Jackson,112,267,408,0.68
+186,2,-57.759,-25.264,0.514,1.0,1.0,0.93,0.91,0.8,0.99,"Tupi (Amazonia, Atlantic Brazil)",0.6,Inca (Tawantinsuyu),0.4,True,Asunción,11,576,575,0.63
+187,2,-77.936,41.802,0.514,1.0,0.0,0.71,0.65,0.68,0.86,Zamorian (Rus'),0.37,Pagonian (Baltic),0.23,False,Buffalo,143,210,463,0.58
+188,2,-62.509,-32.544,0.513,0.6,0.0,1.0,1.0,0.91,0.99,unclaimed,1.0,Powhatan / Catawba,0.0,False,Rosario,180,615,545,0.57
+189,2,-93.197,31.761,0.513,0.6,0.0,0.95,0.93,0.95,0.96,"Caddoan Plains (Pawnee, Wichita, Caddo)",0.32,French (Louisiana),0.17,False,Shreveport,99,264,393,0.6
+190,2,-78.988,43.145,0.51,1.0,0.0,0.75,0.73,0.56,0.96,Zamorian (Rus'),0.29,Pagonian (Baltic),0.24,True,St. Catharines,20,203,458,0.67
+191,2,-111.61,26.472,0.509,0.95,0.0,0.88,0.54,0.22,0.73,Aztlan (Excan Tlahtoloyan),0.6,"Northern Mexico (Opata, Yaqui, Tohono, Coahuiltecan)",0.4,True,Heroica Guaymas,175,286,300,0.52
+192,2,-63.999,-23.189,0.509,0.6,0.0,0.88,0.83,0.57,0.98,Inca (Tawantinsuyu),0.69,"Tupi (Amazonia, Atlantic Brazil)",0.31,False,San Salvador de Jujuy,172,565,544,0.47
+193,2,-122.919,38.17,0.508,0.95,0.0,0.77,0.68,0.31,0.82,Japanese (Kagai no Tochi),0.75,"Pacific Northwest (Salish, Penutian, Haida, Tlingit)",0.18,False,Santa Rosa,34,213,266,0.57
+194,2,-48.714,-5.304,0.508,1.0,1.0,1.0,0.98,0.95,0.98,"Tupi (Amazonia, Atlantic Brazil)",1.0,Inca (Tawantinsuyu),0.0,False,Marabá,47,462,632,0.5
+195,2,-88.262,33.35,0.508,0.6,0.0,0.92,0.9,0.95,0.95,"Muskogean (Creek, Choctaw)",0.3,Zamorian (Rus'),0.24,True,Birmingham,136,256,417,0.62
+196,2,-64.597,-15.84,0.507,1.0,1.0,0.8,0.71,0.66,0.99,"Tupi (Amazonia, Atlantic Brazil)",0.79,Inca (Tawantinsuyu),0.21,False,Sacaba,231,525,544,0.37
+197,2,-65.795,-24.288,0.506,1.0,0.0,0.97,0.35,0.3,0.15,Inca (Tawantinsuyu),0.97,"Tupi (Amazonia, Atlantic Brazil)",0.03,False,San Salvador de Jujuy,51,571,534,0.45
+198,2,-70.45,-23.138,0.506,0.93,0.0,0.88,0.45,0.07,0.84,Inca (Tawantinsuyu),1.0,Powhatan / Catawba,0.0,False,Antofagasta,57,565,510,0.43
+199,2,-94.141,35.408,0.505,1.0,0.0,0.86,0.81,0.86,0.95,"Caddoan Plains (Pawnee, Wichita, Caddo)",0.29,French (Louisiana),0.15,False,Broken Arrow,165,244,390,0.58
+200,2,-78.186,8.396,0.504,0.94,0.0,0.82,0.76,0.32,0.89,Spanish (C. America),0.66,Inca (Tawantinsuyu),0.17,False,Juan Díaz,155,393,470,0.48

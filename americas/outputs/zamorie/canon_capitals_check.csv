@@ -1,0 +1,25 @@
+capital,canon_culture,urban,model_culture,culture_match,km_to_nearest_site,km_to_model_capital,null_median_km
+Pervograd (Commonwealth of Zamorie),Zamorian (Rus'),True,Zamorian (Rus'),True,80,1349,85
+St Lawrence capital (Zamorie / Vinland border),Zamorian (Rus'),True,Zamorian (Rus'),True,5,1403,84
+Pagonia (Straits of Mackinac),Pagonian (Baltic),True,Cree-Ojibwe,False,513,541,323
+Cree Federation,Cree-Ojibwe,False,Cree-Ojibwe,True,1341,1304,1388
+Dakota,"Siouan Plains (Lakota, Dakota, Nakota)",False,"Siouan Plains (Lakota, Dakota, Nakota)",True,397,333,1307
+Pawnee,"Caddoan Plains (Pawnee, Wichita, Caddo)",False,"Caddoan Plains (Pawnee, Wichita, Caddo)",True,702,652,217
+Hopi Federation,"Southwest (Hopi, Navajo, Apache, Tanoan)",False,"Caddoan Plains (Pawnee, Wichita, Caddo)",False,524,572,484
+Navajo,"Southwest (Hopi, Navajo, Apache, Tanoan)",False,"Great Basin (Ute, Shoshone, Paiute)",False,844,757,483
+Wichita,"Caddoan Plains (Pawnee, Wichita, Caddo)",False,"Caddoan Plains (Pawnee, Wichita, Caddo)",True,276,205,196
+Apache,"Southwest (Hopi, Navajo, Apache, Tanoan)",False,"Southwest (Hopi, Navajo, Apache, Tanoan)",True,244,141,487
+Tahoan,"Southwest (Hopi, Navajo, Apache, Tanoan)",False,"Southwest (Hopi, Navajo, Apache, Tanoan)",True,526,551,486
+Tohono,"Northern Mexico (Opata, Yaqui, Tohono, Coahuiltecan)",False,"Northern Mexico (Opata, Yaqui, Tohono, Coahuiltecan)",True,703,953,292
+Shoshone,"Great Basin (Ute, Shoshone, Paiute)",False,"Great Basin (Ute, Shoshone, Paiute)",True,876,372,838
+Salishan,"Pacific Northwest (Salish, Penutian, Haida, Tlingit)",False,"Pacific Northwest (Salish, Penutian, Haida, Tlingit)",True,1050,217,1238
+Haida,"Pacific Northwest (Salish, Penutian, Haida, Tlingit)",False,"Pacific Northwest (Salish, Penutian, Haida, Tlingit)",True,1873,1079,1144
+Kagai no Tochi,Japanese (Kagai no Tochi),True,Japanese (Kagai no Tochi),True,68,92,273
+Excan Tlahtoloyan,Aztlan (Excan Tlahtoloyan),True,Aztlan (Excan Tlahtoloyan),True,53,233,83
+Mutul,Maya (Mutul),True,Maya (Mutul),True,43,357,72
+Spanish Central America,Spanish (C. America),True,Maya (Mutul),False,158,1036,100
+Elliniki Symmachoi,Hellen (Greek),True,Hellen (Greek),True,133,600,60
+Portuguese Columbia,Portuguese (Columbia),True,Muisca and northern Andes,False,365,110,414
+Tawantinsuyu,Inca (Tawantinsuyu),True,Inca (Tawantinsuyu),True,114,2026,173
+British Louisiana,English (Louisiana),True,English (Louisiana),True,67,111,79
+French Louisiana,French (Louisiana),True,French (Louisiana),True,50,574,71
