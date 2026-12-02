@@ -1,0 +1,48 @@
+{
+  "weights": {
+    "water": 0.424,
+    "climate": 0.227,
+    "hinterland": 0.227,
+    "terrain": 0.122
+  },
+  "lambda_max": 4.0104,
+  "CI": 0.0035,
+  "CR": 0.0038,
+  "validation": {
+    "suitability (WLC)": 0.812,
+    "water": 0.661,
+    "climate": 0.774,
+    "terrain": 0.604,
+    "hinterland": 0.79,
+    "legacy climate score (2025)": 0.565,
+    "n_cities": 191,
+    "share_cities_in_top20pct": 0.607
+  },
+  "sensitivity": {
+    "runs": 300,
+    "spearman_median": 0.992,
+    "spearman_min": 0.923,
+    "sites_robust_ge_0_8": 87,
+    "sites_robust_lt_0_5": 3,
+    "overlap_with_alternatives": {
+      "equal (1/4 each)": 83,
+      "no hinterland, 0.4/0.3/0/0.3": 77
+    }
+  },
+  "land_cells": 44852,
+  "constrained_out": 5366,
+  "mixed_cells": 8179,
+  "mixed_share": 0.182,
+  "sites_lat_max": 46.674,
+  "sites_north_of_50": 0,
+  "culture_counts": {
+    "Russian (Zamorian)": 45,
+    "Baltic (Pagonian)": 17,
+    "Choctaw": 13,
+    "Iroquois": 12,
+    "Cherokee": 11,
+    "Greek (Hellen)": 1,
+    "Cree": 1
+  },
+  "mixed_sites": 26
+}

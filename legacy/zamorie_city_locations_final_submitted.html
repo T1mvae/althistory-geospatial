@@ -1,0 +1,2951 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d0347e7ecf6e3c3d2d338ef36f3cdf04 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d0347e7ecf6e3c3d2d338ef36f3cdf04" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d0347e7ecf6e3c3d2d338ef36f3cdf04 = L.map(
+                "map_d0347e7ecf6e3c3d2d338ef36f3cdf04",
+                {
+                    center: [44.0, -75.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_02907006d5a35aaddca0ab44d51c7fb2 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_02907006d5a35aaddca0ab44d51c7fb2.addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var marker_aa0bb88b5ec18f984b4cb05b7987965c = L.marker(
+                [47.740416642220225, -77.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_87054363efc37280fa0cfe64141babb7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ab6edaab60a0f5eead4fca16f1c2ed59 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_27e9bf9f6c570409ab4b8a1b9bd123e4 = $(`<div id="html_27e9bf9f6c570409ab4b8a1b9bd123e4" style="width: 100.0%; height: 100.0%;">Site 1:<br>Score: 0.96<br>Nearest city: Ottawa (310 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_ab6edaab60a0f5eead4fca16f1c2ed59.setContent(html_27e9bf9f6c570409ab4b8a1b9bd123e4);
+            
+        
+
+        marker_aa0bb88b5ec18f984b4cb05b7987965c.bindPopup(popup_ab6edaab60a0f5eead4fca16f1c2ed59)
+        ;
+
+        
+    
+    
+                marker_aa0bb88b5ec18f984b4cb05b7987965c.setIcon(icon_87054363efc37280fa0cfe64141babb7);
+            
+    
+            var marker_8cd9c2c98dd5815f55b6f2f26f6f1af5 = L.marker(
+                [48.740416642220225, -86.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_a3374fbb6545bc5593a0e88940f2aaf8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5187bf349b14763dcd0722cfb66244d2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_92f9f3516ac89fc401e73ecb27c2db5c = $(`<div id="html_92f9f3516ac89fc401e73ecb27c2db5c" style="width: 100.0%; height: 100.0%;">Site 2:<br>Score: 0.96<br>Nearest city: Sault Ste. Marie (325 km)<br>Dominant culture: <b>balt</b></div>`)[0];
+                popup_5187bf349b14763dcd0722cfb66244d2.setContent(html_92f9f3516ac89fc401e73ecb27c2db5c);
+            
+        
+
+        marker_8cd9c2c98dd5815f55b6f2f26f6f1af5.bindPopup(popup_5187bf349b14763dcd0722cfb66244d2)
+        ;
+
+        
+    
+    
+                marker_8cd9c2c98dd5815f55b6f2f26f6f1af5.setIcon(icon_a3374fbb6545bc5593a0e88940f2aaf8);
+            
+    
+            var marker_5e1dc397bd6e7ff9433d0f5b3768381a = L.marker(
+                [48.740416642220225, -80.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_e2ef604d374578e9931bf8ac24c728d1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5d61e436eb26faf02145de762c96dd40 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9f1cd1f4c7c73691fa614fb490394555 = $(`<div id="html_9f1cd1f4c7c73691fa614fb490394555" style="width: 100.0%; height: 100.0%;">Site 3:<br>Score: 0.95<br>Nearest city: Sault Ste. Marie (516 km)<br>Dominant culture: <b>cree</b></div>`)[0];
+                popup_5d61e436eb26faf02145de762c96dd40.setContent(html_9f1cd1f4c7c73691fa614fb490394555);
+            
+        
+
+        marker_5e1dc397bd6e7ff9433d0f5b3768381a.bindPopup(popup_5d61e436eb26faf02145de762c96dd40)
+        ;
+
+        
+    
+    
+                marker_5e1dc397bd6e7ff9433d0f5b3768381a.setIcon(icon_e2ef604d374578e9931bf8ac24c728d1);
+            
+    
+            var marker_31085309ef0ae0bb5ea6588d2f4c3a7c = L.marker(
+                [48.740416642220225, -71.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_2f573e8f5a123b44ccc54e5864cbb299 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_02756dfde46cf8f5ce9cb24d5b4d0877 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fad526475e7ae3948ff5e74bcf6ec438 = $(`<div id="html_fad526475e7ae3948ff5e74bcf6ec438" style="width: 100.0%; height: 100.0%;">Site 4:<br>Score: 0.94<br>Nearest city: Quebec City (222 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_02756dfde46cf8f5ce9cb24d5b4d0877.setContent(html_fad526475e7ae3948ff5e74bcf6ec438);
+            
+        
+
+        marker_31085309ef0ae0bb5ea6588d2f4c3a7c.bindPopup(popup_02756dfde46cf8f5ce9cb24d5b4d0877)
+        ;
+
+        
+    
+    
+                marker_31085309ef0ae0bb5ea6588d2f4c3a7c.setIcon(icon_2f573e8f5a123b44ccc54e5864cbb299);
+            
+    
+            var marker_0606306d79fd370e7d18298259048987 = L.marker(
+                [50.32773833577454, -61.743062963017294],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_2c20486e507eb5f896aa60c780cd7540 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_61a7aa15571f27c516970aa0d4dada9d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fd6001baa62966ff873ff57d49d130ce = $(`<div id="html_fd6001baa62966ff873ff57d49d130ce" style="width: 100.0%; height: 100.0%;">Site 6:<br>Score: 0.91<br>Nearest city: Labrador City (643 km)<br>Dominant culture: <b>nord</b></div>`)[0];
+                popup_61a7aa15571f27c516970aa0d4dada9d.setContent(html_fd6001baa62966ff873ff57d49d130ce);
+            
+        
+
+        marker_0606306d79fd370e7d18298259048987.bindPopup(popup_61a7aa15571f27c516970aa0d4dada9d)
+        ;
+
+        
+    
+    
+                marker_0606306d79fd370e7d18298259048987.setIcon(icon_2c20486e507eb5f896aa60c780cd7540);
+            
+    
+            var marker_17ac022ce2e789c999d57fc2212f1d83 = L.marker(
+                [49.240416642220225, -88.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_c73f89013bc8422a4723f35b8b776b37 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bfd5e493c0f02737cc4253fff9081dc5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6aac7b36c7690767add283e69debafb0 = $(`<div id="html_6aac7b36c7690767add283e69debafb0" style="width: 100.0%; height: 100.0%;">Site 7:<br>Score: 0.91<br>Nearest city: Thunder Bay (145 km)<br>Dominant culture: <b>balt</b></div>`)[0];
+                popup_bfd5e493c0f02737cc4253fff9081dc5.setContent(html_6aac7b36c7690767add283e69debafb0);
+            
+        
+
+        marker_17ac022ce2e789c999d57fc2212f1d83.bindPopup(popup_bfd5e493c0f02737cc4253fff9081dc5)
+        ;
+
+        
+    
+    
+                marker_17ac022ce2e789c999d57fc2212f1d83.setIcon(icon_c73f89013bc8422a4723f35b8b776b37);
+            
+    
+            var marker_a987f0d927268486998c33083d665359 = L.marker(
+                [49.240416642220225, -83.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_340711e0863c0068b689a4a214f214ae = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_45eb4a895bed45244de8a4a65a0760ed = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cc8b45b64239c02d1ef29ef879ecd4dc = $(`<div id="html_cc8b45b64239c02d1ef29ef879ecd4dc" style="width: 100.0%; height: 100.0%;">Site 8:<br>Score: 0.91<br>Nearest city: Sault Ste. Marie (325 km)<br>Dominant culture: <b>cree</b></div>`)[0];
+                popup_45eb4a895bed45244de8a4a65a0760ed.setContent(html_cc8b45b64239c02d1ef29ef879ecd4dc);
+            
+        
+
+        marker_a987f0d927268486998c33083d665359.bindPopup(popup_45eb4a895bed45244de8a4a65a0760ed)
+        ;
+
+        
+    
+    
+                marker_a987f0d927268486998c33083d665359.setIcon(icon_340711e0863c0068b689a4a214f214ae);
+            
+    
+            var marker_d131066f375e5de110eec770fb6d1ede = L.marker(
+                [49.740416642220225, -77.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_e28abb111720dd78d6b95b79dc0e0e09 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_03c99f51df9eb71fda2ddf7b890a80bc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_267bb32b7aef2e2b0e465efe93f5bbe8 = $(`<div id="html_267bb32b7aef2e2b0e465efe93f5bbe8" style="width: 100.0%; height: 100.0%;">Site 9:<br>Score: 0.87<br>Nearest city: Ottawa (531 km)<br>Dominant culture: <b>cree</b></div>`)[0];
+                popup_03c99f51df9eb71fda2ddf7b890a80bc.setContent(html_267bb32b7aef2e2b0e465efe93f5bbe8);
+            
+        
+
+        marker_d131066f375e5de110eec770fb6d1ede.bindPopup(popup_03c99f51df9eb71fda2ddf7b890a80bc)
+        ;
+
+        
+    
+    
+                marker_d131066f375e5de110eec770fb6d1ede.setIcon(icon_e28abb111720dd78d6b95b79dc0e0e09);
+            
+    
+            var marker_37786630557f5b7243abd8ec841975b2 = L.marker(
+                [48.740416642220225, -82.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_e7d30bea4e3946e3f7249dd1a07bce95 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2b337cf501ce7df8967e730e18b612f7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b734e500f567bf690b5c7fd4fca49f2b = $(`<div id="html_b734e500f567bf690b5c7fd4fca49f2b" style="width: 100.0%; height: 100.0%;">Site 10:<br>Score: 0.86<br>Nearest city: Sault Ste. Marie (338 km)<br>Dominant culture: <b>cree</b></div>`)[0];
+                popup_2b337cf501ce7df8967e730e18b612f7.setContent(html_b734e500f567bf690b5c7fd4fca49f2b);
+            
+        
+
+        marker_37786630557f5b7243abd8ec841975b2.bindPopup(popup_2b337cf501ce7df8967e730e18b612f7)
+        ;
+
+        
+    
+    
+                marker_37786630557f5b7243abd8ec841975b2.setIcon(icon_e7d30bea4e3946e3f7249dd1a07bce95);
+            
+    
+            var marker_5a6d12e6f798391d0e4b449efc0286ec = L.marker(
+                [49.740416642220225, -86.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_46e04de9d72b05957354352bce7361cc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e481174f10afe5fb8179743180a1311f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4836eb6ef4beb6a4d0123f881ed1558a = $(`<div id="html_4836eb6ef4beb6a4d0123f881ed1558a" style="width: 100.0%; height: 100.0%;">Site 12:<br>Score: 0.86<br>Nearest city: Thunder Bay (315 km)<br>Dominant culture: <b>balt</b></div>`)[0];
+                popup_e481174f10afe5fb8179743180a1311f.setContent(html_4836eb6ef4beb6a4d0123f881ed1558a);
+            
+        
+
+        marker_5a6d12e6f798391d0e4b449efc0286ec.bindPopup(popup_e481174f10afe5fb8179743180a1311f)
+        ;
+
+        
+    
+    
+                marker_5a6d12e6f798391d0e4b449efc0286ec.setIcon(icon_46e04de9d72b05957354352bce7361cc);
+            
+    
+            var marker_60675d1ab93cec86dd7e2b08c3f380da = L.marker(
+                [47.240416642220225, -72.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_0c47a3872b5ed3a939270c7cd753546f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_08cf28c14e3cb2eee53fbf86f5ff5d29 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_13635dd7a20d5caf97cdc1d0f7b6ac86 = $(`<div id="html_13635dd7a20d5caf97cdc1d0f7b6ac86" style="width: 100.0%; height: 100.0%;">Site 14:<br>Score: 0.85<br>Nearest city: Quebec City (179 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_08cf28c14e3cb2eee53fbf86f5ff5d29.setContent(html_13635dd7a20d5caf97cdc1d0f7b6ac86);
+            
+        
+
+        marker_60675d1ab93cec86dd7e2b08c3f380da.bindPopup(popup_08cf28c14e3cb2eee53fbf86f5ff5d29)
+        ;
+
+        
+    
+    
+                marker_60675d1ab93cec86dd7e2b08c3f380da.setIcon(icon_0c47a3872b5ed3a939270c7cd753546f);
+            
+    
+            var marker_00ecd9c996732de20bbd886ea6d5be6e = L.marker(
+                [49.240416642220225, -74.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_9a59156f22385f94d23cbff5c36c0c93 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d6fc4ff17b4ee713bd349dfd25c8251b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1d7dffe791f6c34c4afc2c668f839521 = $(`<div id="html_1d7dffe791f6c34c4afc2c668f839521" style="width: 100.0%; height: 100.0%;">Site 15:<br>Score: 0.85<br>Nearest city: Montreal (436 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_d6fc4ff17b4ee713bd349dfd25c8251b.setContent(html_1d7dffe791f6c34c4afc2c668f839521);
+            
+        
+
+        marker_00ecd9c996732de20bbd886ea6d5be6e.bindPopup(popup_d6fc4ff17b4ee713bd349dfd25c8251b)
+        ;
+
+        
+    
+    
+                marker_00ecd9c996732de20bbd886ea6d5be6e.setIcon(icon_9a59156f22385f94d23cbff5c36c0c93);
+            
+    
+            var marker_22008168a1bae65a1ce025bca98c68a7 = L.marker(
+                [46.27863703144049, -70.3513096748477],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_cd1a0d5735a9ae4e3062cf61509fba37 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7683ae488883fb1b85f665d2ab2ac318 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_070ca2d27faabc0d51051d63d4e60495 = $(`<div id="html_070ca2d27faabc0d51051d63d4e60495" style="width: 100.0%; height: 100.0%;">Site 16:<br>Score: 0.85<br>Nearest city: Quebec City (112 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_7683ae488883fb1b85f665d2ab2ac318.setContent(html_070ca2d27faabc0d51051d63d4e60495);
+            
+        
+
+        marker_22008168a1bae65a1ce025bca98c68a7.bindPopup(popup_7683ae488883fb1b85f665d2ab2ac318)
+        ;
+
+        
+    
+    
+                marker_22008168a1bae65a1ce025bca98c68a7.setIcon(icon_cd1a0d5735a9ae4e3062cf61509fba37);
+            
+    
+            var marker_f36b0cc4bbfebcdc6e0852d237addbc0 = L.marker(
+                [48.240416642220225, -75.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_0496fffc4b0d4d25820fdfeab1a977f1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_027ed1c5e984b13e626b3cc611d314da = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d9f791cdc0cf9673eb2345128ab95046 = $(`<div id="html_d9f791cdc0cf9673eb2345128ab95046" style="width: 100.0%; height: 100.0%;">Site 17:<br>Score: 0.85<br>Nearest city: Ottawa (313 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_027ed1c5e984b13e626b3cc611d314da.setContent(html_d9f791cdc0cf9673eb2345128ab95046);
+            
+        
+
+        marker_f36b0cc4bbfebcdc6e0852d237addbc0.bindPopup(popup_027ed1c5e984b13e626b3cc611d314da)
+        ;
+
+        
+    
+    
+                marker_f36b0cc4bbfebcdc6e0852d237addbc0.setIcon(icon_0496fffc4b0d4d25820fdfeab1a977f1);
+            
+    
+            var marker_b578402a5d80b175ce325478a1020115 = L.marker(
+                [48.240416642220225, -83.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_f587403f1b02d51b2f09e9996a9958f0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3689bab9acb9f79e8e287bb3357f105a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2cbd761524f92c73d6246baa3109a587 = $(`<div id="html_2cbd761524f92c73d6246baa3109a587" style="width: 100.0%; height: 100.0%;">Site 19:<br>Score: 0.84<br>Nearest city: Sault Ste. Marie (202 km)<br>Dominant culture: <b>cree</b></div>`)[0];
+                popup_3689bab9acb9f79e8e287bb3357f105a.setContent(html_2cbd761524f92c73d6246baa3109a587);
+            
+        
+
+        marker_b578402a5d80b175ce325478a1020115.bindPopup(popup_3689bab9acb9f79e8e287bb3357f105a)
+        ;
+
+        
+    
+    
+                marker_b578402a5d80b175ce325478a1020115.setIcon(icon_f587403f1b02d51b2f09e9996a9958f0);
+            
+    
+            var marker_7c80224c7cb32096815084f7967294b3 = L.marker(
+                [52.240416642220225, -72.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_c35273ad5a4a89b914d1e85239dd0bff = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5d7f3fe8c4d6ecddea2ff781e25c1c79 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fcb4b948bf72b68c82f88140fce63d64 = $(`<div id="html_fcb4b948bf72b68c82f88140fce63d64" style="width: 100.0%; height: 100.0%;">Site 20:<br>Score: 0.84<br>Nearest city: Quebec City (626 km)<br>Dominant culture: <b>nord</b></div>`)[0];
+                popup_5d7f3fe8c4d6ecddea2ff781e25c1c79.setContent(html_fcb4b948bf72b68c82f88140fce63d64);
+            
+        
+
+        marker_7c80224c7cb32096815084f7967294b3.bindPopup(popup_5d7f3fe8c4d6ecddea2ff781e25c1c79)
+        ;
+
+        
+    
+    
+                marker_7c80224c7cb32096815084f7967294b3.setIcon(icon_c35273ad5a4a89b914d1e85239dd0bff);
+            
+    
+            var marker_642d883ebf150134b71a7d5deb4ce67c = L.marker(
+                [43.240416642220225, -76.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_6b7eb850586dbc9da562ea49b3dc4ea9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2cdececba992d78ab64888b063003885 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_633792f908646048365deead6c7e36a2 = $(`<div id="html_633792f908646048365deead6c7e36a2" style="width: 100.0%; height: 100.0%;">Site 21:<br>Score: 0.84<br>Nearest city: Rochester (95 km)<br>Dominant culture: <b>iroquois</b></div>`)[0];
+                popup_2cdececba992d78ab64888b063003885.setContent(html_633792f908646048365deead6c7e36a2);
+            
+        
+
+        marker_642d883ebf150134b71a7d5deb4ce67c.bindPopup(popup_2cdececba992d78ab64888b063003885)
+        ;
+
+        
+    
+    
+                marker_642d883ebf150134b71a7d5deb4ce67c.setIcon(icon_6b7eb850586dbc9da562ea49b3dc4ea9);
+            
+    
+            var marker_788ed2120d757489c3916bf5bae3bf68 = L.marker(
+                [48.740416642220225, -72.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_c6d0b7427f3e14d4f20cdc1f5decafd7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_49c820643773d842cad23bcf160bf847 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0eb60eec957d4d32af574c9718d05d6e = $(`<div id="html_0eb60eec957d4d32af574c9718d05d6e" style="width: 100.0%; height: 100.0%;">Site 22:<br>Score: 0.84<br>Nearest city: Quebec City (275 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_49c820643773d842cad23bcf160bf847.setContent(html_0eb60eec957d4d32af574c9718d05d6e);
+            
+        
+
+        marker_788ed2120d757489c3916bf5bae3bf68.bindPopup(popup_49c820643773d842cad23bcf160bf847)
+        ;
+
+        
+    
+    
+                marker_788ed2120d757489c3916bf5bae3bf68.setIcon(icon_c6d0b7427f3e14d4f20cdc1f5decafd7);
+            
+    
+            var marker_6260e0b2530c89330ef813c91be6c798 = L.marker(
+                [41.240416642220225, -87.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_0d9a4ff41418b38b3df8771d54b3bb8e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ade845fdf72ebecd975bdfbb06fa122b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9341356581a122b10c8a70b01dfb631e = $(`<div id="html_9341356581a122b10c8a70b01dfb631e" style="width: 100.0%; height: 100.0%;">Site 24:<br>Score: 0.84<br>Nearest city: Chicago (72 km)<br>Dominant culture: <b>balt</b></div>`)[0];
+                popup_ade845fdf72ebecd975bdfbb06fa122b.setContent(html_9341356581a122b10c8a70b01dfb631e);
+            
+        
+
+        marker_6260e0b2530c89330ef813c91be6c798.bindPopup(popup_ade845fdf72ebecd975bdfbb06fa122b)
+        ;
+
+        
+    
+    
+                marker_6260e0b2530c89330ef813c91be6c798.setIcon(icon_0d9a4ff41418b38b3df8771d54b3bb8e);
+            
+    
+            var marker_a2ec43dbb107d05a40cd46e7723fd211 = L.marker(
+                [52.240416642220225, -69.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_d696a2241ceb5ad93284cb496d2078c9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_016f974f22863befe971d4dce3ab1cdf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6aaf08dc8192bf3970c3aca4428ea89c = $(`<div id="html_6aaf08dc8192bf3970c3aca4428ea89c" style="width: 100.0%; height: 100.0%;">Site 25:<br>Score: 0.83<br>Nearest city: Labrador City (325 km)<br>Dominant culture: <b>nord</b></div>`)[0];
+                popup_016f974f22863befe971d4dce3ab1cdf.setContent(html_6aaf08dc8192bf3970c3aca4428ea89c);
+            
+        
+
+        marker_a2ec43dbb107d05a40cd46e7723fd211.bindPopup(popup_016f974f22863befe971d4dce3ab1cdf)
+        ;
+
+        
+    
+    
+                marker_a2ec43dbb107d05a40cd46e7723fd211.setIcon(icon_d696a2241ceb5ad93284cb496d2078c9);
+            
+    
+            var marker_2e546f97bd2071e72b203f288953cfb2 = L.marker(
+                [46.740416642220225, -78.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_55cf2840ece239baddc7d6784a63de21 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1c14acb486261daf4dbb823a74d3d432 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_408bf7a15777add5ac838d25668cfe9b = $(`<div id="html_408bf7a15777add5ac838d25668cfe9b" style="width: 100.0%; height: 100.0%;">Site 26:<br>Score: 0.83<br>Nearest city: Toronto (350 km)<br>Dominant culture: <b>iroquois</b></div>`)[0];
+                popup_1c14acb486261daf4dbb823a74d3d432.setContent(html_408bf7a15777add5ac838d25668cfe9b);
+            
+        
+
+        marker_2e546f97bd2071e72b203f288953cfb2.bindPopup(popup_1c14acb486261daf4dbb823a74d3d432)
+        ;
+
+        
+    
+    
+                marker_2e546f97bd2071e72b203f288953cfb2.setIcon(icon_55cf2840ece239baddc7d6784a63de21);
+            
+    
+            var marker_da4f9cb0ffacfd090031663529be484a = L.marker(
+                [41.240416642220225, -89.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_8152bb4778fd28ca43661097c06015ec = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5f48370002f7d840ea0336db68d8ff98 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0ed728adf28435b837906f57f67eed40 = $(`<div id="html_0ed728adf28435b837906f57f67eed40" style="width: 100.0%; height: 100.0%;">Site 27:<br>Score: 0.83<br>Nearest city: Chicago (194 km)<br>Dominant culture: <b>balt</b></div>`)[0];
+                popup_5f48370002f7d840ea0336db68d8ff98.setContent(html_0ed728adf28435b837906f57f67eed40);
+            
+        
+
+        marker_da4f9cb0ffacfd090031663529be484a.bindPopup(popup_5f48370002f7d840ea0336db68d8ff98)
+        ;
+
+        
+    
+    
+                marker_da4f9cb0ffacfd090031663529be484a.setIcon(icon_8152bb4778fd28ca43661097c06015ec);
+            
+    
+            var marker_1ef19da259c04325e2dcf3aed5ae4566 = L.marker(
+                [37.740416642220225, -89.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_11d116fbeb42950fcd579c455d70805b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d05e7072ddd297a19a9ae462cb4818ee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_933204468f96fb7e8c4224f63d5d18da = $(`<div id="html_933204468f96fb7e8c4224f63d5d18da" style="width: 100.0%; height: 100.0%;">Site 28:<br>Score: 0.83<br>Nearest city: Memphis (289 km)<br>Dominant culture: <b>choctaw</b></div>`)[0];
+                popup_d05e7072ddd297a19a9ae462cb4818ee.setContent(html_933204468f96fb7e8c4224f63d5d18da);
+            
+        
+
+        marker_1ef19da259c04325e2dcf3aed5ae4566.bindPopup(popup_d05e7072ddd297a19a9ae462cb4818ee)
+        ;
+
+        
+    
+    
+                marker_1ef19da259c04325e2dcf3aed5ae4566.setIcon(icon_11d116fbeb42950fcd579c455d70805b);
+            
+    
+            var marker_4682523ed5ce0936300823cad5710966 = L.marker(
+                [50.740416642220225, -81.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_ddb559d3105a34d8062d389fb5d2349f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a70dce2a178b0d186c834d4e9b36237c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f3547284398f26cd0e06949f27b5fae1 = $(`<div id="html_f3547284398f26cd0e06949f27b5fae1" style="width: 100.0%; height: 100.0%;">Site 29:<br>Score: 0.83<br>Nearest city: Sault Ste. Marie (580 km)<br>Dominant culture: <b>cree</b></div>`)[0];
+                popup_a70dce2a178b0d186c834d4e9b36237c.setContent(html_f3547284398f26cd0e06949f27b5fae1);
+            
+        
+
+        marker_4682523ed5ce0936300823cad5710966.bindPopup(popup_a70dce2a178b0d186c834d4e9b36237c)
+        ;
+
+        
+    
+    
+                marker_4682523ed5ce0936300823cad5710966.setIcon(icon_ddb559d3105a34d8062d389fb5d2349f);
+            
+    
+            var marker_b9b78afd048047eaaf47716f8871fe38 = L.marker(
+                [42.740416642220225, -80.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_d1a2be93bcfba6f6ec5a60f6a1037438 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_252659740d4f7572b9cffb179cc86f39 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_609ea351d64801a9666d7168c24e3241 = $(`<div id="html_609ea351d64801a9666d7168c24e3241" style="width: 100.0%; height: 100.0%;">Site 31:<br>Score: 0.83<br>Nearest city: Cleveland (172 km)<br>Dominant culture: <b>iroquois</b></div>`)[0];
+                popup_252659740d4f7572b9cffb179cc86f39.setContent(html_609ea351d64801a9666d7168c24e3241);
+            
+        
+
+        marker_b9b78afd048047eaaf47716f8871fe38.bindPopup(popup_252659740d4f7572b9cffb179cc86f39)
+        ;
+
+        
+    
+    
+                marker_b9b78afd048047eaaf47716f8871fe38.setIcon(icon_d1a2be93bcfba6f6ec5a60f6a1037438);
+            
+    
+            var marker_84d603dcc06b58e45474783decf56ca0 = L.marker(
+                [48.240416642220225, -73.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_b247322cfa7aff591452f47d6f734130 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6a2af674cdce9f052d3c2277c848d7f7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b3a8ed3176e43d879362ab02b7704434 = $(`<div id="html_b3a8ed3176e43d879362ab02b7704434" style="width: 100.0%; height: 100.0%;">Site 32:<br>Score: 0.82<br>Nearest city: Montreal (305 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_6a2af674cdce9f052d3c2277c848d7f7.setContent(html_b3a8ed3176e43d879362ab02b7704434);
+            
+        
+
+        marker_84d603dcc06b58e45474783decf56ca0.bindPopup(popup_6a2af674cdce9f052d3c2277c848d7f7)
+        ;
+
+        
+    
+    
+                marker_84d603dcc06b58e45474783decf56ca0.setIcon(icon_b247322cfa7aff591452f47d6f734130);
+            
+    
+            var marker_e576da1996803bf436ca07c13bc13fbe = L.marker(
+                [43.240416642220225, -77.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_9edea50497d588be381fb893b13a6b1d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e0822538b768ec56c031508025c89d6d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ad456316b46ae83c34ead752268bd273 = $(`<div id="html_ad456316b46ae83c34ead752268bd273" style="width: 100.0%; height: 100.0%;">Site 33:<br>Score: 0.82<br>Nearest city: Rochester (19 km)<br>Dominant culture: <b>iroquois</b></div>`)[0];
+                popup_e0822538b768ec56c031508025c89d6d.setContent(html_ad456316b46ae83c34ead752268bd273);
+            
+        
+
+        marker_e576da1996803bf436ca07c13bc13fbe.bindPopup(popup_e0822538b768ec56c031508025c89d6d)
+        ;
+
+        
+    
+    
+                marker_e576da1996803bf436ca07c13bc13fbe.setIcon(icon_9edea50497d588be381fb893b13a6b1d);
+            
+    
+            var marker_fd8a1089025abfecea9a28529a69c14a = L.marker(
+                [34.740416642220225, -79.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_6d16b4df35fa76171ff1cc71842d142c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_24530de49658666cd4e4b40569bb5d70 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_24d7597c52052f66d4b0a98cc2b9c555 = $(`<div id="html_24d7597c52052f66d4b0a98cc2b9c555" style="width: 100.0%; height: 100.0%;">Site 34:<br>Score: 0.82<br>Nearest city: Raleigh (170 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_24530de49658666cd4e4b40569bb5d70.setContent(html_24d7597c52052f66d4b0a98cc2b9c555);
+            
+        
+
+        marker_fd8a1089025abfecea9a28529a69c14a.bindPopup(popup_24530de49658666cd4e4b40569bb5d70)
+        ;
+
+        
+    
+    
+                marker_fd8a1089025abfecea9a28529a69c14a.setIcon(icon_6d16b4df35fa76171ff1cc71842d142c);
+            
+    
+            var marker_42dd8d7a90210881396cfc175de5f4b2 = L.marker(
+                [42.735609923823745, -70.8821723898129],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_90015b3a03799a0aa109e414d130bee0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dc7630ad4e263b45c88f1ede094c02d4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_13be447b0b3bbef23f5e19c6e898aa30 = $(`<div id="html_13be447b0b3bbef23f5e19c6e898aa30" style="width: 100.0%; height: 100.0%;">Site 35:<br>Score: 0.82<br>Nearest city: Boston (46 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_dc7630ad4e263b45c88f1ede094c02d4.setContent(html_13be447b0b3bbef23f5e19c6e898aa30);
+            
+        
+
+        marker_42dd8d7a90210881396cfc175de5f4b2.bindPopup(popup_dc7630ad4e263b45c88f1ede094c02d4)
+        ;
+
+        
+    
+    
+                marker_42dd8d7a90210881396cfc175de5f4b2.setIcon(icon_90015b3a03799a0aa109e414d130bee0);
+            
+    
+            var marker_bc78c7416236d01910a47284ebd63ece = L.marker(
+                [49.316995763691075, -68.28947873279635],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_b4f745370105a37be1fa6140fdb14422 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fd1a34b62cc30fb106ab41393dc95c16 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c3fbf434e9b59ef71e067da79ca46a71 = $(`<div id="html_c3fbf434e9b59ef71e067da79ca46a71" style="width: 100.0%; height: 100.0%;">Site 36:<br>Score: 0.82<br>Nearest city: Quebec City (427 km)<br>Dominant culture: <b>nord</b></div>`)[0];
+                popup_fd1a34b62cc30fb106ab41393dc95c16.setContent(html_c3fbf434e9b59ef71e067da79ca46a71);
+            
+        
+
+        marker_bc78c7416236d01910a47284ebd63ece.bindPopup(popup_fd1a34b62cc30fb106ab41393dc95c16)
+        ;
+
+        
+    
+    
+                marker_bc78c7416236d01910a47284ebd63ece.setIcon(icon_b4f745370105a37be1fa6140fdb14422);
+            
+    
+            var marker_7d128217ac99b0e85b6de581bcadb66c = L.marker(
+                [50.740416642220225, -77.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_6f9017082fdf0dfe42cbe7d53e935bef = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dc68705229d0129eddd2533b740cac00 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_23cb11f9d2e426c7334a2b6591d3b7eb = $(`<div id="html_23cb11f9d2e426c7334a2b6591d3b7eb" style="width: 100.0%; height: 100.0%;">Site 37:<br>Score: 0.82<br>Nearest city: Ottawa (633 km)<br>Dominant culture: <b>cree</b></div>`)[0];
+                popup_dc68705229d0129eddd2533b740cac00.setContent(html_23cb11f9d2e426c7334a2b6591d3b7eb);
+            
+        
+
+        marker_7d128217ac99b0e85b6de581bcadb66c.bindPopup(popup_dc68705229d0129eddd2533b740cac00)
+        ;
+
+        
+    
+    
+                marker_7d128217ac99b0e85b6de581bcadb66c.setIcon(icon_6f9017082fdf0dfe42cbe7d53e935bef);
+            
+    
+            var marker_571144217d7b62a0b04c89b10e7d82a7 = L.marker(
+                [53.740416642220225, -71.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_d976463ce91944169ee78066a841d427 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4cdc6815577af9e6f2a7f1474cb15c37 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_02a7e6c7232bd3354e76f845dae49967 = $(`<div id="html_02a7e6c7232bd3354e76f845dae49967" style="width: 100.0%; height: 100.0%;">Site 38:<br>Score: 0.82<br>Nearest city: Labrador City (545 km)<br>Dominant culture: <b>nord</b></div>`)[0];
+                popup_4cdc6815577af9e6f2a7f1474cb15c37.setContent(html_02a7e6c7232bd3354e76f845dae49967);
+            
+        
+
+        marker_571144217d7b62a0b04c89b10e7d82a7.bindPopup(popup_4cdc6815577af9e6f2a7f1474cb15c37)
+        ;
+
+        
+    
+    
+                marker_571144217d7b62a0b04c89b10e7d82a7.setIcon(icon_d976463ce91944169ee78066a841d427);
+            
+    
+            var marker_cd21948ae013a3a00563d6579b9dbf83 = L.marker(
+                [45.240416642220225, -85.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_b653e8e2d4c5c10cf413d0dc7fa04cad = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c8745e3213d40b5f1cdcbac58f83fea5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_08b7d5c249e23da74551c387c5492c71 = $(`<div id="html_08b7d5c249e23da74551c387c5492c71" style="width: 100.0%; height: 100.0%;">Site 39:<br>Score: 0.82<br>Nearest city: Sault Ste. Marie (175 km)<br>Dominant culture: <b>balt</b></div>`)[0];
+                popup_c8745e3213d40b5f1cdcbac58f83fea5.setContent(html_08b7d5c249e23da74551c387c5492c71);
+            
+        
+
+        marker_cd21948ae013a3a00563d6579b9dbf83.bindPopup(popup_c8745e3213d40b5f1cdcbac58f83fea5)
+        ;
+
+        
+    
+    
+                marker_cd21948ae013a3a00563d6579b9dbf83.setIcon(icon_b653e8e2d4c5c10cf413d0dc7fa04cad);
+            
+    
+            var marker_0819b85eeb307d90da8fa18c11238bb6 = L.marker(
+                [36.240416642220225, -77.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_5bf1ebd79026b4f19f062e195d6703db = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_17e3ac65fde04442fa8bcde17aaeb06d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bb3358e4f2b01084544205f32a70ec18 = $(`<div id="html_bb3358e4f2b01084544205f32a70ec18" style="width: 100.0%; height: 100.0%;">Site 41:<br>Score: 0.82<br>Nearest city: Norfolk (128 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_17e3ac65fde04442fa8bcde17aaeb06d.setContent(html_bb3358e4f2b01084544205f32a70ec18);
+            
+        
+
+        marker_0819b85eeb307d90da8fa18c11238bb6.bindPopup(popup_17e3ac65fde04442fa8bcde17aaeb06d)
+        ;
+
+        
+    
+    
+                marker_0819b85eeb307d90da8fa18c11238bb6.setIcon(icon_5bf1ebd79026b4f19f062e195d6703db);
+            
+    
+            var marker_4efd734a651866d9a229b47c7e9beed2 = L.marker(
+                [52.240416642220225, -75.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_d90599ff5ffbe0ac10c8a409bdae0d4e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7ea8d0592b19a629ebe9cfa3baec5df4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bb77ba56734f89ed092d5d93b87ba981 = $(`<div id="html_bb77ba56734f89ed092d5d93b87ba981" style="width: 100.0%; height: 100.0%;">Site 43:<br>Score: 0.82<br>Nearest city: Quebec City (752 km)<br>Dominant culture: <b>nord</b></div>`)[0];
+                popup_7ea8d0592b19a629ebe9cfa3baec5df4.setContent(html_bb77ba56734f89ed092d5d93b87ba981);
+            
+        
+
+        marker_4efd734a651866d9a229b47c7e9beed2.bindPopup(popup_7ea8d0592b19a629ebe9cfa3baec5df4)
+        ;
+
+        
+    
+    
+                marker_4efd734a651866d9a229b47c7e9beed2.setIcon(icon_d90599ff5ffbe0ac10c8a409bdae0d4e);
+            
+    
+            var marker_c7d7e2934f722f077a5a92552e1f7feb = L.marker(
+                [54.740416642220225, -65.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_6ec08bde469d5a14871fbbbce0ebe277 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5fd077d860f51b86f431619efc4384e3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_21e93df2054e5b3f01679170679fcd04 = $(`<div id="html_21e93df2054e5b3f01679170679fcd04" style="width: 100.0%; height: 100.0%;">Site 44:<br>Score: 0.81<br>Nearest city: Labrador City (271 km)<br>Dominant culture: <b>nord</b></div>`)[0];
+                popup_5fd077d860f51b86f431619efc4384e3.setContent(html_21e93df2054e5b3f01679170679fcd04);
+            
+        
+
+        marker_c7d7e2934f722f077a5a92552e1f7feb.bindPopup(popup_5fd077d860f51b86f431619efc4384e3)
+        ;
+
+        
+    
+    
+                marker_c7d7e2934f722f077a5a92552e1f7feb.setIcon(icon_6ec08bde469d5a14871fbbbce0ebe277);
+            
+    
+            var marker_e4048c6459114e5466a01c96f49554d9 = L.marker(
+                [39.240416642220225, -84.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_1113de8151393d0f882e2d880975f775 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "pink",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_57b853d1543ab4cd1a9c093193eed7a6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3ffb57d82b365bd9efcaeec13a9e0cfa = $(`<div id="html_3ffb57d82b365bd9efcaeec13a9e0cfa" style="width: 100.0%; height: 100.0%;">Site 45:<br>Score: 0.81<br>Nearest city: Cincinnati (31 km)<br>Dominant culture: <b>cherokee</b></div>`)[0];
+                popup_57b853d1543ab4cd1a9c093193eed7a6.setContent(html_3ffb57d82b365bd9efcaeec13a9e0cfa);
+            
+        
+
+        marker_e4048c6459114e5466a01c96f49554d9.bindPopup(popup_57b853d1543ab4cd1a9c093193eed7a6)
+        ;
+
+        
+    
+    
+                marker_e4048c6459114e5466a01c96f49554d9.setIcon(icon_1113de8151393d0f882e2d880975f775);
+            
+    
+            var marker_87a9ea1784a70184597a7d5148fddbba = L.marker(
+                [46.740416642220225, -89.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_9ca1abf22ca825a2b9374c5000999ed9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_917ad0f090ef574de08c1df54316b414 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e044325f8b02c339b55aec9b89116def = $(`<div id="html_e044325f8b02c339b55aec9b89116def" style="width: 100.0%; height: 100.0%;">Site 46:<br>Score: 0.81<br>Nearest city: Thunder Bay (191 km)<br>Dominant culture: <b>balt</b></div>`)[0];
+                popup_917ad0f090ef574de08c1df54316b414.setContent(html_e044325f8b02c339b55aec9b89116def);
+            
+        
+
+        marker_87a9ea1784a70184597a7d5148fddbba.bindPopup(popup_917ad0f090ef574de08c1df54316b414)
+        ;
+
+        
+    
+    
+                marker_87a9ea1784a70184597a7d5148fddbba.setIcon(icon_9ca1abf22ca825a2b9374c5000999ed9);
+            
+    
+            var marker_ad9ed2ad2655d1480cdc05dd4347870e = L.marker(
+                [53.240416642220225, -68.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_1fd73329c2b59baa6586ba229ae230ac = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2fdf1dd0b5c1f9763d5ec3f4df101906 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2811c72f2fad1a2b832a7cb8bb9d6552 = $(`<div id="html_2811c72f2fad1a2b832a7cb8bb9d6552" style="width: 100.0%; height: 100.0%;">Site 48:<br>Score: 0.81<br>Nearest city: Labrador City (207 km)<br>Dominant culture: <b>nord</b></div>`)[0];
+                popup_2fdf1dd0b5c1f9763d5ec3f4df101906.setContent(html_2811c72f2fad1a2b832a7cb8bb9d6552);
+            
+        
+
+        marker_ad9ed2ad2655d1480cdc05dd4347870e.bindPopup(popup_2fdf1dd0b5c1f9763d5ec3f4df101906)
+        ;
+
+        
+    
+    
+                marker_ad9ed2ad2655d1480cdc05dd4347870e.setIcon(icon_1fd73329c2b59baa6586ba229ae230ac);
+            
+    
+            var marker_4ca81a3d5052193920a561db4717f41b = L.marker(
+                [30.240416642220225, -81.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_501b133d84d217edad015b80a1758a95 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_90f8c7b6717b07cbb17aafa0adc592a7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_21a2be1cfa3b8af5a929367eda8d892e = $(`<div id="html_21a2be1cfa3b8af5a929367eda8d892e" style="width: 100.0%; height: 100.0%;">Site 49:<br>Score: 0.81<br>Nearest city: Jacksonville (15 km)<br>Dominant culture: <b>greek</b></div>`)[0];
+                popup_90f8c7b6717b07cbb17aafa0adc592a7.setContent(html_21a2be1cfa3b8af5a929367eda8d892e);
+            
+        
+
+        marker_4ca81a3d5052193920a561db4717f41b.bindPopup(popup_90f8c7b6717b07cbb17aafa0adc592a7)
+        ;
+
+        
+    
+    
+                marker_4ca81a3d5052193920a561db4717f41b.setIcon(icon_501b133d84d217edad015b80a1758a95);
+            
+    
+            var marker_cf0c615e582943a441082ca95d9b9b94 = L.marker(
+                [47.18791212572313, -69.24467745204782],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_d66cb27f85c500954ff83cfff501fbee = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f0b981eb87d8e9666091459ef5f212b2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_913f00d6c8fb16c0c27b4e2a9516a690 = $(`<div id="html_913f00d6c8fb16c0c27b4e2a9516a690" style="width: 100.0%; height: 100.0%;">Site 51:<br>Score: 0.81<br>Nearest city: Quebec City (222 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_f0b981eb87d8e9666091459ef5f212b2.setContent(html_913f00d6c8fb16c0c27b4e2a9516a690);
+            
+        
+
+        marker_cf0c615e582943a441082ca95d9b9b94.bindPopup(popup_f0b981eb87d8e9666091459ef5f212b2)
+        ;
+
+        
+    
+    
+                marker_cf0c615e582943a441082ca95d9b9b94.setIcon(icon_d66cb27f85c500954ff83cfff501fbee);
+            
+    
+            var marker_21d5965247695b49400ac6f8f89a1e84 = L.marker(
+                [53.740416642220225, -63.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_aff036a2fe0ca5e1bfe778d8d49b5cb8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ca79577bc94202bef2f14efdbbfe10ed = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_52183441efdb915f124f8c7e26e570c2 = $(`<div id="html_52183441efdb915f124f8c7e26e570c2" style="width: 100.0%; height: 100.0%;">Site 52:<br>Score: 0.80<br>Nearest city: Labrador City (361 km)<br>Dominant culture: <b>nord</b></div>`)[0];
+                popup_ca79577bc94202bef2f14efdbbfe10ed.setContent(html_52183441efdb915f124f8c7e26e570c2);
+            
+        
+
+        marker_21d5965247695b49400ac6f8f89a1e84.bindPopup(popup_ca79577bc94202bef2f14efdbbfe10ed)
+        ;
+
+        
+    
+    
+                marker_21d5965247695b49400ac6f8f89a1e84.setIcon(icon_aff036a2fe0ca5e1bfe778d8d49b5cb8);
+            
+    
+            var marker_3d39dd3d6a8edba3a4eee55cfe50a0a5 = L.marker(
+                [44.90118965893026, -75.33823219622377],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_9d215536c0b19e6017cd6aac6e1ab45b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bc73da77220eed9709c0ae8adc4781d4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_33b00c7633625fc2eabc69dc2b3a3382 = $(`<div id="html_33b00c7633625fc2eabc69dc2b3a3382" style="width: 100.0%; height: 100.0%;">Site 53:<br>Score: 0.80<br>Nearest city: Ottawa (70 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_bc73da77220eed9709c0ae8adc4781d4.setContent(html_33b00c7633625fc2eabc69dc2b3a3382);
+            
+        
+
+        marker_3d39dd3d6a8edba3a4eee55cfe50a0a5.bindPopup(popup_bc73da77220eed9709c0ae8adc4781d4)
+        ;
+
+        
+    
+    
+                marker_3d39dd3d6a8edba3a4eee55cfe50a0a5.setIcon(icon_9d215536c0b19e6017cd6aac6e1ab45b);
+            
+    
+            var marker_704e31ed3e39aa081944678c0f105171 = L.marker(
+                [50.740416642220225, -76.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_2cb64aff44e17d7f522de2735fafc9e6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3356fcc373ea181ac67617c223bf6362 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a294db4dc3fedcefa8d50320301cfb53 = $(`<div id="html_a294db4dc3fedcefa8d50320301cfb53" style="width: 100.0%; height: 100.0%;">Site 55:<br>Score: 0.80<br>Nearest city: Ottawa (602 km)<br>Dominant culture: <b>cree</b></div>`)[0];
+                popup_3356fcc373ea181ac67617c223bf6362.setContent(html_a294db4dc3fedcefa8d50320301cfb53);
+            
+        
+
+        marker_704e31ed3e39aa081944678c0f105171.bindPopup(popup_3356fcc373ea181ac67617c223bf6362)
+        ;
+
+        
+    
+    
+                marker_704e31ed3e39aa081944678c0f105171.setIcon(icon_2cb64aff44e17d7f522de2735fafc9e6);
+            
+    
+            var marker_7e79a0f53b8fde4817b6e443b4a69510 = L.marker(
+                [36.740416642220225, -89.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_d75874735064fa5a4dc524d7b78ec5d7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_00eb599348e59946944bc203f3bf1624 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5db17db0b388aaeacc936c40f2b80c36 = $(`<div id="html_5db17db0b388aaeacc936c40f2b80c36" style="width: 100.0%; height: 100.0%;">Site 57:<br>Score: 0.80<br>Nearest city: Memphis (197 km)<br>Dominant culture: <b>choctaw</b></div>`)[0];
+                popup_00eb599348e59946944bc203f3bf1624.setContent(html_5db17db0b388aaeacc936c40f2b80c36);
+            
+        
+
+        marker_7e79a0f53b8fde4817b6e443b4a69510.bindPopup(popup_00eb599348e59946944bc203f3bf1624)
+        ;
+
+        
+    
+    
+                marker_7e79a0f53b8fde4817b6e443b4a69510.setIcon(icon_d75874735064fa5a4dc524d7b78ec5d7);
+            
+    
+            var marker_e09d5f64518dcac7a696204d363894ab = L.marker(
+                [51.240416642220225, -73.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_13a639cc5e973f29a65bb8ce0e90e9cf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ee99b6eee25b178b9132ab6d2db2994c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7060417140b2e7281f0f6ce305ab54de = $(`<div id="html_7060417140b2e7281f0f6ce305ab54de" style="width: 100.0%; height: 100.0%;">Site 58:<br>Score: 0.80<br>Nearest city: Quebec City (567 km)<br>Dominant culture: <b>nord</b></div>`)[0];
+                popup_ee99b6eee25b178b9132ab6d2db2994c.setContent(html_7060417140b2e7281f0f6ce305ab54de);
+            
+        
+
+        marker_e09d5f64518dcac7a696204d363894ab.bindPopup(popup_ee99b6eee25b178b9132ab6d2db2994c)
+        ;
+
+        
+    
+    
+                marker_e09d5f64518dcac7a696204d363894ab.setIcon(icon_13a639cc5e973f29a65bb8ce0e90e9cf);
+            
+    
+            var marker_09ad28e9a04bb6149b6c2aa2380f34d4 = L.marker(
+                [37.238126048320915, -77.26343868167132],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_b852f9562c8ee5a1e01b1a2793172b87 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4492bf8f6f9bf8bcaf578366231f347f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6dcef8ad1ed60a56a73bd48737023692 = $(`<div id="html_6dcef8ad1ed60a56a73bd48737023692" style="width: 100.0%; height: 100.0%;">Site 59:<br>Score: 0.79<br>Nearest city: Richmond (39 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_4492bf8f6f9bf8bcaf578366231f347f.setContent(html_6dcef8ad1ed60a56a73bd48737023692);
+            
+        
+
+        marker_09ad28e9a04bb6149b6c2aa2380f34d4.bindPopup(popup_4492bf8f6f9bf8bcaf578366231f347f)
+        ;
+
+        
+    
+    
+                marker_09ad28e9a04bb6149b6c2aa2380f34d4.setIcon(icon_b852f9562c8ee5a1e01b1a2793172b87);
+            
+    
+            var marker_68e85c1aa1f3f6f082e34d61d14a0755 = L.marker(
+                [45.740416642220225, -82.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_f6d9589de1a17bf92ca3191c49d98eec = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ed7af7002a57c59bf6959886730d34b5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_375ccbb7d91935dba4a855ccfcae1080 = $(`<div id="html_375ccbb7d91935dba4a855ccfcae1080" style="width: 100.0%; height: 100.0%;">Site 60:<br>Score: 0.79<br>Nearest city: Sault Ste. Marie (247 km)<br>Dominant culture: <b>balt</b></div>`)[0];
+                popup_ed7af7002a57c59bf6959886730d34b5.setContent(html_375ccbb7d91935dba4a855ccfcae1080);
+            
+        
+
+        marker_68e85c1aa1f3f6f082e34d61d14a0755.bindPopup(popup_ed7af7002a57c59bf6959886730d34b5)
+        ;
+
+        
+    
+    
+                marker_68e85c1aa1f3f6f082e34d61d14a0755.setIcon(icon_f6d9589de1a17bf92ca3191c49d98eec);
+            
+    
+            var marker_545e95038cff0499a06c4a2c98ecffee = L.marker(
+                [51.240416642220225, -69.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_9199f5e877f6f5bdcedc6781d05e57a4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c4fb2e1e64c58bdedd0623daa993674b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7a98761fb07fc78a956143ad1832bd0e = $(`<div id="html_7a98761fb07fc78a956143ad1832bd0e" style="width: 100.0%; height: 100.0%;">Site 61:<br>Score: 0.79<br>Nearest city: Labrador City (322 km)<br>Dominant culture: <b>nord</b></div>`)[0];
+                popup_c4fb2e1e64c58bdedd0623daa993674b.setContent(html_7a98761fb07fc78a956143ad1832bd0e);
+            
+        
+
+        marker_545e95038cff0499a06c4a2c98ecffee.bindPopup(popup_c4fb2e1e64c58bdedd0623daa993674b)
+        ;
+
+        
+    
+    
+                marker_545e95038cff0499a06c4a2c98ecffee.setIcon(icon_9199f5e877f6f5bdcedc6781d05e57a4);
+            
+    
+            var marker_e2ceb58f82abf54baf4279f38f5f6cf3 = L.marker(
+                [52.740416642220225, -89.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_3cfdfe2df65b5c1e31c9d0cc27fc1094 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c0bc85143dfb0393c41b1addde971b51 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c9e3350661c1923c670e780f80d83ad3 = $(`<div id="html_c9e3350661c1923c670e780f80d83ad3" style="width: 100.0%; height: 100.0%;">Site 62:<br>Score: 0.79<br>Nearest city: Thunder Bay (484 km)<br>Dominant culture: <b>cree</b></div>`)[0];
+                popup_c0bc85143dfb0393c41b1addde971b51.setContent(html_c9e3350661c1923c670e780f80d83ad3);
+            
+        
+
+        marker_e2ceb58f82abf54baf4279f38f5f6cf3.bindPopup(popup_c0bc85143dfb0393c41b1addde971b51)
+        ;
+
+        
+    
+    
+                marker_e2ceb58f82abf54baf4279f38f5f6cf3.setIcon(icon_3cfdfe2df65b5c1e31c9d0cc27fc1094);
+            
+    
+            var marker_197d46138c46c923a60fca71cfd0100a = L.marker(
+                [31.740416642220225, -81.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_cdd218917471e061d411af74ce298d97 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_023165fc295d31e8c39b990603edf30b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c796defe2c92dc7fb164d8f0fd70dce3 = $(`<div id="html_c796defe2c92dc7fb164d8f0fd70dce3" style="width: 100.0%; height: 100.0%;">Site 64:<br>Score: 0.79<br>Nearest city: Savannah (83 km)<br>Dominant culture: <b>greek</b></div>`)[0];
+                popup_023165fc295d31e8c39b990603edf30b.setContent(html_c796defe2c92dc7fb164d8f0fd70dce3);
+            
+        
+
+        marker_197d46138c46c923a60fca71cfd0100a.bindPopup(popup_023165fc295d31e8c39b990603edf30b)
+        ;
+
+        
+    
+    
+                marker_197d46138c46c923a60fca71cfd0100a.setIcon(icon_cdd218917471e061d411af74ce298d97);
+            
+    
+            var marker_dce16fc550320e2bca26ef29761b9fc9 = L.marker(
+                [55.740416642220225, -64.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_cd06855b5d17d56532dd7def3d76bfaa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_817318e5248512fba94a47127f518e96 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_da44b921a35d68a7b51c20eec7f013b8 = $(`<div id="html_da44b921a35d68a7b51c20eec7f013b8" style="width: 100.0%; height: 100.0%;">Site 66:<br>Score: 0.78<br>Nearest city: Labrador City (428 km)<br>Dominant culture: <b>nord</b></div>`)[0];
+                popup_817318e5248512fba94a47127f518e96.setContent(html_da44b921a35d68a7b51c20eec7f013b8);
+            
+        
+
+        marker_dce16fc550320e2bca26ef29761b9fc9.bindPopup(popup_817318e5248512fba94a47127f518e96)
+        ;
+
+        
+    
+    
+                marker_dce16fc550320e2bca26ef29761b9fc9.setIcon(icon_cd06855b5d17d56532dd7def3d76bfaa);
+            
+    
+            var marker_c34cf9be1da1ae1a14cbecc69687927a = L.marker(
+                [41.240416642220225, -74.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_3fad9bcba97175293ae94a6e9adbdeb1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e99aeccecf31762bfab838df0f235a59 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a6973c029717e25d3b1cfa484226a4ef = $(`<div id="html_a6973c029717e25d3b1cfa484226a4ef" style="width: 100.0%; height: 100.0%;">Site 69:<br>Score: 0.78<br>Nearest city: New York (102 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_e99aeccecf31762bfab838df0f235a59.setContent(html_a6973c029717e25d3b1cfa484226a4ef);
+            
+        
+
+        marker_c34cf9be1da1ae1a14cbecc69687927a.bindPopup(popup_e99aeccecf31762bfab838df0f235a59)
+        ;
+
+        
+    
+    
+                marker_c34cf9be1da1ae1a14cbecc69687927a.setIcon(icon_3fad9bcba97175293ae94a6e9adbdeb1);
+            
+    
+            var marker_e347bd29623c16c13a1827ca2f924acc = L.marker(
+                [39.240416642220225, -77.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_ee786782064a25ee829654c08c0509e7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_13028a8a9b426e7cb795450046d0ba61 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_28f895167484113c589048aa0d915139 = $(`<div id="html_28f895167484113c589048aa0d915139" style="width: 100.0%; height: 100.0%;">Site 71:<br>Score: 0.78<br>Nearest city: Richmond (192 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_13028a8a9b426e7cb795450046d0ba61.setContent(html_28f895167484113c589048aa0d915139);
+            
+        
+
+        marker_e347bd29623c16c13a1827ca2f924acc.bindPopup(popup_13028a8a9b426e7cb795450046d0ba61)
+        ;
+
+        
+    
+    
+                marker_e347bd29623c16c13a1827ca2f924acc.setIcon(icon_ee786782064a25ee829654c08c0509e7);
+            
+    
+            var marker_62e2c6a12508cada0ce42957de712d79 = L.marker(
+                [39.240416642220225, -82.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_096170a47c40ef28f69f70ef868939e5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5aba3b9c774091d2fb46220a1f51c37c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_08db9225c086b7789e4ef468c3be5e87 = $(`<div id="html_08db9225c086b7789e4ef468c3be5e87" style="width: 100.0%; height: 100.0%;">Site 72:<br>Score: 0.78<br>Nearest city: Columbus (84 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_5aba3b9c774091d2fb46220a1f51c37c.setContent(html_08db9225c086b7789e4ef468c3be5e87);
+            
+        
+
+        marker_62e2c6a12508cada0ce42957de712d79.bindPopup(popup_5aba3b9c774091d2fb46220a1f51c37c)
+        ;
+
+        
+    
+    
+                marker_62e2c6a12508cada0ce42957de712d79.setIcon(icon_096170a47c40ef28f69f70ef868939e5);
+            
+    
+            var marker_bd86b3deed4d26419ee0b3590532844e = L.marker(
+                [43.240416642220225, -75.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_61705076bb095ac0788f9a1504519853 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_809707e63872584aab0badfe86edb986 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d86987aa660e32610e287a012117102c = $(`<div id="html_d86987aa660e32610e287a012117102c" style="width: 100.0%; height: 100.0%;">Site 73:<br>Score: 0.78<br>Nearest city: Ottawa (247 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_809707e63872584aab0badfe86edb986.setContent(html_d86987aa660e32610e287a012117102c);
+            
+        
+
+        marker_bd86b3deed4d26419ee0b3590532844e.bindPopup(popup_809707e63872584aab0badfe86edb986)
+        ;
+
+        
+    
+    
+                marker_bd86b3deed4d26419ee0b3590532844e.setIcon(icon_61705076bb095ac0788f9a1504519853);
+            
+    
+            var marker_501d1b9472c3073fd87bbc0e73f1a583 = L.marker(
+                [56.740416642220225, -67.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_104234b7928173bc77be1189471df2c1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_49bf0d2db2c9890eaa2d2dd6a8ee3fb5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5c7129eec1e93d63c9c7e7902dd87e3f = $(`<div id="html_5c7129eec1e93d63c9c7e7902dd87e3f" style="width: 100.0%; height: 100.0%;">Site 74:<br>Score: 0.78<br>Nearest city: Labrador City (431 km)<br>Dominant culture: <b>nord</b></div>`)[0];
+                popup_49bf0d2db2c9890eaa2d2dd6a8ee3fb5.setContent(html_5c7129eec1e93d63c9c7e7902dd87e3f);
+            
+        
+
+        marker_501d1b9472c3073fd87bbc0e73f1a583.bindPopup(popup_49bf0d2db2c9890eaa2d2dd6a8ee3fb5)
+        ;
+
+        
+    
+    
+                marker_501d1b9472c3073fd87bbc0e73f1a583.setIcon(icon_104234b7928173bc77be1189471df2c1);
+            
+    
+            var marker_65e8bf5c72b8083e0620667e4fb7e055 = L.marker(
+                [32.240416642220225, -82.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_f7583f92ab7432e9c20f044ca994866d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_81e8ec8e73cab91920a18236eb5cdad2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1481e587dfb41b4cb6b89932927271cb = $(`<div id="html_1481e587dfb41b4cb6b89932927271cb" style="width: 100.0%; height: 100.0%;">Site 75:<br>Score: 0.78<br>Nearest city: Savannah (185 km)<br>Dominant culture: <b>greek</b></div>`)[0];
+                popup_81e8ec8e73cab91920a18236eb5cdad2.setContent(html_1481e587dfb41b4cb6b89932927271cb);
+            
+        
+
+        marker_65e8bf5c72b8083e0620667e4fb7e055.bindPopup(popup_81e8ec8e73cab91920a18236eb5cdad2)
+        ;
+
+        
+    
+    
+                marker_65e8bf5c72b8083e0620667e4fb7e055.setIcon(icon_f7583f92ab7432e9c20f044ca994866d);
+            
+    
+            var marker_1a67c987d817b14983d5dad0b0ec76e9 = L.marker(
+                [37.740416642220225, -78.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_134d55205e42422474acd1a9660a5235 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a8b20ce6adfceb1916e33feb010a51f8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2940807467a1925db8e8cc36912a9daa = $(`<div id="html_2940807467a1925db8e8cc36912a9daa" style="width: 100.0%; height: 100.0%;">Site 76:<br>Score: 0.78<br>Nearest city: Richmond (149 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_a8b20ce6adfceb1916e33feb010a51f8.setContent(html_2940807467a1925db8e8cc36912a9daa);
+            
+        
+
+        marker_1a67c987d817b14983d5dad0b0ec76e9.bindPopup(popup_a8b20ce6adfceb1916e33feb010a51f8)
+        ;
+
+        
+    
+    
+                marker_1a67c987d817b14983d5dad0b0ec76e9.setIcon(icon_134d55205e42422474acd1a9660a5235);
+            
+    
+            var marker_8409f7bd31635c0ae90a44f55e70c5a9 = L.marker(
+                [40.240416642220225, -84.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_7af9f7ad7223e4b376ad36f23afff02f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "pink",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9c7f19c66ec5ee21b43e72fcb4e7af1d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a12c9f09dfbd4bbd34dfc448e7bebb53 = $(`<div id="html_a12c9f09dfbd4bbd34dfc448e7bebb53" style="width: 100.0%; height: 100.0%;">Site 77:<br>Score: 0.78<br>Nearest city: Cincinnati (129 km)<br>Dominant culture: <b>cherokee</b></div>`)[0];
+                popup_9c7f19c66ec5ee21b43e72fcb4e7af1d.setContent(html_a12c9f09dfbd4bbd34dfc448e7bebb53);
+            
+        
+
+        marker_8409f7bd31635c0ae90a44f55e70c5a9.bindPopup(popup_9c7f19c66ec5ee21b43e72fcb4e7af1d)
+        ;
+
+        
+    
+    
+                marker_8409f7bd31635c0ae90a44f55e70c5a9.setIcon(icon_7af9f7ad7223e4b376ad36f23afff02f);
+            
+    
+            var marker_701876fea9efd624c456e4ecb1509406 = L.marker(
+                [31.240416642220225, -82.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_ca3640bc8a8c7034340b5e66730590a5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_614c03b06312e61d0e75343fce1504c0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2a6c4fa3ebfa8d6e2ec2a4799472d1f2 = $(`<div id="html_2a6c4fa3ebfa8d6e2ec2a4799472d1f2" style="width: 100.0%; height: 100.0%;">Site 79:<br>Score: 0.78<br>Nearest city: Jacksonville (159 km)<br>Dominant culture: <b>greek</b></div>`)[0];
+                popup_614c03b06312e61d0e75343fce1504c0.setContent(html_2a6c4fa3ebfa8d6e2ec2a4799472d1f2);
+            
+        
+
+        marker_701876fea9efd624c456e4ecb1509406.bindPopup(popup_614c03b06312e61d0e75343fce1504c0)
+        ;
+
+        
+    
+    
+                marker_701876fea9efd624c456e4ecb1509406.setIcon(icon_ca3640bc8a8c7034340b5e66730590a5);
+            
+    
+            var marker_f103a5ec305f5a6c224fc51cc1e45a27 = L.marker(
+                [46.740416642220225, -67.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_a225bdf7ad392c09c81ea78504b9f86d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_440c8f113e6cf82429cacd2f81630068 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ea91b2edad139eb4f9c759901c75604e = $(`<div id="html_ea91b2edad139eb4f9c759901c75604e" style="width: 100.0%; height: 100.0%;">Site 80:<br>Score: 0.78<br>Nearest city: Quebec City (438 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_440c8f113e6cf82429cacd2f81630068.setContent(html_ea91b2edad139eb4f9c759901c75604e);
+            
+        
+
+        marker_f103a5ec305f5a6c224fc51cc1e45a27.bindPopup(popup_440c8f113e6cf82429cacd2f81630068)
+        ;
+
+        
+    
+    
+                marker_f103a5ec305f5a6c224fc51cc1e45a27.setIcon(icon_a225bdf7ad392c09c81ea78504b9f86d);
+            
+    
+            var marker_830214796996e57138ca70e1dfb1aa28 = L.marker(
+                [49.240416642220225, -69.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_77f8041b95d269de03b09ee33d948902 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6b959b6f9629fb33add460c51a101a4c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2fe7b2dabcb3f4092f80a8648598d274 = $(`<div id="html_2fe7b2dabcb3f4092f80a8648598d274" style="width: 100.0%; height: 100.0%;">Site 81:<br>Score: 0.78<br>Nearest city: Quebec City (314 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_6b959b6f9629fb33add460c51a101a4c.setContent(html_2fe7b2dabcb3f4092f80a8648598d274);
+            
+        
+
+        marker_830214796996e57138ca70e1dfb1aa28.bindPopup(popup_6b959b6f9629fb33add460c51a101a4c)
+        ;
+
+        
+    
+    
+                marker_830214796996e57138ca70e1dfb1aa28.setIcon(icon_77f8041b95d269de03b09ee33d948902);
+            
+    
+            var marker_d2877d86b51019585812ff09937cce1b = L.marker(
+                [41.240416642220225, -77.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_71f551dd23edab41c084d7bbd26f369c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fb5cbe3b41e9aff049cde2548a4a222f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_11d4247fcaf99fa781c307ed3af06e4b = $(`<div id="html_11d4247fcaf99fa781c307ed3af06e4b" style="width: 100.0%; height: 100.0%;">Site 82:<br>Score: 0.78<br>Nearest city: Rochester (213 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_fb5cbe3b41e9aff049cde2548a4a222f.setContent(html_11d4247fcaf99fa781c307ed3af06e4b);
+            
+        
+
+        marker_d2877d86b51019585812ff09937cce1b.bindPopup(popup_fb5cbe3b41e9aff049cde2548a4a222f)
+        ;
+
+        
+    
+    
+                marker_d2877d86b51019585812ff09937cce1b.setIcon(icon_71f551dd23edab41c084d7bbd26f369c);
+            
+    
+            var marker_bbdea4451d94943b3aa005ff0bcd4256 = L.marker(
+                [43.740416642220225, -80.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_e2f40133e2560b5158810f3981abca42 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_90215b8bf4bd48317a7b920facc1fe9a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c949a25dd123a19dbcfa9983794459a2 = $(`<div id="html_c949a25dd123a19dbcfa9983794459a2" style="width: 100.0%; height: 100.0%;">Site 86:<br>Score: 0.77<br>Nearest city: Toronto (98 km)<br>Dominant culture: <b>iroquois</b></div>`)[0];
+                popup_90215b8bf4bd48317a7b920facc1fe9a.setContent(html_c949a25dd123a19dbcfa9983794459a2);
+            
+        
+
+        marker_bbdea4451d94943b3aa005ff0bcd4256.bindPopup(popup_90215b8bf4bd48317a7b920facc1fe9a)
+        ;
+
+        
+    
+    
+                marker_bbdea4451d94943b3aa005ff0bcd4256.setIcon(icon_e2f40133e2560b5158810f3981abca42);
+            
+    
+            var marker_7cf5acda91bd703d98c6b9778323885f = L.marker(
+                [49.740416642220225, -70.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_8f7972a4f28af70d71c22ac9eb638ae7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_08d9a444b3c8455ef53d74bbf5c0db10 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_80df68e9469a8f659fff9acf1ae5e96e = $(`<div id="html_80df68e9469a8f659fff9acf1ae5e96e" style="width: 100.0%; height: 100.0%;">Site 87:<br>Score: 0.77<br>Nearest city: Quebec City (329 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_08d9a444b3c8455ef53d74bbf5c0db10.setContent(html_80df68e9469a8f659fff9acf1ae5e96e);
+            
+        
+
+        marker_7cf5acda91bd703d98c6b9778323885f.bindPopup(popup_08d9a444b3c8455ef53d74bbf5c0db10)
+        ;
+
+        
+    
+    
+                marker_7cf5acda91bd703d98c6b9778323885f.setIcon(icon_8f7972a4f28af70d71c22ac9eb638ae7);
+            
+    
+            var marker_834815df5f943826e0352bf98a5bb081 = L.marker(
+                [46.740416642220225, -87.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_07e651a2f863f2c3148ddc5e52795fbc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_23dc71e6d4c29597010c3d31a5dc14fa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e045e576584838748bc328ef2c0e59e6 = $(`<div id="html_e045e576584838748bc328ef2c0e59e6" style="width: 100.0%; height: 100.0%;">Site 89:<br>Score: 0.77<br>Nearest city: Thunder Bay (246 km)<br>Dominant culture: <b>balt</b></div>`)[0];
+                popup_23dc71e6d4c29597010c3d31a5dc14fa.setContent(html_e045e576584838748bc328ef2c0e59e6);
+            
+        
+
+        marker_834815df5f943826e0352bf98a5bb081.bindPopup(popup_23dc71e6d4c29597010c3d31a5dc14fa)
+        ;
+
+        
+    
+    
+                marker_834815df5f943826e0352bf98a5bb081.setIcon(icon_07e651a2f863f2c3148ddc5e52795fbc);
+            
+    
+            var marker_dc4b9b07295843076c8b9f0fe6c84dfa = L.marker(
+                [55.240416642220225, -75.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_eb9c6924486c79e87213b5c4cece27f1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3047f3ecd34d12ea753990a7178a7dd3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fdfbe866bc09df1b174559f13bf75f0a = $(`<div id="html_fdfbe866bc09df1b174559f13bf75f0a" style="width: 100.0%; height: 100.0%;">Site 90:<br>Score: 0.77<br>Nearest city: Labrador City (961 km)<br>Dominant culture: <b>nord</b></div>`)[0];
+                popup_3047f3ecd34d12ea753990a7178a7dd3.setContent(html_fdfbe866bc09df1b174559f13bf75f0a);
+            
+        
+
+        marker_dc4b9b07295843076c8b9f0fe6c84dfa.bindPopup(popup_3047f3ecd34d12ea753990a7178a7dd3)
+        ;
+
+        
+    
+    
+                marker_dc4b9b07295843076c8b9f0fe6c84dfa.setIcon(icon_eb9c6924486c79e87213b5c4cece27f1);
+            
+    
+            var marker_cb0b3e8beeeb76d56ff79614d1f3d5b0 = L.marker(
+                [40.240416642220225, -87.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_bac91d11543120b3020b418c11062ace = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_98b9016339a59693dc6604a98bbfbcc6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1ccbb557c96f9e1af4b41ab82346890b = $(`<div id="html_1ccbb557c96f9e1af4b41ab82346890b" style="width: 100.0%; height: 100.0%;">Site 92:<br>Score: 0.77<br>Nearest city: Indianapolis (133 km)<br>Dominant culture: <b>balt</b></div>`)[0];
+                popup_98b9016339a59693dc6604a98bbfbcc6.setContent(html_1ccbb557c96f9e1af4b41ab82346890b);
+            
+        
+
+        marker_cb0b3e8beeeb76d56ff79614d1f3d5b0.bindPopup(popup_98b9016339a59693dc6604a98bbfbcc6)
+        ;
+
+        
+    
+    
+                marker_cb0b3e8beeeb76d56ff79614d1f3d5b0.setIcon(icon_bac91d11543120b3020b418c11062ace);
+            
+    
+            var marker_f3792d1440fa1123314cb09a317b3303 = L.marker(
+                [40.740416642220225, -83.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_5ffd413636fdcf3d9eb692fcffa4b28f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9509fa98de48be14c7740c29e2982def = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_76920c5ff313ed2fabdecae8340926e1 = $(`<div id="html_76920c5ff313ed2fabdecae8340926e1" style="width: 100.0%; height: 100.0%;">Site 93:<br>Score: 0.77<br>Nearest city: Columbus (121 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_9509fa98de48be14c7740c29e2982def.setContent(html_76920c5ff313ed2fabdecae8340926e1);
+            
+        
+
+        marker_f3792d1440fa1123314cb09a317b3303.bindPopup(popup_9509fa98de48be14c7740c29e2982def)
+        ;
+
+        
+    
+    
+                marker_f3792d1440fa1123314cb09a317b3303.setIcon(icon_5ffd413636fdcf3d9eb692fcffa4b28f);
+            
+    
+            var marker_bd2e6b6dbbb1ef6ded766fc849def0ff = L.marker(
+                [48.240416642220225, -74.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_5b1b7db78e776bac7f3bdf7eb6a9092e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d9265e7930d6cebdce147c6dbda0f94b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4945614e46d43bdafd66de2f58d24207 = $(`<div id="html_4945614e46d43bdafd66de2f58d24207" style="width: 100.0%; height: 100.0%;">Site 95:<br>Score: 0.77<br>Nearest city: Ottawa (330 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_d9265e7930d6cebdce147c6dbda0f94b.setContent(html_4945614e46d43bdafd66de2f58d24207);
+            
+        
+
+        marker_bd2e6b6dbbb1ef6ded766fc849def0ff.bindPopup(popup_d9265e7930d6cebdce147c6dbda0f94b)
+        ;
+
+        
+    
+    
+                marker_bd2e6b6dbbb1ef6ded766fc849def0ff.setIcon(icon_5b1b7db78e776bac7f3bdf7eb6a9092e);
+            
+    
+            var marker_e2a57adf6f35a37eadc51d8390bf84fe = L.marker(
+                [43.740416642220225, -73.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_0071f7fbd7532e82e11944eec7943183 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6eb0f94a0a819347b36f35fdfadafb25 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bd482c7d7269ce3a4494a91d7077c924 = $(`<div id="html_bd482c7d7269ce3a4494a91d7077c924" style="width: 100.0%; height: 100.0%;">Site 96:<br>Score: 0.77<br>Nearest city: Montreal (198 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_6eb0f94a0a819347b36f35fdfadafb25.setContent(html_bd482c7d7269ce3a4494a91d7077c924);
+            
+        
+
+        marker_e2a57adf6f35a37eadc51d8390bf84fe.bindPopup(popup_6eb0f94a0a819347b36f35fdfadafb25)
+        ;
+
+        
+    
+    
+                marker_e2a57adf6f35a37eadc51d8390bf84fe.setIcon(icon_0071f7fbd7532e82e11944eec7943183);
+            
+    
+            var marker_14e9e8240533c66152a076c2069447f0 = L.marker(
+                [51.240416642220225, -75.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_0276d1ce3a451496a17cd64370cf558f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d47d7d50343ff43b743d49d319217f2f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_35443f621d44fab1533755ee75012516 = $(`<div id="html_35443f621d44fab1533755ee75012516" style="width: 100.0%; height: 100.0%;">Site 97:<br>Score: 0.76<br>Nearest city: Ottawa (648 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_d47d7d50343ff43b743d49d319217f2f.setContent(html_35443f621d44fab1533755ee75012516);
+            
+        
+
+        marker_14e9e8240533c66152a076c2069447f0.bindPopup(popup_d47d7d50343ff43b743d49d319217f2f)
+        ;
+
+        
+    
+    
+                marker_14e9e8240533c66152a076c2069447f0.setIcon(icon_0276d1ce3a451496a17cd64370cf558f);
+            
+    
+            var marker_d4dc53c67333e57adf0b1f33dbbb3c9a = L.marker(
+                [45.740416642220225, -74.75958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_15e1b309d7047947745364d4021f8d6c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d3f543363abcf51850bca9a9f402b654 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_32bd4366f8527b2561c80588c0a43a81 = $(`<div id="html_32bd4366f8527b2561c80588c0a43a81" style="width: 100.0%; height: 100.0%;">Site 99:<br>Score: 0.76<br>Nearest city: Ottawa (110 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_d3f543363abcf51850bca9a9f402b654.setContent(html_32bd4366f8527b2561c80588c0a43a81);
+            
+        
+
+        marker_d4dc53c67333e57adf0b1f33dbbb3c9a.bindPopup(popup_d3f543363abcf51850bca9a9f402b654)
+        ;
+
+        
+    
+    
+                marker_d4dc53c67333e57adf0b1f33dbbb3c9a.setIcon(icon_15e1b309d7047947745364d4021f8d6c);
+            
+    
+            var marker_d65f0cf2993206a24aebf394229e1333 = L.marker(
+                [35.740416642220225, -79.25958333356539],
+                {
+}
+            ).addTo(map_d0347e7ecf6e3c3d2d338ef36f3cdf04);
+        
+    
+            var icon_8d95adae53562a4c2e41cdac7e47b53a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_214479098d7b006a7013cfddd4aa0094 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_898c14e3d37710075b9a702ff554f618 = $(`<div id="html_898c14e3d37710075b9a702ff554f618" style="width: 100.0%; height: 100.0%;">Site 100:<br>Score: 0.76<br>Nearest city: Raleigh (69 km)<br>Dominant culture: <b>russian</b></div>`)[0];
+                popup_214479098d7b006a7013cfddd4aa0094.setContent(html_898c14e3d37710075b9a702ff554f618);
+            
+        
+
+        marker_d65f0cf2993206a24aebf394229e1333.bindPopup(popup_214479098d7b006a7013cfddd4aa0094)
+        ;
+
+        
+    
+    
+                marker_d65f0cf2993206a24aebf394229e1333.setIcon(icon_8d95adae53562a4c2e41cdac7e47b53a);
+            
+</script>
+</html>
